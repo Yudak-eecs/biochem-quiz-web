@@ -1,0 +1,27 @@
+# Design System: KMU Biochem Prep
+
+- **Visual Style**: Minimalism & Swiss Style — Clinical Academic (clean high-contrast surfaces, crisp 1px borders, subtle hover transitions 150–200ms, zero AI purple-pink gradients, zero neon colors, zero emojis as structural UI icons).
+- **Icon Library**: `@phosphor-icons/react` exclusively (`weight="regular"` default, `"bold"`/`"fill"` for active/status states, `aria-hidden="true"` when decorative beside visible text, `aria-label` on icon-only controls).
+- **Typography**:
+  - Headings: `Figtree`, `Noto Sans TC`, sans-serif
+  - Body: `Noto Sans`, `Noto Sans TC`, sans-serif
+  - Monospace (sequences, $T_m$, $C_t$, timestamps, keyboard shortcuts): `JetBrains Mono`, ui-monospace, monospace
+- **Color Scheme (`<meta name="color-scheme" content="light dark">` + CSS `light-dark()`)**:
+  - `--bg-canvas`: `light-dark(#F4F8F9, #0B1217)`
+  - `--bg-card`: `light-dark(#FFFFFF, #121D24)`
+  - `--bg-muted`: `light-dark(#E8F1F5, #192730)`
+  - `--text-primary`: `light-dark(#0F2933, #EDF5F8)`
+  - `--text-secondary`: `light-dark(#475569, #9BB0BC)`
+  - `--border-subtle`: `light-dark(#CBDCE2, #233540)`
+  - `--brand-primary`: `light-dark(#0E7490, #22D3EE)`
+  - `--brand-solid`: `light-dark(#0E7490, #0891B2)` (text `#FFFFFF`, ≥5.1:1 contrast)
+  - `--status-success`: `light-dark(#047857, #34D399)` / surface `light-dark(#ECFDF5, #06382C)`
+  - `--status-warning`: `light-dark(#B45309, #FBBF24)` / surface `light-dark(#FFFBEB, #3B2708)`
+  - `--status-danger`: `light-dark(#DC2626, #F87171)` / surface `light-dark(#FEF2F2, #3D1418)`
+- **Modern Web Patterns**:
+  - Two-state FOUC-free theme toggle synced across tabs via `storage` event.
+  - Native `<dialog closedby="any">` light-dismiss modals with Safari backdrop bounding-box fallback.
+  - Container-query responsive data tables (`@container (width < 600px)` stacked cards with sticky desktop headers).
+  - Below-the-fold PPT gallery images use `width`/`height` + `loading="lazy"` (ONLY inside Study Center).
+  - Quiz views remain 100% pure-text for rapid-fire drilling.
+  - Minimum 44px touch targets on mobile, `safe-area-inset-bottom` for bottom nav, visible `:focus-visible` outlines, and `prefers-reduced-motion` support.

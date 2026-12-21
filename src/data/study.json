@@ -1,0 +1,3236 @@
+{
+  "prokEukTables": [
+    {
+      "title": "1.1 基因與染色體結構（原核 vs 真核）",
+      "headers": [
+        "比較項目",
+        "原核生物 (Prokaryotes)",
+        "真核生物 (Eukaryotes)",
+        "多選題考點／陷阱"
+      ],
+      "rows": [
+        [
+          "基因體大小與基因數",
+          "E. coli 約 4.64 × 10⁶ bp，編碼 ~4,300 個蛋白質基因，序列高度精簡",
+          "人類約 3.1 × 10⁹ bp（約 E. coli 的 600–700 倍），僅 ~20,000 個蛋白質基因（24 種染色體）",
+          "人類基因體大數百倍，但蛋白質基因數僅約 E. coli 的 5 倍；Exons 僅佔人類基因體 ~1.5%"
+        ],
+        [
+          "染色體形態與套數",
+          "通常為單一、雙股、環狀 DNA（single, ds, circular），單套（haploid）；另有可自主複製的質體（plasmids）",
+          "多條線性（linear）染色體，體細胞多為雙套（diploid, 2n，人類 46 條）；粒線體/葉綠體另含環狀 mtDNA/cpDNA",
+          "線性 DNA 兩端需 Telomeres（人類 (5'-TTAGGG-3')ₙ）保護；質體常攜帶抗生素抗藥性基因並進行水平轉移"
+        ],
+        [
+          "內含子 (Introns) 與共線性 (Colinearity)",
+          "絕大多數基因無 introns，維持 DNA–RNA–Protein「3 nt : 1 aa」的共線性（colinearity）",
+          "多數基因含大量 introns（Introns > Exons，約佔 85% vs 15% 轉錄區），打破共線性",
+          "🔥 陷阱：極少數細菌「其實含有 introns」，不可選「細菌完全沒有 introns」；脊椎動物 Histone 基因例外無 introns"
+        ],
+        [
+          "mRNA 轉錄單位",
+          "常見 Polycistronic mRNA（單一 mRNA 編碼 2 個以上不同多肽，如 operon）",
+          "幾乎皆為 Monocistronic mRNA（單一 mRNA 僅編碼 1 種多肽）",
+          "原核與真核基因調控差異很大程度源自「細菌 polycistronic vs 真核 monocistronic」"
+        ],
+        [
+          "非編碼與重複序列",
+          "極少重複序列與非編碼 DNA，基因密度極高",
+          "Exons + Introns 合計僅 ~30%；轉位子（LINEs ~20.4%、SINEs ~13.1%）佔近一半；SSR/衛星 DNA ~3%",
+          "約 76% 人類基因體會被轉錄，多數產物為功能性 ncRNA（如 lncRNA Xist）；衛星 DNA 集中於著絲點與端粒"
+        ],
+        [
+          "細胞內 DNA 壓縮結構",
+          "無細胞核與核小體，壓縮成動態的類核體（nucleoid，約 500 個 ~10 kb looped domains），附著於內膜",
+          "有細胞核，形成染色質（chromatin）：間期為 active/inactive compartments 與 CTCF 界定的 TADs；有絲分裂期高度凝集",
+          "兩者皆靠「Mg²⁺ / polyamines 中和磷酸負電」與「負超螺旋（solenoidal 為主）」達成壓縮，plectonemic 壓縮力不足"
+        ],
+        [
+          "組蛋白 (Histones) 與核小體",
+          "無真正組蛋白與核小體；僅有結合時間短、動態結合/解離的 histone-like proteins（如 HU）",
+          "具高度保留的組蛋白（尤以 H3、H4 最保守，富含 Lys/Arg ~25%）；核心八聚體 (2× H2A/H2B/H3/H4) + 146 bp DNA + H1 linker ≈ 200 bp",
+          "組裝順序：先裝 (H3–H4)₂ tetramer，再加 2 個 H2A–H2B dimers；DNA 纏繞偏好每 10 bp 週期性 A=T"
+        ],
+        [
+          "DNA 負超螺旋建立機制",
+          "由細菌 Type II topoisomerase（DNA gyrase）直接消耗 ATP 主動引入負超螺旋（↓Lk）",
+          "真核無 DNA gyrase！靠 DNA 左手纏繞組蛋白產生負超螺旋 + 游離區正超螺旋，再由 Topoisomerase 消除正超螺旋（淨結果 ΔLk = −1）",
+          "🔥 必考差異：真核 Topo IIα/IIβ「不能引入負超螺旋」，只能耗 2 ATP 放鬆正、負超螺旋"
+        ],
+        [
+          "SMC 蛋白與染色體動態",
+          "類核體 loops 隨複製動態移動，無固定端點，反映 ~15 分鐘短細胞週期",
+          "Cohesin（SMC1–SMC3，G₁ 載入、S 期扣住姊妹染色分體、後期被 Separase 切開）；Condensin（SMC2–SMC4，前期引入正超螺旋凝集為花環狀）",
+          "細菌沒有有絲分裂紡錘絲與核膜瓦解過程；真核染色體佔據獨立 chromosome territory，轉錄多在 interchromatin compartment"
+        ],
+        [
+          "DNA 甲基化 (Methylation)",
+          "由 Dam methylase 以 SAM 在 (5')GATC 的 A 上進行 N⁶-甲基化",
+          "由 DNMTs 以 SAM 在 CpG 雙核苷酸的 C 上進行 C⁵-甲基化",
+          "細菌 Dam 甲基化用於「區分新舊股（防重複起始 + MMR）」；真核 CpG 甲基化用於「抑制基因轉錄」"
+        ],
+        [
+          "胞器與劑量補償特殊機制",
+          "無胞器；以質體進行水平基因轉移",
+          "粒線體（<20,000 bp，2–10 copies，>95% 蛋白由核基因編碼）與葉綠體含環狀 DNA；哺乳類雌性靠 Xist lncRNA（~17 kb）隨機沉默一條 X 形成 Barr body",
+          "三色貓（Calico cat）為 X 染色體隨機去活化的經典表現；粒線體與葉綠體 DNA/核糖體皆較接近細菌"
+        ]
+      ],
+      "traps": [
+        "🔥 陷阱一：一般認為細菌沒有 intron，但研究證實「極少數細菌其實含有 introns」，多選題若寫「原核生物完全沒有內含子」為錯誤敘述。",
+        "🔥 陷阱二：真核生物沒有 DNA gyrase，且真核 Type II topoisomerase（IIα、IIβ）無法主動引入負超螺旋，只能放鬆正負超螺旋。",
+        "🔥 陷阱三：試管中純化的閉合環狀質體仍維持 supercoiled 狀態，因為萃取過程沒有切斷重接（break/rejoin），拓撲性質被完整保留；但只要出現一個 nick，Lk 即為 undefined。",
+        "🔥 陷阱四：核小體組裝有嚴格順序——由伴護蛋白協助「先裝 (H3–H4)₂ 四聚體，再裝兩個 H2A–H2B 二聚體」；特殊變體（如 H2AX、H2AZ、CENPA）則需 histone exchange factor 置換。"
+      ]
+    },
+    {
+      "title": "1.2 DNA 複製與修復（原核 vs 真核）",
+      "headers": [
+        "比較項目",
+        "原核生物 (Prokaryotes)",
+        "真核生物 (Eukaryotes)",
+        "多選題考點／陷阱"
+      ],
+      "rows": [
+        [
+          "複製起點 (Origin) 數目",
+          "單一複製起點（oriC），含 5 個 9-bp R sites、3 個 I sites 及富含 A=T 的 DUE（實際解旋起點）",
+          "多條染色體且每條具「多個複製起點（multiple origins / replicators）」",
+          "細菌基因體小故單一起點即可；真核必須多起點才能在 S 期內完成複製"
+        ],
+        [
+          "起始辨識與防重複複製",
+          "DnaA（AAA+ ATPase，ATP-bound 活化）辨識 oriC；靠 (1) Hda 結合 β clamp 促 DnaA 水解 ATP，(2) SeqA 隔離 hemimethylated GATC 防再起始",
+          "Licensing 機制：M 期末低 CDK 時由 ORC/CDC6/CDT1 組裝 pre-RC（裝載 MCM2–7）；進入 S 期高 CDK 啟動複製並阻止新 pre-RC 形成",
+          "ORC 對應 DnaA；Hda 與 SeqA/Dam 確保細菌每個週期只複製一次，pre-RC 則確保真核每週期只複製一次"
+        ],
+        [
+          "解旋酶 (Helicase) 與單股結合蛋白",
+          "DnaC（AAA+ ATPase）裝載兩個 DnaB hexamer，沿「延遲股模板 5'→3'」解旋；單股由 SSB 穩定",
+          "MCM2–7 環狀解旋酶沿「領先股模板 3'→5'」移動解旋；單股由 RPA（Replication Protein A）穩定",
+          "🔥 考點：DnaB（5'→3' 延遲股）與 MCM2–7（3'→5' 領先股）移動方向相反；RPA = 真核的 SSB"
+        ],
+        [
+          "主要複製 DNA 聚合酶分工",
+          "Pol III holoenzyme 為主複製酶（250–1,000 nt/s，processivity ≥ 500,000）；Pol I 負責清除引子（5'→3' exonuclease）；Pol II/IV/V 負責修復",
+          "Pol α（含 primase + 短延伸，無 3'→5' 校對）、Pol ε（領先股，有校對）、Pol δ（延遲股，有校對）",
+          "🔥 陷阱：細菌唯獨 Pol I 具「5'→3' exonuclease」（做 nick translation）；真核 Pol α 無「3'→5' 校對活性」"
+        ],
+        [
+          "滑動夾 (Clamp) 與裝載器 (Loader)",
+          "β sliding clamp（二聚體環狀）；Clamp-loading complex（γ/τ complex，屬 AAA+ ATPase）",
+          "PCNA（Proliferating Cell Nuclear Antigen，三聚體環狀夾）；RFC（Replication Factor C）為 clamp loader",
+          "🔥 老師特別更正：PCNA 是「夾子（對應 β clamp）」，不是 loader；RFC 才是「裝載器（對應 γ complex）」！Pol III* = 沒有 β clamp 的 Pol III"
+        ],
+        [
+          "岡崎片段 (Okazaki fragments) 與引子移除",
+          "長度較長（1,000–2,000 nt）；RNA 引子由 DNA Pol I 以 5'→3' exonuclease（nick translation）移除並填補",
+          "長度較短（150–200 nt，約一個核小體長度）；RNA 引子主要由 RNase H1 與 FEN1 移除，Pol δ 填補",
+          "兩者延遲股皆彎折形成 Loop（Trombone model），讓主複製複合體同步推進領先與延遲股"
+        ],
+        [
+          "DNA Ligase 輔因子與終止",
+          "細菌 DNA ligase 使用 NAD⁺ 進行腺苷酸化（釋出 NMN）；Ter 序列結合 Tus 蛋白形成單向陷阱，最後靠 Topo IV 解開 catenanes",
+          "真核與病毒 DNA ligase 使用 ATP（釋出 PPi）；線性染色體兩複製叉相遇終止，末端需 Telomerase（自帶 CᵧAₓ RNA 模板）解決末端複製難題",
+          "Ligase 輔因子差異（細菌 NAD⁺ vs 真核/病毒 ATP）是經典單選題；catenanes 必由 Type II topoisomerase（細菌 Topo IV）解開"
+        ],
+        [
+          "錯配修復 (MMR)",
+          "MutS 認錯配 → MutL 橋接 → MutH 專一性切割「未甲基化新股」的 (5')GATC（切除可達 ~1,000 bp，costly）",
+          "具 MutS/MutL 同源物（hMSH2、hMLH1），但「無 MutH」，亦不依賴 GATC 甲基化區分新舊股",
+          "人類 hMLH1 / hMSH2 突變導致「遺傳性非息肉性大腸癌（HNPCC / Lynch syndrome）」"
+        ],
+        [
+          "核苷酸切除修復 (NER)",
+          "UvrABC excinuclease：UvrA 掃描 → UvrB 切 3' 側第 5 鍵 → UvrC 切 5' 側第 8 鍵，移除「12–13 nt」片段",
+          "需 16+ 種蛋白（含 TFIIH，與細菌無同源性），在損傷 3' 側第 6 鍵、5' 側第 22 鍵切割，移除「27–29 nt」片段",
+          "切除長度（12–13 nt vs 27–29 nt）必考；真核 XPA–XPG 缺損導致「著色性乾皮症（XP）」"
+        ],
+        [
+          "直接修復 (光解酶與去烷基)",
+          "具 DNA photolyase（含 FADH₂ 與 folate，利用藍光直接解開 T–T dimer）；AlkB（Fe²⁺ 氧化去甲基可重複使用）與自殺型 MGMT",
+          "胎盤哺乳類（含人類）體內「缺乏 DNA photolyase」，只能靠 NER 與 Pol η 處理 UV 嘧啶二聚體；具自殺型 MGMT",
+          "🔥 陷阱：人類沒有 DNA photolyase！MGMT 將甲基轉移至自身 Cys 後永久失活（自殺型），AlkB 則可催化循環"
+        ],
+        [
+          "跨損傷合成 (TLS) 與 DSB 修復",
+          "SOS 反應：RecA 促 LexA 自切，誘導無校對的 Pol IV / Pol V（UmuC + UmuD' + RecA）進行易錯 TLS；同源重組靠 RecBCD（認 Chi）裝載 RecA，RuvC 解離 Holliday junction",
+          "Pol η 無誤越過 T–T dimer（缺乏致 XP-V）；DSB 修復採同源重組（BRCA1/2、Rad51）或易錯的 NHEJ（G1 期無姐妹染色分體時，靠 Ku70/80、DNA-PKcs、Artemis）",
+          "BRCA1/2 突變致乳癌/卵巢癌；崩解複製叉重啟靠 PriA/B/C（origin-independent restart，不需回 oriC）"
+        ]
+      ],
+      "traps": [
+        "🔥 陷阱一：看到「Pol III*（打星號）」代表「沒有 β sliding clamp」，processivity 很低；加上 β clamp 才成為高 processivity 的 Pol III holoenzyme。",
+        "🔥 陷阱二：PCNA 是真核的「夾子（clamp）」，RFC 才是「裝載器（loader）」；RPA 是「單股結合蛋白（SSB）」。",
+        "🔥 陷阱三：聚合酶挑選正確 dNTP 最關鍵的依據不只是氫鍵，而是「標準 A=T / G≡C 的幾何構型（geometry）」與活性中心是否立體契合。",
+        "🔥 陷阱四：E. coli DNA ligase 消耗 NAD⁺（釋出 NMN），真核與病毒 DNA ligase 消耗 ATP（釋出 PPi）；NER 切除長度為細菌 12–13 nt vs 人類 27–29 nt。"
+      ]
+    },
+    {
+      "title": "1.3 轉錄與 RNA 加工（原核 vs 真核）",
+      "headers": [
+        "比較項目",
+        "原核生物 (Prokaryotes)",
+        "真核生物 (Eukaryotes)",
+        "多選題考點／陷阱"
+      ],
+      "rows": [
+        [
+          "RNA 聚合酶種類與構造",
+          "僅單一種 RNA polymerase：Core enzyme (α₂ββ'ω) 負責催化 + σ factor 負責辨識啟動子 = Holoenzyme",
+          "核內三種：Pol I（pre-rRNA）、Pol II（mRNA + ncRNA）、Pol III（tRNA + 5S rRNA + ncRNA）；粒線體/葉綠體 RNAP 接近細菌",
+          "原核 Pol 僅一種；真核 Pol II 最大次單元 RPB1 具「CTD 尾端」（-YSPTSPS- 重複：酵母 26 次、人類 52 次）"
+        ],
+        [
+          "啟動子 (Promoter) 與辨識因子",
+          "σ⁷⁰ 辨識 −35 區 (TTGACA) 與 −10 區 (TATAAT)；α 次單元結合上游 UP element (−40~−60)；替換 σ（如熱休克 σ³²）快速切換基因組",
+          "Pol II 典型啟動子含 TATA box (−30) 與 Inr (+1)，由一般轉錄因子（GTFs：TFIID/TBP, TFIIA/B/F/E/H）組裝 PIC",
+          "🔥 必考數字：僅約「20%」真核 Pol II 啟動子有 TATA box！多數（~80%）為 TATA-less，需靠 TFIID 協助 TBP 定位"
+        ],
+        [
+          "起始解旋與啟動子清除",
+          "Closed complex → Open complex（−10 區自發局部解旋，不需額外 ATP 解旋酶）→ σ 解離由 NusA 接手延長",
+          "需 TFIIH（具 DNA helicase 與 CTD kinase 活性）消耗 ATP 解旋，並與 CDK9 磷酸化 CTD 促成 promoter clearance",
+          "TFIIH 同時參與「Pol II 轉錄起始」與「真核 NER 修復」，為跨章關鍵因子"
+        ],
+        [
+          "轉錄終止機制",
+          "(1) ρ-independent：RNA 形成 GC-rich hairpin 後接連續 U（rU–dA 最弱）自動脫落；(2) ρ-dependent：ρ 蛋白（ATP-dependent helicase）認 CA-rich rut element 拆離 mRNA",
+          "Pol II 無 ρ 因子，終止與 3' 端切割加尾偶聯，並伴隨 CTD 去磷酸化與元件回收",
+          "ρ-independent 必須同時具備「hairpin」與「連續 U 尾」兩項特徵"
+        ],
+        [
+          "時空耦合與共轉錄修飾",
+          "無核膜分隔，轉錄與轉譯同時同地進行（coupled），可形成 Expressome",
+          "轉錄與加工在細胞核、轉譯在細胞質；5' 加帽、剪接、3' 加尾皆在延長期間透過「磷酸化的 CTD」招募進行「共轉錄修飾（cotranscriptional）」",
+          "CTD 是真核與原核 RNAP 極大的差異，幾乎協調所有 mRNA 成熟步驟"
+        ],
+        [
+          "5' 端加帽 (5' Capping)",
+          "無 5' cap（5' 端保留三磷酸基 pppN...）",
+          "m⁷G（7-Methylguanosine）以罕見「5'–5' triphosphate 鍵」連接；防 5'→3' 外切酶降解、招募 cap-binding proteins 促轉譯",
+          "流感病毒不會自己做 cap，採 Cap-snatching（PB2 抓帽、PA 切割、PB1 当引子延長）偷取宿主 5' cap"
+        ],
+        [
+          "RNA 剪接 (Splicing)",
+          "絕大多數 mRNA 無 introns，不需剪接；少數原核/噬菌體/胞器含 Group I（外部 G、無 lariat）或 Group II（內部 A、有 lariat）自剪接內含子",
+          "pre-mRNA 含大量 introns（5' GU、3' AG），由 Spliceosome（U1/U2/U4/U5/U6 snRNA RNP，單次周轉 single-turnover）催化，產生 lariat 中間物",
+          "🔥 核心觀念：Spliceosome 催化核心是「U2 + U6 snRNA（ribozyme）」，非蛋白質！演化上源自 Group II intron；少數 tRNA 採蛋白質催化（內切酶+連接酶）"
+        ],
+        [
+          "3' Poly(A) tail 功能差異",
+          "細菌 mRNA 加上短 poly(A) tail 反而「促進 mRNA 降解（招募降解體）」",
+          "先在 AAUAAA 下游 10–30 nt 切割，再由 PAP 不需模板加上長 poly(A) tail；「保護 mRNA 免於降解並促進轉譯（結合 PABP）」",
+          "🔥 超級陷阱：原核 poly(A) = 促進降解；真核 poly(A) = 保護穩定 + 促進轉譯，兩者功能完全相反！"
+        ],
+        [
+          "RNA 降解與修飾 (snoRNA / miRNA)",
+          "PNPase 以 Pᵢ 進行「3'→5' 磷酸解（phosphorolysis）」，釋出「NDP（反應可逆）」，藉此破壞 hairpin 結構",
+          "Exosome（~10 個蛋白桶狀核心無活性，導引至末端核酸酶 3'→5' 降解）；具 snoRNAs（Box C/D 做 2'-O-甲基化、Box H/ACA 做假尿苷化）與 miRNA（Drosha→Dicer→RISC）",
+          "PNPase 也存在於粒線體與葉綠體（釋出 NDP 可逆），Ochoa/Nirenberg 即利用此可逆性無模板合成隨機 RNA 破譯密碼子"
+        ],
+        [
+          "藥物抑制劑選擇性",
+          "Rifampin 專一抑制細菌 RNAP β 次單元（阻斷 promoter clearance，治 TB）",
+          "α-Amanitin 專一抑制真核 Pol II（高劑量抑 Pol III；Pol I 與細菌具抗性）；Actinomycin D 嵌入 G≡C 同時抑制原核與真核延長",
+          "抗肺結核第一線藥物 Rifampin 不影響真核 RNAP；毒蘑菇毒素 α-Amanitin 不影響細菌 RNAP 與真核 Pol I"
+        ]
+      ],
+      "traps": [
+        "🔥 陷阱一：Pol II 啟動子並不是都有 TATA box！僅約 20% 含有 TATA box，其餘 ~80% 缺乏 TATA box 而需靠 TFIID 協助 TBP 定位。",
+        "🔥 陷阱二：Poly(A) tail 在真核與細菌的功能完全相反——真核保護 mRNA 並促進轉譯，細菌則是標記並促進 mRNA 降解。",
+        "🔥 陷阱三：Spliceosome 真正具催化活性的是 RNA（U2 + U6 snRNA），不是蛋白質；同樣地，E. coli RNase P 的 M1 RNA 單獨即可切割 tRNA 前驅物。",
+        "🔥 陷阱四：α-Amanitin 抑制真核 Pol II（高劑量抑 Pol III），但對「真核 Pol I」與「細菌 RNAP」無效；Actinomycin D 則是嵌入 DNA 的 G≡C 鹼基對，原核真核皆抑制。"
+      ]
+    },
+    {
+      "title": "1.4 轉譯與蛋白質合成（原核 vs 真核）",
+      "headers": [
+        "比較項目",
+        "原核生物 (Prokaryotes)",
+        "真核生物 (Eukaryotes)",
+        "多選題考點／陷阱"
+      ],
+      "rows": [
+        [
+          "核糖體大小與 rRNA 組成",
+          "70S = 30S（含 16S rRNA + 21 蛋白）+ 50S（含 5S + 23S rRNA + 33 蛋白）",
+          "80S = 40S（含 18S rRNA）+ 60S（含 5S + 5.8S + 28S rRNA）；粒線體/葉綠體核糖體接近 70S",
+          "🔥 考點：S（Svedberg）為沉降係數，不具加減性！核糖體 65% 為 rRNA，催化肽鍵中心的是 23S（原核）/ 28S（真核）rRNA，18 Å 內無蛋白"
+        ],
+        [
+          "起始胺基酸與 tRNA",
+          "N-formylmethionine（fMet），使用起始專一性 tRNA^fMet",
+          "未甲醯化的 Methionine（Met），仍區分起始用 tRNA_i^Met 與延長用 tRNA^Met（但胞器粒線體/葉綠體用 fMet）",
+          "🔥 陷阱：細菌「沒有」直接接 fMet 的 synthetase！是先由 MetRS 接上 Met 成 Met-tRNA^fMet，再由 Transformylase 利用 N¹⁰-formyl-THF 加上甲醯基"
+        ],
+        [
+          "起始 AUG 定位機制",
+          "16S rRNA 3' 端與 mRNA 上游 Shine-Dalgarno (SD) 序列互補配對，精準將起始 AUG 定位於 P 位點",
+          "無 SD 序列！48S 複合體（含 eIF4F：eIF4E 認 5' cap、eIF4A 解旋酶、eIF4G 橋接 PABP 使 mRNA 環狀化）從 5' cap 往 3' 端 Scanning 找第一個 AUG（Kozak sequence）",
+          "真核 mRNA 在轉譯時會藉由 eIF4E–eIF4G–PABP 形成「環狀結構（circularization）」，提升轉譯與再起始效率"
+        ],
+        [
+          "起始因子 (Initiation factors)",
+          "IF1（佔 A 位點）、IF2–GTP（帶 fMet-tRNA^fMet 進 P 位點）、IF3（防 30S 與 50S 過早結合）",
+          "因子眾多：eIF1A（對應 IF1）、eIF3（對應 IF3 防 40S/60S 結合）、eIF2–GTP（帶 Met-tRNA_i^Met）、eIF4E/4A/4G/4B 等",
+          "fMet-tRNA^fMet（或真核 Met-tRNA_i^Met）是唯一能「直接進入 P 位點」的胺醯-tRNA，其餘皆進 A 位點"
+        ],
+        [
+          "延長因子 (Elongation factors)",
+          "EF-Tu–GTP（送 AA-tRNA 進 A 位點）、EF-Ts（換 GDP 為 GTP）、EF-G–GTP（分子擬態促 translocation）",
+          "eEF1α（對應 EF-Tu）、eEF1βγ（對應 EF-Ts）、eEF2（對應 EF-G）",
+          "每加 1 個胺基酸消耗 4 個高能磷酸鍵當量（aaRS 耗 2 個、EF-Tu 耗 1 GTP、EF-G 耗 1 GTP）；肽鍵形成本身不耗 GTP"
+        ],
+        [
+          "終止因子 (Release factors) 與救援",
+          "RF1（認 UAA/UAG）、RF2（認 UAA/UGA）、RF3（趕走 RF1/2）、RRF + EF-G 拆解核糖體；受損無 stop codon 的 mRNA 靠 tmRNA 救援並加上降解標籤",
+          "單一 eRF1 辨識全部三個終止密碼子（UAA/UAG/UGA），eRF3 協助釋放",
+          "RF 與 EF-G 皆採「分子擬態（模擬 tRNA 形狀）」卡入核糖體 A 位點"
+        ],
+        [
+          "轉譯與轉錄耦合",
+          "轉錄與轉譯同步進行（Polysome 與 Expressome）",
+          "轉錄（核內）與轉譯（細胞質/ER）在空間與時間上完全分離",
+          "細菌沒有核膜故能同步進行，也是細菌 Trp operon 衰減調控（attenuation）的結構基礎"
+        ],
+        [
+          "蛋白質摺疊與降解系統",
+          "Chaperonin（GroEL/GroES 雙桶交替，每個循環耗 7 ATP）；蛋白酶體樣複合體與 tmRNA 標記降解",
+          "Hsp70 / Chaperonin 輔助摺疊；Ubiquitin 標記（E1 耗 ATP 活化 → E2 傳遞 → E3 接至 Lys）→ 送入 26S proteasome 分解，DUBs 回收泛素",
+          "胞外內吞需 Clathrin/Caveolin 與 Dynamin 掐斷囊泡；N-end rule 決定蛋白半衰期"
+        ],
+        [
+          "蛋白質靶向定位 (Targeting)",
+          "無內質網與細胞核，靠 SecB（伴護）→ SecA（ATPase）→ SecYEG 通道輸出至內膜/周質/外膜",
+          "ER 訊號序列（13–36 aa）由 SRP（耗 GTP）暫停轉譯帶往 ER，進入後由 Signal peptidase 切除；NLS（4–8 aa 鹼性 Lys/Arg）**不切除**；溶小體酵素在 cis-Golgi 加 M6P",
+          "🔥 考點：ER signal peptide 到達後「會被切除」，NLS「不會被切除」（因有絲分裂核膜瓦解後須重複入核）；N-linked 醣基化在 ER、O-linked 在 Golgi"
+        ],
+        [
+          "抗生素與毒素選擇性",
+          "Tetracycline（擋細菌 A 位點）、Chloramphenicol（抑細菌/粒線體 50S 肽基轉移）、Streptomycin（低濃度誤讀、高濃度抑起始）",
+          "Cycloheximide（專抑真核 80S 肽基轉移）、Diphtheria toxin（ADP-ribosylation 抑 eEF2）、Ricin（去嘌呤 28S rRNA 抑 60S）、Tunicamycin（抑 Dolichol N-醣基化）",
+          "Puromycin 模擬 AA-tRNA 3' 端進 A 位點，對「原核與真核皆有效」；Chloramphenicol 亦會影響真核粒線體（因粒線體核糖體似 70S）"
+        ]
+      ],
+      "traps": [
+        "🔥 陷阱一：核糖體「只校對密碼子－反密碼子配對」，完全不檢查 tRNA 上接的胺基酸是否正確！胺基酸的忠實度完全由 Aminoacyl-tRNA synthetase（aaRS）的校對機制把關。",
+        "🔥 陷阱二：細菌起始胺基酸 fMet 並非直接接上 tRNA，而是先接上 Met 成 Met-tRNA^fMet，再由 Transformylase 進行甲醯化。",
+        "🔥 陷阱三：Svedberg 單位（S）反映顆粒大小與形狀，不具線性加減性（30S + 50S = 70S；40S + 60S = 80S）。",
+        "🔥 陷阱四：ER 訊號序列在進入 ER 腔後會被 signal peptidase 切除，但細胞核定位序列（NLS）不會被切除，以便細胞分裂後核蛋白能重新入核。"
+      ]
+    }
+  ],
+  "crossTables": [
+    {
+      "title": "3.1 遺傳疾病與缺乏酵素總表",
+      "headers": [
+        "疾病名稱",
+        "缺乏／異常酵素或基因",
+        "生化機制與臨床特徵",
+        "出處"
+      ],
+      "rows": [
+        [
+          "乳清酸尿症 (Orotic aciduria)",
+          "Orotate phosphoribosyltransferase / Orotidylate decarboxylase（雙功能蛋白 UMPS）",
+          "嘧啶 de novo 合成受阻，大量乳清酸（orotate）堆積並從尿液排出，伴隨巨球性貧血與生長遲緩",
+          "Ch.2 Slide 26｜27:11"
+        ],
+        [
+          "腺苷去胺酶缺乏症 (ADA Deficiency / SCID)",
+          "Adenosine deaminase (ADA)（體染色體隱性）",
+          "deoxyadenosine 無法分解轉為大量 dATP（暴增 ~100 倍）→ 強烈抑制 RNR → 其他 dNTPs 匱乏 → DNA 合成停擺 → T/B 淋巴球無法發育（嚴重複合型免疫缺乏症 SCID）",
+          "Ch.2 Slide 55｜70:20"
+        ],
+        [
+          "萊施－尼漢症候群 (Lesch-Nyhan Syndrome)",
+          "Hypoxanthine-guanine phosphoribosyltransferase (HPRT)（X-linked recessive）",
+          "無法回收 hypoxanthine/guanine → PRPP 大量堆積 + de novo 過度活化 → 高尿酸血症（痛風/腎損傷）＋ 嚴重神經行為異常（運動失調、智能障礙、強迫性自殘啃咬手指嘴唇）",
+          "Ch.2 Slide 59｜74:33"
+        ],
+        [
+          "痛風 (Gout)",
+          "多因腎臟尿酸排泄不足（underexcretion）；少數因 PRPP synthetase 過活化或部分 HPRT 缺乏",
+          "人類缺乏 urate oxidase，高尿酸血症導致單鈉尿酸結晶（monosodium urate）沉積於關節（劇痛發炎）與腎小管（腎損傷）",
+          "Ch.2 Slide 60｜77:15"
+        ],
+        [
+          "葉酸缺乏／胎兒神經管缺陷 (NTDs)",
+          "葉酸（N⁵,N¹⁰-methylene-THF）供應不足",
+          "Thymidylate synthase 無法將 dUMP 轉為 dTMP → dUMP/dUTP 上升 → Uracil 誤摻入 DNA → 修復切除引發 DNA 斷裂 → 癌症、心血管病變與胎兒神經管缺陷",
+          "Ch.2 Slide 46｜64:30"
+        ],
+        [
+          "著色性乾皮症 (Xeroderma Pigmentosum, XP)",
+          "XPA–XPG 基因突變（NER 核苷酸切除修復路徑）",
+          "無法修復紫外線（UV）引起的嘧啶二聚體（cyclobutane pyrimidine dimer / 6-4 photoproduct），極度光敏感且極易罹患皮膚癌",
+          "Ch.4 Slide 98｜76:33"
+        ],
+        [
+          "變異型著色性乾皮症 (XP-Variant, XP-V)",
+          "DNA Polymerase η（跨損傷合成 TLS 聚合酶）",
+          "喪失無誤越過 UV T–T dimer 的能力，被迫改採其他易錯旁路聚合酶導致突變暴增與皮膚癌",
+          "Ch.4 Slide 97–98｜76:33"
+        ],
+        [
+          "遺傳性非息肉性大腸癌 (HNPCC / Lynch Syndrome)",
+          "hMLH1, hMSH2（MMR 錯配修復路徑）",
+          "無法修復 DNA 複製過程中的鹼基錯配與微衛星不穩定性，導致早發性大腸癌與子宮內膜癌等",
+          "Ch.4 Slide 98｜76:33"
+        ],
+        [
+          "遺傳性乳癌與卵巢癌 (Breast & Ovarian Cancer)",
+          "BRCA1, BRCA2（DSB 同源重組修復路徑）",
+          "無法正常裝載 Rad51 執行雙股斷裂（DSB）的無誤同源重組修復，基因體不穩定性大幅上升",
+          "Ch.4 Slide 98｜76:33"
+        ],
+        [
+          "漸凍人症 (ALS)／癲癇／憂鬱症",
+          "ADARs（雙股 RNA A → I 編輯酵素）",
+          "神經系統 dsRNA（特別是 Alu 元件）A→I 編輯失常，影響離子通道等蛋白功能，與 ALS 及癲癇密切相關",
+          "Ch.6 Slide 33｜26:00"
+        ],
+        [
+          "溶小體儲積症 (如 I-cell Disease)",
+          "GlcNAc phosphotransferase（cis-Golgi 酵素）",
+          "無法為溶小體水解酶的 Mannose 加上磷酸根形成 M6P 標籤，導致溶小體酵素無法被 M6P 受體送往溶小體而誤分泌至細胞外",
+          "Ch.6 Slide 128｜79:30"
+        ],
+        [
+          "唐氏症 (Trisomy 21) 等非整倍體",
+          "減數分裂同源重組失敗或染色體不分離 (Nondisjunction)",
+          "減數分裂第一期（Prophase I）若未形成交叉（chiasmata）連結同源染色體，易導致分離錯誤產生非整倍體配子",
+          "Ch.4 Slide 109–110｜86:06"
+        ]
+      ]
+    },
+    {
+      "title": "3.2 抗癌藥、抗生素與臨床藥物靶點總表",
+      "headers": [
+        "藥物／抑制劑",
+        "作用對象 (原核/真核)",
+        "分子靶點與抑制機制",
+        "出處"
+      ],
+      "rows": [
+        [
+          "Allopurinol (→ Oxypurinol)",
+          "真核（人類痛風）／非洲錐蟲",
+          "在 Xanthine oxidase 活性位被轉為 Oxypurinol 緊密結合抑制，使代謝停在較易溶的 Hypoxanthine/Xanthine；亦可干擾缺乏 de novo 路徑的非洲錐蟲 salvage",
+          "Ch.2 Slide 62, 69｜78:15"
+        ],
+        [
+          "5-Fluorouracil (5-FU → FdUMP)",
+          "真核（抗癌化療）",
+          "經 salvage 轉為 FdUMP，與 Thymidylate synthase 及 N⁵,N¹⁰-methylene-THF 形成死端共價複合體（自殺型失活），阻斷 dTMP 合成（常併用 Leucovorin 增強）",
+          "Ch.2 Slide 67｜82:08"
+        ],
+        [
+          "Methotrexate (MTX) / Aminopterin",
+          "真核（抗癌化療）",
+          "葉酸類似物，競爭性抑制人類 DHFR（親和力比 DHF 高 ~100 倍），阻斷 THF 再生並間接停止 dTMP 合成",
+          "Ch.2 Slide 68｜82:55"
+        ],
+        [
+          "Trimethoprim",
+          "原核（細菌抗生素）",
+          "專一性競爭抑制細菌 DHFR（對細菌親和力比對人類高近 100,000 倍），選擇性阻斷細菌 dTMP 合成",
+          "Ch.2 Slide 68｜82:55"
+        ],
+        [
+          "Azaserine / Acivicin",
+          "原核 & 真核（抗癌／研究）",
+          "Glutamine 類似物，不可逆抑制嘌呤與嘧啶合成中的 Glutamine amidotransferases",
+          "Ch.2 Slide 65｜80:40"
+        ],
+        [
+          "Coumarins (Novobiocin)",
+          "原核（細菌抗生素）",
+          "競爭性抑制細菌 Type II topoisomerase（DNA gyrase / Topo IV）的 ATP 結合位",
+          "Ch.3 Slide 69｜83:11"
+        ],
+        [
+          "Quinolones / Fluoroquinolones (Ciprofloxacin)",
+          "原核（細菌抗生素，治炭疽）",
+          "抑制細菌 DNA gyrase 與 Topo IV，阻斷最後一步 DNA 斷裂端的重新接合（religation）",
+          "Ch.3 Slide 69｜83:11"
+        ],
+        [
+          "Camptothecin / Irinotecan / Topotecan",
+          "真核（人類抗癌藥）",
+          "穩定人類「Topo I–DNA 切斷共價複合體」，阻斷單股斷裂重接（Irinotecan 治大腸癌、Topotecan 治卵巢癌）",
+          "Ch.3 Slide 69｜83:11"
+        ],
+        [
+          "Doxorubicin / Etoposide / Ellipticine",
+          "真核（人類抗癌藥）",
+          "抑制人類 Topo II（穩定雙股切斷共價複合體），累積 DNA 雙股斷裂誘導癌細胞凋亡",
+          "Ch.3 Slide 69｜83:11"
+        ],
+        [
+          "Acyclovir (→ acyclo-GTP)",
+          "病毒（HSV 疱疹病毒）",
+          "無 3'-OH 的鳥嘌呤類似物，優先被病毒 Thymidine kinase 磷酸化活化，競爭抑制病毒 DNA Pol 並造成鏈終止",
+          "Ch.4 Slide 73｜57:30"
+        ],
+        [
+          "AZT / DDI",
+          "病毒（HIV 反轉錄病毒）",
+          "缺 3'-OH 的核苷類似物，磷酸化後競爭性抑制 HIV Reverse transcriptase 並終止病毒 cDNA 延長",
+          "Ch.5 Slide 96｜78:40"
+        ],
+        [
+          "Rifampin",
+          "原核（細菌，治肺結核 TB 第一線）",
+          "結合細菌 RNA polymerase 的 β 次單元，阻斷 promoter clearance（不影響真核 RNAP）",
+          "Ch.5 Slide 39｜32:42"
+        ],
+        [
+          "α-Amanitin",
+          "真核（毒蘑菇毒素）",
+          "結合真核 RNA Pol II 活性位阻斷延長（高劑量抑 Pol III）；真核 Pol I 與細菌 RNAP 具抗性",
+          "Ch.5 Slide 39｜32:42"
+        ],
+        [
+          "Actinomycin D / Acridine",
+          "原核 & 真核（抗癌／研究）",
+          "嵌入（intercalate）雙股 DNA 的 G≡C 鹼基對之間，使雙螺旋變形並阻斷 RNAP 延長",
+          "Ch.5 Slide 39｜32:42"
+        ],
+        [
+          "Puromycin",
+          "原核 & 真核（抗生素／研究）",
+          "化學結構模擬 AA-tRNA 3' 端，直接進入核糖體 A 位點接上新生肽鏈並造成轉譯提早終止",
+          "Ch.6 Slide 113｜71:38"
+        ],
+        [
+          "Tetracycline / Chloramphenicol / Streptomycin",
+          "原核（細菌 70S 抗生素）",
+          "Tetracycline 阻斷 30S A 位點；Chloramphenicol 抑制 50S peptidyl transferase（亦影響粒線體）；Streptomycin 致誤讀（低濃度）與抑起始（高濃度）",
+          "Ch.6 Slide 114–115｜72:16"
+        ],
+        [
+          "Cycloheximide / Diphtheria toxin / Ricin",
+          "真核（80S 轉譯抑制劑／毒素）",
+          "Cycloheximide 抑 80S 肽基轉移；白喉毒素 ADP-ribosylation 修飾 eEF2 的 diphthamide 使之失活；Ricin 將 28S rRNA 特定 A 去嘌呤使 60S 失活",
+          "Ch.6 Slide 115–116｜72:30"
+        ],
+        [
+          "Tunicamycin（衣黴素）",
+          "真核（細胞研究抑制劑）",
+          "模擬 UDP-GlcNAc，直接阻斷 Dolichol phosphate 合成 N-linked 核心寡醣的第一步，誘發 ER stress",
+          "Ch.6 Slide 126｜78:36"
+        ]
+      ]
+    },
+    {
+      "title": "3.3 跨章關鍵數字、酵素與結構速查表",
+      "headers": [
+        "項目／分子",
+        "關鍵數值或特徵",
+        "考試重點／備註",
+        "出處"
+      ],
+      "rows": [
+        [
+          "B-DNA 雙螺旋參數",
+          "右手螺旋、10.5 bp/turn、螺距 36 Å (3.6 nm)、鹼基間距 3.4 Å、直徑 ~20 Å、C2'-endo",
+          "生理條件標準構形；A-DNA 採 C3'-endo (2.6 Å/bp)；Z-DNA 為左手鋸齒狀 (3.7 Å/bp, purine syn / pyrimidine anti)",
+          "Ch.1 Slide 35–41｜33:20"
+        ],
+        [
+          "核酸熱穩定性排序",
+          "dsRNA > RNA–DNA hybrid > dsDNA（相同序列下）",
+          "因 RNA 具 2'-OH 與 C3'-endo（A-form）且 base stacking 較強；雙螺旋穩定主因為「金屬陽離子屏蔽」+「base stacking」（非氫鍵）",
+          "Ch.1 Slide 38, 58｜34:10"
+        ],
+        [
+          "ATP 高能鍵水解 ΔG°'",
+          "Phosphoanhydride bond ≈ 30 kJ/mol（共 2 個）；Phosphoester bond ≈ 14 kJ/mol（1 個）",
+          "DNA/RNA 合成消耗 NTP 釋出 PPi，靠 PPi → 2 Pi 水解驅動反應向右",
+          "Ch.1 Slide 80｜87:43"
+        ],
+        [
+          "細胞內 dNTP/NTP 庫存與尿酸產量",
+          "dNTP/NTP 庫存 ≤ 複製基因組所需的 1%；人類每日產生尿酸 ~0.6 g/day",
+          "極低庫存迫使核苷酸合成必須與 DNA 複製同步，使該路徑成為極佳的抗癌靶點",
+          "Ch.2 Slide 6, 52｜05:05"
+        ],
+        [
+          "RNR (Ribonucleotide Reductase)",
+          "α₂β₂ 四聚體；受質為「NDP → dNDP」；β₂ 含 Fe³⁺ 穩定 Tyr¹²² 自由基",
+          "最終還原力來自 NADPH（經 Thioredoxin / Glutaredoxin）；高濃度 dATP 誘導形成無活性 α₄β₄ 環",
+          "Ch.2 Slide 35–42｜37:33"
+        ],
+        [
+          "細胞內超螺旋密度 (σ)",
+          "σ = ΔLk / Lk₀ ≈ −0.05 ~ −0.07（欠旋 5–7%）",
+          "Lk₀ = bp ÷ 10.5；Type I 切單股 (ΔLk = ±1, 免 ATP)；Type II 切雙股 (ΔLk = ±2, 耗 ATP)",
+          "Ch.3 Slide 40–46｜42:40"
+        ],
+        [
+          "核小體 (Nucleosome) 與組蛋白",
+          "核心八聚體 (2× H2A/H2B/H3/H4) 纏繞 146 bp + H1 linker ≈ 200 bp（左手螺線管）",
+          "組蛋白富含 Lys/Arg (~25% 正電)，H3/H4 最保守；每纏繞一個核小體並消除正超螺旋後淨結果 ΔLk = −1",
+          "Ch.3 Slide 59–63｜74:18"
+        ],
+        [
+          "人類基因體與轉錄比例",
+          "~3.1 × 10⁹ bp、~20,000 蛋白基因；Exons ~1.5%、Introns+Exons ~30%、轉錄比例 ~76%",
+          "大量轉錄產物為 ncRNA；E. coli 為 4.64 × 10⁶ bp、~4,300 蛋白基因",
+          "Ch.3 Slide 10, 22; Ch.5 Slide 5"
+        ],
+        [
+          "DNA 複製忠實度三道防線",
+          "鹼基選擇 (10⁴–10⁵) × 3'→5' 校對 (10²–10³) × MMR (10²–10³) = 總錯誤率 10⁻⁹–10⁻¹⁰",
+          "相較下蛋白質合成錯誤率 ~10⁻⁴、反轉錄酶錯誤率 ~1/20,000（無 3'→5' 校對）",
+          "Ch.4 Slide 28; Ch.5 Slide 93; Ch.6 Slide 60"
+        ],
+        [
+          "E. coli DNA Pol III vs Pol I",
+          "Pol III：250–1,000 nt/s，processivity ≥ 500,000；Pol I：10–20 nt/s，processivity 3–200",
+          "Pol I 獨具 5'→3' exonuclease（移除引子）；切除後剩餘片段為 Klenow fragment（留聚合與 3'→5' 校對）",
+          "Ch.4 Slide 31–32｜21:50"
+        ],
+        [
+          "Okazaki 片段與 NER 切除長度",
+          "Okazaki：細菌 1,000–2,000 nt vs 真核 150–200 nt；NER：細菌 12–13 nt vs 真核 27–29 nt",
+          "E. coli MMR 單次錯配可切除長達 ~1,000 bp；細菌 NER 切 3' 第 5 鍵/5' 第 8 鍵，真核切 3' 第 6 鍵/5' 第 22 鍵",
+          "Ch.4 Slide 13, 86–87｜67:25"
+        ],
+        [
+          "Transcription Bubble 與 Pol II CTD",
+          "Transcription bubble ~17 bp（含 ~8 bp RNA–DNA hybrid）；CTD 七肽 (-YSPTSPS-) 酵母 26 次、人類 52 次",
+          "細菌轉錄起始不需 ATP 解旋；真核需 TFIIH 耗 ATP 解旋並磷酸化 CTD",
+          "Ch.5 Slide 11, 31｜25:40"
+        ],
+        [
+          "mRNA 加尾與剪接保守序列",
+          "Poly(A) 訊號：(5')AAUAAA(3') 下游 10–30 nt 切割（GU 區上游 20–40 nt）；剪接位點：5' GU、3' AG",
+          "PAP 不需模板直接接 A；lariat 中的 branch-point A 同時連接三個磷酸二酯鍵（2'、3'、5'）",
+          "Ch.5 Slide 56, 59, 67｜52:30"
+        ],
+        [
+          "遺傳密碼與 tRNA 最低需求",
+          "4³ = 64 種密碼子（3 個終止：UAA/UAG/UGA）；ORF ≥ 50 codons；理論最少需 32 種 tRNA",
+          "隨機序列平均每 64/3 ≈ 21 個密碼子遇終止；tRNA 長度 73–93 nt，5' 端為 pG、3' 端必為 CCA(3')",
+          "Ch.6 Slide 16, 25, 47｜17:43"
+        ],
+        [
+          "核糖體組成與催化中心",
+          "65% rRNA + 35% 蛋白；催化中心 18 Å 內無蛋白，由 23S rRNA (A2451) / 28S rRNA 催化",
+          "細菌 70S = 30S (16S) + 50S (5S+23S)；真核 80S = 40S (18S) + 60S (5S+5.8S+28S)",
+          "Ch.6 Slide 38, 41, 87｜29:20"
+        ],
+        [
+          "轉譯能量消耗與 Chaperonin",
+          "每形成 1 個肽鍵消耗 ≥ 4 個高能磷酸鍵當量（aaRS 2 + EF-Tu 1 + EF-G 1）；GroEL/GroES 每個循環耗 7 ATP",
+          "消耗大量 ATP/GTP 主要是為了確保轉譯的忠實度（fidelity）與正確摺疊",
+          "Ch.6 Slide 98, 102｜60:13"
+        ],
+        [
+          "ER Signal Sequence vs NLS",
+          "ER 訊號：13–36 aa（N 端正電 + 10–15 aa 疏水核 + C 端切割區，入腔後切除）；NLS：4–8 aa（富含 Lys/Arg，不切除）",
+          "SRP 結合訊號序列於 ~70 aa 處暫停轉譯（耗 GTP）；NLS 保留供有絲分裂核膜重組後再次入核",
+          "Ch.6 Slide 121–129｜80:20"
+        ]
+      ]
+    }
+  ],
+  "untestedRadar": [
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 7｜05:41",
+      "content": "**核苷酸內部兩大共價鍵**：老師提醒「名詞自己記一下」——五碳糖 **C-1'** 接嘧啶 **N-1** 或嘌呤 **N-9** 稱為 **N-β-glycosyl bond**；磷酸根接 **C-5'** 稱為 **Phosphoester bond**。",
+      "tag": "⚡ 未出高危預測（口頭叮嚀「名詞自己記一下」）"
+    },
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 10｜08:31",
+      "content": "**五碳糖 C-2' 差異與糖環皺摺（Sugar pucker）**：停留 2.7 分鐘強調 DNA（C-2' 為 H）與 RNA（C-2' 為 OH）是最重要的差異，且會影響糖環 **C2'-endo / C3'-endo** 構型。",
+      "tag": "⚡ 未出高危預測（長時停留 2.7 分鐘）"
+    },
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 30｜28:30",
+      "content": "**Avery-MacLeod-McCarty 實驗**：停留 2.0 分鐘逐管拆解——加 Protease 或 RNase 仍能轉型，唯獨加 **DNase** 去除 DNA 後轉型消失，證明 **DNA 為遺傳物質**。",
+      "tag": "⚡ 未出高危預測（長時停留 2.0 分鐘）"
+    },
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 41｜37:21",
+      "content": "**B / A / Z-form DNA 構型比較**：停留 2.5 分鐘強調 **B-form**（右旋、3.4 Å、**C2'-endo**、anti）、**A-form**（緊密、2.6 Å、**C3'-endo**、anti，脫水較穩定）與 **Z-form**（左旋鋸齒狀、3.7 Å、purine 為 **syn** / pyrimidine 為 **anti**）。",
+      "tag": "⚡ 未出高危預測（長時停留 2.5 分鐘＋強調「很重要」）"
+    },
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 43｜40:53",
+      "content": "**回文序列（Palindrome）與特殊二級結構**：老師直指「很重要，都是回文序列造成的」——反向重複序列可形成 **hairpin（髮夾）**與 **cruciform（十字架）**，也是限制酶辨識位點（對照 Mirror repeat 不會形成二級結構）。",
+      "tag": "⚡ 未出高危預測（口頭強調「很重要」）"
+    },
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 56｜60:51",
+      "content": "**融解溫度 Tₘ 與雙股穩定性**：Tₘ 定義為 **50% DNA 變性**的溫度；G+C 有 3 個氫鍵故 **GC content 越高 Tₘ 越高**，而 **AT-rich** 區域較容易先行解鏈。",
+      "tag": "⚡ 未出高危預測（定義＋課本例題比較）"
+    },
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 71｜75:20",
+      "content": "**Sanger 定序核心 ddNTP 與長短讀長差異**：老師強調「很重要的一個就是 **ddNTP**」，缺乏 3'-OH 導致鏈延伸終止；後續對比 Illumina 短讀長（約 100–300 bp）與 SMRT 長讀長（1–4 萬 bp）。",
+      "tag": "⚡ 未出高危預測（口頭強調「很重要」）"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 6｜05:02",
+      "content": "**Metabolons（代謝體）與低庫存特性**：停留 2.3 分鐘強調傳統路徑與代謝體的最大差別在於酵素聚集以提升催化效率，避免不穩定中間物擴散；細胞內游離核苷酸庫存極少（約 ≤ 1%）。",
+      "tag": "⚡ 未出高危預測（長時停留 2.3 分鐘＋強調「重要特徵」）"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 14｜14:07",
+      "content": "**IMP → AMP / GMP 的交叉供能**：老師強調「**重點就是紅色的**」——**IMP → AMP 需要 GTP**；**IMP → GMP 需要 ATP**，藉此互相牽制以維持 A 與 G 的平衡。",
+      "tag": "⚡ 未出高危預測（口頭強調「重點就是紅色的」）"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 22｜23:30",
+      "content": "**CPS I vs CPS II 定位與功能差異**：**CPS I** 位於**粒線體**，參與 **urea cycle**；**CPS II** 位於**細胞質**，參與 **pyrimidine synthesis**（真核前三個酵素融合為 **CAD**）。",
+      "tag": "⚡ 未出高危預測（雙酵素經典對比）"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 35｜37:33",
+      "content": "**RNR 的受質為 NDP（二磷酸核苷）**：老師兩度強調「**這邊很重要，關鍵是 Diphosphate**」——Ribonucleotide reductase 只能將 **NDP → dNDP**，而非 NMP 或 NTP；最終還原力由 Thioredoxin / Glutaredoxin 系統提供。",
+      "tag": "⚡ 未出高危預測（口頭兩度強調「關鍵是 Diphosphate」）"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 39｜44:12",
+      "content": "**RNR α 亞基雙調控位點**：停留 2.3 分鐘（Slide 40 續講 2.2 分鐘）說明 **Primary regulation site** 決定酵素整體開關（ATP 活化、dATP 抑制），**Substrate specificity site** 決定偏好還原哪一種受質（A/G/C/U 平衡）。",
+      "tag": "⚡ 未出高危預測（連續兩頁長時停留 4.5 分鐘）"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 45｜62:41",
+      "content": "**Thymidylate synthase 與葉酸循環**：催化 **dUMP → dTMP**，甲基來自 **N⁵,N¹⁰-methylene-THF**；老師強調「**為什麼這很重要？因為跟葉酸有關**」，缺乏葉酸會直接影響 DNA 合成。",
+      "tag": "⚡ 未出高危預測（口頭強調「葉酸很重要」）"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 66｜81:23",
+      "content": "**5-FU / FdUMP 與 Glutamine 類似物抗癌機轉**：老師強調「**這幾個藥物都很重要**」——**5-FU** 經 salvage 轉為 **FdUMP** 共價抑制 Thymidylate synthase；**Azaserine / Acivicin** 為 Glutamine 類似物（Slide 65），抑制嘌呤合成轉胺反應。",
+      "tag": "⚡ 未出高危預測（口頭強調「這幾個藥物都很重要」）"
+    },
+    {
+      "chapter": "Ch.3",
+      "ref": "Slide 32｜27:30",
+      "content": "**為何細胞內 DNA 維持 Underwound 狀態（兩大重點＋轉錄雙域）**：老師明言「**重點也很重要**」——**(1)** 形成 supercoil 才能塞進微小細胞空間；**(2)** 讓兩股較容易 **strand separation**，利於複製與轉錄。並特別指著紅字圖示：**轉錄／複製泡前方**產生 **overwinding（positive supercoils，較難解開需 topo 幫忙）**，**後方**產生 **underwinding（negative supercoils）**。",
+      "tag": "⚡ 未出高危預測（老師標紅強調）"
+    },
+    {
+      "chapter": "Ch.3",
+      "ref": "Slide 40｜39:00",
+      "content": "**Linking Number（Lk）公式與 Nick 定義**：$Lk_0 = \\text{bp} / 10.5$（例：2,100 bp → 200），少兩圈則 $Lk = 198$、$\\Delta Lk = Lk - Lk_0 = -2$。老師強調**唯有閉合環狀（closed circular）DNA 才能討論 Lk；一旦發生 nick（斷裂）即為 undefined**！**Slide 43｜42:40** 補充比連結差 $\\sigma = \\Delta Lk / Lk_0$，細胞內一般欠旋比例約 **5%–7%（−0.05 to −0.07）**。",
+      "tag": "⚡ 未出高危預測（計算必考公式）"
+    },
+    {
+      "chapter": "Ch.3",
+      "ref": "Slide 48｜60:51",
+      "content": "**細菌 Type I vs Type II（DNA gyrase）比較**：老師特別提醒「**我們剛剛要注意，我們講的都是細菌**」——細菌 **Type I**（Topo I/III）切單股、不耗 ATP、移除負超螺旋，**每次改變 $\\Delta Lk = +1$**；細菌 **Type II（DNA gyrase）** 切雙股、耗 ATP、**主動引入負超螺旋**（如 200 → 198 → 196），**每次改變 $\\Delta Lk = -2$**。",
+      "tag": "⚡ 未出高危預測（細菌酵素對照）"
+    },
+    {
+      "chapter": "Ch.3",
+      "ref": "Slide 55｜67:20",
+      "content": "**兩種負超螺旋構形（Plectonemic vs Solenoidal）**：老師強調 **solenoidal（左手螺旋狀）** 才是細胞內壓縮 DNA 的 **primary mechanism**（可被蛋白質穩定），而 plectonemic（右手互繞型，**Slide 54｜66:29**）僅縮減長度至約 40% 不足以塞入細胞。兩者可互相轉換且因無斷裂重接，**Lk 不會改變**。",
+      "tag": "⚡ 未出高危預測（構形必辨）"
+    },
+    {
+      "chapter": "Ch.3",
+      "ref": "Slide 63｜76:22",
+      "content": "**真核缺乏 DNA Gyrase 如何維持負超螺旋（Key Question）**：老師花近 3 分鐘反覆問「**聽得懂嗎？**」——DNA 以**左手螺旋（left-handed solenoidal）**纏繞 histone octamer，**bound 區產生負超螺旋**；因整體 Lk 不變，**unbound 區被迫互補產生正超螺旋**，再由 **topoisomerase（relax）消除該正超螺旋**，最後淨結果 $\\Delta Lk = -1$ 即維持負超螺旋！",
+      "tag": "⚡ 未出高危預測（老師重點提問）"
+    },
+    {
+      "chapter": "Ch.3",
+      "ref": "Slide 80｜94:35",
+      "content": "**Condensin 凝集染色體機制（花環結構）**：老師明言「**這張圖比較重要**」——在有絲分裂時，**condensin** 消耗 ATP 將 DNA 捲成**花環狀（rosette / loop）結構**並引入 **positive supercoils**，使染色體高度凝集（condense）。需與負責連結姊妹染色分體的 **cohesin** 區分。",
+      "tag": "⚡ 未出高危預測（老師點名圖表）"
+    },
+    {
+      "chapter": "Ch.4",
+      "ref": "Slide 25｜16:11",
+      "content": "**DNA 複製高準確度的關鍵（不止氫鍵！）**：老師連重複兩次「**構型很重要！不止 ATCG 氫鍵，幾何構型也很重要**」——DNA polymerase 活性中心會嚴格辨識 **Watson–Crick 鹼基對的幾何形狀（geometry）**，結合 3'→5' proofreading 與 MMR 才能達到 $10^9$–$10^{10}$ 僅錯 1 次。",
+      "tag": "⚡ 未出高危預測（老師連講兩次）"
+    },
+    {
+      "chapter": "Ch.4",
+      "ref": "Slide 31｜21:51",
+      "content": "**E. coli Pol I 獨有活性與 Clean Up（Nick Translation）**：Pol I 含量最豐富但速度慢、processivity 低（3–200），**主力複製酶其實是 Pol III（>500,000）**！但老師特別劃重點：**Pol I 獨具 5'→3' exonuclease 活性**，專門負責在岡崎片段間移除 RNA primer（**clean up / nick translation**），再由 DNA ligase 封口。",
+      "tag": "⚡ 未出高危預測（酵素分工必考）"
+    },
+    {
+      "chapter": "Ch.4",
+      "ref": "Slide 47｜35:10",
+      "content": "**如何確保細菌每個週期「只複製一次」？（雙重保險）**：老師連說兩次「**其實這個問題是很重要的**」——**(1) Hda（AAA+ ATPase）** 促進 DnaA-ATP 水解為無活性的 **DnaA-ADP**，阻止重新起始；**(2) GATC 腺嘌呤甲基化（Slide 48｜36:22）**：新複製完為 **hemimethylated DNA**，被 **SeqA** 隔離避免再次起始（且甲基化同時用於 MMR 辨識親代股與子代股）。",
+      "tag": "⚡ 未出高危預測（老師連說重要）"
+    },
+    {
+      "chapter": "Ch.4",
+      "ref": "Slide 63｜46:05",
+      "content": "**細菌複製終止：*Ter* 位點與 Tus 蛋白**：染色體末端具特殊 ~20 bp 序列 ***Ter***，與 **Tus protein** 結合後形成單向阻障，使複製叉停止於終止區；兩側會合完成後形成如兩個戒指套住的 catenanes，再由 **Topo IV** 解開。",
+      "tag": "⚡ 未出高危預測（起始終止對照）"
+    },
+    {
+      "chapter": "Ch.4",
+      "ref": "Slide 91｜70:30",
+      "content": "**Direct Repair：自殺式 MGMT vs 可重複使用 AlkB**：老師特別強調 **$O^6$-methylguanine-DNA methyltransferase（MGMT）**「**處理完甲基後就永久 inactivated，只能使用一次！**」；相對地，**AlkB**（需 **Fe²⁺** 參與，**Slide 92｜71:20**）修補甲基化 A/C 時是可逆／可一直重複使用的酵素。",
+      "tag": "⚡ 未出高危預測（老師特別區分）"
+    },
+    {
+      "chapter": "Ch.4",
+      "ref": "Slide 94｜73:00",
+      "content": "**細菌 SOS Response（緊急易錯跨損傷修復）**：嚴重 DNA 損傷時，**RecA** 結合 ssDNA 並促進 **LexA repressor** 被切掉（解除抑制），誘導 *uvrA/B*、*umuC/D* 等基因與易錯的 **DNA Pol IV、Pol V** 進行急救式跨損傷合成（TLS）。（*註：亦跨章命中 **BM114 Q43***）",
+      "tag": "⚡ 未出高危預測（跨章高頻考點）"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 21｜19:32",
+      "content": "**替代 σ 因子：σ⁷⁰ vs. σ³²（Heat Shock）**：老師特別重申「為什麼說 σ 很重要」，因為細菌可透過更換不同 σ variant 轉錄特定基因；**σ³²** 專一辨識 **heat shock promoter**，啟動熱休克反應基因（亦跨題命中 **BM114 Q41**）。",
+      "tag": "⚡ 未出高危預測（跨題 BM114 Q41）"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 15｜09:51",
+      "content": "**RNAP 無 Proofreading 高錯誤率（停留 2.0 分）**：老師花長篇解釋為何 RNAP 錯誤率比 DNA polymerase 高卻影響不大——因為細胞會合成大量 **RNA copies** 且 RNA 終究會被 **degrade**，傷害遠小於永久突變的 DNA。",
+      "tag": "⚡ 未出高危預測（長停留核心觀念）"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 17｜12:41",
+      "content": "**細菌啟動子共有序列（−10 / −35 / UP element）**：老師逐一唸出 **−10 區 TATAAT（Pribnow box）**、**−35 區 TTGACA** 以及上游 AT-rich 的 **UP element（Upstream element）**，為原核啟動子辨識必背座標。 起始時 σ 導引形成 closed complex → −10 區局部解旋為 open complex → promoter clearance [Slide 19｜16:32]。",
+      "tag": "⚡ 未出高危預測（座標高頻考點）"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 23｜21:00",
+      "content": "**ρ-Independent（Intrinsic）終止子特徵**：與 BM114 Q25 對照，老師指圖強調兩大結構特徵：(1) 形成 **RNA hairpin**；(2) 緊接著連續 **U 殘基（UUU…）**與 DNA 的 A 配對最弱，促使 mRNA 脫落。",
+      "tag": "⚡ 未出高危預測（與 Q25 對比熱區）"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 33｜27:26",
+      "content": "**真核 GTFs（TBP / TFIIB / TFIIH）與 CTD 重複序列**：老師特別指出紅色標記的蛋白很重要：**TBP** 辨識 TATA box，而 **TFIIH / CTD（重複序列尾巴）**更是調控起始與延伸轉換的核心，與原核最大差異即在 CTD（Slide 37｜31:39）。",
+      "tag": "⚡ 未出高危預測（老師連提 3 次重要）"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 67｜52:31",
+      "content": "**Poly(A) 訊號切位與 PAP（停留 1.5 分）**：老師明確唸出切位兩側訊號——**AAUAAA 下游 10–30 nt** 與 **GU-rich 上游 20–40 nt** 之間即為切割處，隨後由 **Poly(A) polymerase（PAP）**無模板加上 poly(A) tail。",
+      "tag": "⚡ 未出高危預測（數字與酵素考點）"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 58｜48:12",
+      "content": "**Spliceosome 組成階層（snRNA + Protein = snRNP）**：老師特別說「**我們在今天上課的時候都會特別強調**」組裝關係圖——**snRNA + protein 組成 snRNP**，再由多個 **snRNPs + 其他蛋白**組成 **spliceosome**。",
+      "tag": "⚡ 未出高危預測（老師明講特別強調）"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 38｜29:21",
+      "content": "**Ribosome 成分比例（65% rRNA / 35% 蛋白）**：老師開場即喊「**我們必須非常注意的是**」，核糖體裡面最多成分其實是 **rRNA（佔 65%）**，蛋白質只佔 **35%**，並強調細菌為 **30S（16S）+ 50S（5S/23S）**。",
+      "tag": "⚡ 未出高危預測（老師高分貝提醒）"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 87｜53:33",
+      "content": "**23S rRNA 才是 Peptidyl Transferase 催化核心（Ribozyme）**：老師要求建立核心觀念——「**RNA 才是真正參與 peptide bond formation 的關鍵，不是 protein**」，並結合 Slide 41 指出凹槽裡幾乎沒有蛋白。",
+      "tag": "⚡ 未出高危預測（經典觀念必考題）"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 80｜51:41",
+      "content": "**原核（SD 配對）vs. 真核（eIF4F + 48S Scanning）差異**：老師叮嚀「**要記得兩個不一樣的地方**」——細菌靠 **SD sequence + 16S rRNA** 找 AUG；真核則靠 **eIF4F complex** 帶入 mRNA [Slide 78｜50:49]，再以 **scanning** 方式找 AUG。",
+      "tag": "⚡ 未出高危預測（與 Q35 對比熱區）"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 23｜16:33",
+      "content": "**Wobble Hypothesis 與第三鹼基彈性配對**：密碼子前兩碼遵循 Watson–Crick 配對，但 **codon 第三碼（與 anticodon 第一碼）**不必嚴格遵循；老師於 Slide 26 強調其好處是減少所需 tRNA 種類，並讓 tRNA **快速進出**。",
+      "tag": "⚡ 未出高危預測（與 Q31 高度連動）"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 115｜72:52",
+      "content": "**Streptomycin 濃度效應與 Diphtheria Toxin（白喉毒素）**：老師特別區分 **Streptomycin** 在**低濃度造成 misreading、高濃度 inhibit initiation**；**Diphtheria toxin** 則針對**真核 EF2** 進行抑制。",
+      "tag": "⚡ 未出高危預測（抗生素未出重點）"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 124｜77:51",
+      "content": "**N-linked（ER）vs. O-linked（Golgi）醣基化地點**：配合 BM114 Q38，老師明確對照 **N-linked 醣基化主要發生在 ER lumen**（接在 Asn 上，Slide 125｜78:25）；**O-linked 醣基化主要發生在 Golgi**。",
+      "tag": "⚡ 未出高危預測（地點對比高危題）"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 130｜81:11",
+      "content": "**核輸入機制：NLS 與 Ran-GTP / Importin**：老師指出蛋白質進入細胞核的**關鍵是靠 NLS（nuclear localization signal）**，由 importin 辨識送入後，再由 **Ran-GTP**（Whisper 誤作 GDP）促使 cargo 釋放並回收。",
+      "tag": "⚡ 未出高危預測（靶向運輸未出題）"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 6｜04:40",
+      "content": "**Negative / Positive regulation 嚴格定義**：老師反覆強調「**不要管它是 turn on 還是 turn off，只要是靠 repressor 參與調控，就叫 negative regulation**」；同理（**Slide 8｜06:45**）「**只要是 activator 參與的，我們都叫 positive regulation**」。多選題極易用「turn on = positive」偷換概念。",
+      "tag": "⚡ 未出高危預測"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 10｜08:20",
+      "content": "**原核 vs 真核調控總表與 Operon 結構**：老師連強調兩次「**這個差異要知道**」——細菌為 **Operon / Polycistronic**（one promoter → multiple genes），真核為 **Individual / Monocistronic**（one promoter → one gene）；且真核有 chromatin 包覆故較少用 repressor，enhancer / activator 常離 promoter 很遠，必須靠 **DNA looping（architectural regulation）**與 **co-activator**。",
+      "tag": "⚡ 未出高危預測"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 15｜12:20",
+      "content": "***lac* operon 真正 inducer、basal level 與 IPTG**：「**再重複一次：allolactose 才是真正的 inducer，不是 lactose！**」由 LacZ（β-galactosidase）異構化產生；實驗改用 **IPTG**（結構類似且不會被分解）。且老師用「水龍頭關不緊」強調無乳糖時仍有 **basal level** 轉錄（repression 不是絕對的），否則乳糖進來無酵素可轉化出 inducer。",
+      "tag": "⚡ 未出高危預測"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 116｜80:30",
+      "content": "**T7 promoter 雙重開關防 *lac* promoter leaky**：一般細菌 *lac* promoter 關不緊（leaky / basal level），因此在表現載體設計**兩個關卡**：第一關用 **IPTG 誘導**細菌染色體上的 **T7 RNAP（噬菌體酵素）**產生，第二關表現載體改採 **T7 promoter**（細菌 RNAP 認不得，只有 T7 RNAP 能啟動），徹底杜絕漏出表現。",
+      "tag": "⚡ 未出高危預測"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 129｜88:10",
+      "content": "**qPCR 定量原理（$C_t$ 值）與 RT-PCR 必備引子**：RT-PCR 反轉錄階段**一定要有 primer**（random hexamer / oligo-dT / sequence-specific）。qPCR 採 **SYBR Green**（結合 dsDNA 發光）或 **Probe（reporter + quencher）**（Taqman / hairpin beacon）即時偵測螢光；**$C_t$（閾值循環數）越小，代表原始 DNA/RNA 模板越多！**",
+      "tag": "⚡ 未出高危預測"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 47｜33:32",
+      "content": "**Translational feedback 與 Stringent response**：rRNA 不足時，游離（free）r-protein 累積並反過來結合自己的 mRNA 充當 **translational repressor**（r-protein operon）。胺基酸飢餓時（**Slide 49｜36:10**），uncharged tRNA 進入核糖體活化 **RelA（stringent factor）**，合成警報訊號 **ppGpp（alarmone）**，抑制 rRNA 與核糖體合成（老師特別連結回第一次上課 Ch.1）。",
+      "tag": "⚡ 未出高危預測"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 139｜95:41",
+      "content": "**GFP vs Immunofluorescence 與 Yeast two-hybrid**：**GFP fusion** 觀察的是「過度表達（overexpressed）蛋白」的位置，而 **Immunofluorescence（IF）**利用一抗＋螢光二抗可直接看**內源性（endogenous）蛋白**（或加 epitope tag）。**Yeast two-hybrid（Slide 142｜98:53）**將 GAL4 拆為 **DB（DNA-binding domain）**與 **AD（Activation domain）**，分接兩目標蛋白，有交互作用才會啟動 reporter gene。此外 **RNAi（siRNA，Slide 79｜53:30）**老師亦點名是「很重要的技術」。",
+      "tag": "⚡ 未出高危預測"
+    }
+  ],
+  "traps": [
+    {
+      "id": "exam_1",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.1",
+      "falseStmt": "❌ 鹼基之間的氫鍵（hydrogen bonds）是維持 DNA 雙螺旋熱力學穩定性的最主要力量。",
+      "correction": "✅ 錯！氫鍵對雙螺旋穩定性的直接貢獻並不顯著（主要決定配對專一性）；真正穩定雙螺旋的是「金屬陽離子屏蔽磷酸負電」與「base stacking interaction（凡德瓦力與偶極作用力）」。",
+      "ref": "Ch.1 Slide 38｜34:10"
+    },
+    {
+      "id": "exam_2",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.1",
+      "falseStmt": "❌ DNA 與 RNA 的主要定義差異在於「DNA 含 T 而 RNA 含 U」，且 RNA 在鹼性下較穩定。",
+      "correction": "✅ 錯！兩者定義差異在於「五碳糖 C-2' 是否有 –OH」；且在鹼性環境下，RNA 因具 2'-OH 會經「2',3'-cyclic 中間物」快速水解，DNA 無 2'-OH 故相對穩定。",
+      "ref": "Ch.1 Slide 17｜17:32"
+    },
+    {
+      "id": "exam_3",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.1",
+      "falseStmt": "❌ 相同序列的雙股核酸中，雙股 DNA（dsDNA）比雙股 RNA（dsRNA）具有更高的熱穩定性（Tₘ 較高）。",
+      "correction": "✅ 錯！相同序列下的熱穩定性順序為：dsRNA（2'-OH、C3'-endo/A-form、base stacking 強）> RNA–DNA 雜合 > dsDNA。",
+      "ref": "Ch.1 Slide 58｜62:21"
+    },
+    {
+      "id": "exam_4",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.1",
+      "falseStmt": "❌ DNA 上的 Mirror repeat 與 Palindrome（回文序列）皆可摺疊形成 hairpin 或 cruciform 二級結構。",
+      "correction": "✅ 錯！只有 Palindrome（inverted repeat）能形成 hairpin 與 cruciform（且為限制酶辨識位）；Mirror repeat 在同股內無法互補配對，不會形成此類二級結構。",
+      "ref": "Ch.1 Slide 42｜39:34"
+    },
+    {
+      "id": "exam_5",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.1",
+      "falseStmt": "❌ Sanger 定序中的 ddNTP 是因為缺少 2'-OH 導致無法延長；而 Illumina NGS 的終止機制與 Sanger 相同皆為不可逆。",
+      "correction": "✅ 錯！Sanger 的 ddNTP 是缺少「3'-OH」導致鏈終止且不可逆；Illumina 使用的 3' blocking group 則是「可切除（reversible）」以進行邊合成邊定序。",
+      "ref": "Ch.1 Slide 71, 75｜75:20"
+    },
+    {
+      "id": "exam_6",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.2",
+      "falseStmt": "❌ 嘌呤（Purine）與嘧啶（Pyrimidine）的 de novo 合成皆是先建構出完整含氮鹼基環，再接上 PRPP。",
+      "correction": "✅ 錯！只有 Pyrimidine 是「先合成完整單環（Orotate），再接上 PRPP」；Purine 則是「先有 PRPP 核糖骨架，再於其上一步步組裝雙環」。",
+      "ref": "Ch.2 Slide 3｜02:52"
+    },
+    {
+      "id": "exam_7",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.2",
+      "falseStmt": "❌ 嘌呤合成的羧化步驟需要 Biotin（生物素）參與；且高濃度的 AMP 與 GMP 會直接回饋抑制最上游的 PRPP synthetase。",
+      "correction": "✅ 錯！嘌呤合成的羧化步驟「不需要 Biotin」（重要例外）；且抑制最上游 PRPP synthetase 的是雙磷酸核苷「ADP 與 GDP」（AMP/GMP/IMP 是抑制 Step 1 的 Glutamine-PRPP amidotransferase）。",
+      "ref": "Ch.2 Slide 11, 19｜11:26"
+    },
+    {
+      "id": "exam_8",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.2",
+      "falseStmt": "❌ IMP 轉化為 AMP 時消耗 ATP 並以 Glutamine 為氮源；IMP 轉化為 GMP 時消耗 GTP 並以 Aspartate 為氮源。",
+      "correction": "✅ 錯！剛好相反！IMP → AMP 使用「Aspartate」並消耗「GTP」；IMP → GMP 先經 NAD⁺ 氧化為 XMP，再使用「Glutamine」並消耗「ATP」。",
+      "ref": "Ch.2 Slide 14｜14:09"
+    },
+    {
+      "id": "exam_9",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.2",
+      "falseStmt": "❌ Ribonucleotide reductase (RNR) 直接將三磷酸核糖核苷酸（NTP）還原為去氧形式（dNTP），且高濃度 ATP 會抑制其活性。",
+      "correction": "✅ 錯！RNR 催化的受質與產物都是「雙磷酸層級（NDP → dNDP）」；且結合在 Primary regulatory site 的「ATP 會開啟活性」，只有高濃度「dATP」才會誘導形成 α₄β₄ 環關閉整體活性。",
+      "ref": "Ch.2 Slide 35, 39｜37:33"
+    },
+    {
+      "id": "exam_10",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.2",
+      "falseStmt": "❌ ADA 缺乏症（SCID）是因 PRPP 大量堆積導致尿酸過高與神經自殘行為；Lesch-Nyhan 則是因 dATP 堆積抑制 RNR。",
+      "correction": "✅ 錯！兩者因果鏈切勿搞混：ADA 缺乏 → [dATP] 暴增 100 倍 → 抑制 RNR → T/B 細胞無法發育（SCID）；HPRT 缺乏（Lesch-Nyhan）→ PRPP 堆積 + de novo 過活化 → 高尿酸 + 自殘行為。",
+      "ref": "Ch.2 Slide 55, 59｜70:20"
+    },
+    {
+      "id": "exam_11",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.2",
+      "falseStmt": "❌ Methotrexate（MTX）與 Trimethoprim 皆為 Thymidylate synthase 的抑制劑，且對人類酵素皆具高度親和力。",
+      "correction": "✅ 錯！兩者皆抑制「DHFR」（抑制 Thymidylate synthase 的是 5-FU/FdUMP）；且 MTX 專抑人類 DHFR（親和力高 DHF 100 倍，作抗癌藥），Trimethoprim 對細菌 DHFR 選擇性高出人類 100,000 倍（作抗生素）。",
+      "ref": "Ch.2 Slide 67–68｜82:55"
+    },
+    {
+      "id": "exam_12",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.3",
+      "falseStmt": "❌ 原核生物（細菌）基因體極度精簡，因此完全不含有任何內含子（introns）。",
+      "correction": "✅ 錯！雖然絕大多數細菌基因無內含子，但研究已證實「極少數細菌其實含有 introns」（老師特別提醒的多選題陷阱）。",
+      "ref": "Ch.3 Slide 22｜18:44"
+    },
+    {
+      "id": "exam_13",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.3",
+      "falseStmt": "❌ 真核生物的 Type II topoisomerase（Topo IIα/IIβ）與細菌 DNA gyrase 相同，皆能消耗 ATP 主動引入負超螺旋。",
+      "correction": "✅ 錯！真核 Topo II「無法引入負超螺旋（不能欠旋 DNA）」，只能消耗 2 ATP 放鬆正、負兩種超螺旋；真核負超螺旋是靠纏繞組蛋白後再消除正超螺旋而維持（淨 ΔLk = −1）。",
+      "ref": "Ch.3 Slide 50, 63｜62:40"
+    },
+    {
+      "id": "exam_14",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.3",
+      "falseStmt": "❌ 從細菌純化出來的閉合環狀質體在試管中會自動恢復為 relaxed 狀態；若質體其中一股出現斷裂（nick），其 Linking number (Lk) 變為 0。",
+      "correction": "✅ 錯！萃取過程無斷裂重接，拓撲性質（欠旋）被完整保留，故純化質體仍維持「supercoiled」；一旦出現 nick，拓撲束縛消失，Lk 即為「無法定義（undefined）」，而非 0。",
+      "ref": "Ch.3 Slide 35, 40｜32:23"
+    },
+    {
+      "id": "exam_15",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.3",
+      "falseStmt": "❌ 互繞型（Plectonemic）負超螺旋是細胞內用來壓縮 DNA 的主要機制；核小體組裝時則由 H2A–H2B 二聚體先結合 DNA。",
+      "correction": "✅ 錯！Plectonemic 僅縮短至 ~40% 不足以塞入細胞，細胞內主要壓縮機制是蛋白質穩定的「螺線管型（Solenoidal）」；核小體組裝順序為「先裝 (H3–H4)₂ 四聚體，再加兩個 H2A–H2B 二聚體」。",
+      "ref": "Ch.3 Slide 55, 65｜66:20"
+    },
+    {
+      "id": "exam_16",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.4",
+      "falseStmt": "❌ 細菌複製起點與基因名稱（如 dnaA、dnaB、dnaC）中的大寫字母代表它們在 DNA 複製中作用的先後順序。",
+      "correction": "✅ 錯！細菌基因尾端的大寫字母僅代表「歷史上被發現的順序」，而非酵素在複製過程中作用的先後順序。",
+      "ref": "Ch.4 Slide 2｜00:01"
+    },
+    {
+      "id": "exam_17",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.4",
+      "falseStmt": "❌ DNA 聚合酶在複製時，Leading strand 以 5'→3' 方向合成，而 Lagging strand 則以 3'→5' 方向合成。",
+      "correction": "✅ 錯！無論領先股或延遲股，DNA 聚合酶的新股合成方向「一律都是 5'→3'」；兩者差異僅在與複製叉移動方向相同（連續）或相反（不連續合成岡崎片段）。",
+      "ref": "Ch.4 Slide 8, 13｜07:14"
+    },
+    {
+      "id": "exam_18",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.4",
+      "falseStmt": "❌ DNA Pol III*（打星號）代表已組裝 β sliding clamp 的完整高持續性全酶（holoenzyme）；而 E. coli DNA Pol I 沒有 5'→3' 外切酶活性。",
+      "correction": "✅ 錯！名詞上「Pol III*」恰恰代表「沒有 β clamp」（processivity 低），加上 β clamp 才叫 Pol III holoenzyme；且 E. coli 五大聚合酶中「唯獨 Pol I 具有 5'→3' exonuclease」來清除 RNA 引子。",
+      "ref": "Ch.4 Slide 31, 36｜27:10"
+    },
+    {
+      "id": "exam_19",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.4",
+      "falseStmt": "❌ 真核生物中，PCNA 是負責將夾子裝上 DNA 的 clamp loader，而 Pol α 負責延長領先股並具有強大的 3'→5' 校對活性。",
+      "correction": "✅ 錯！PCNA 是真核的「滑動夾（clamp，對應 β clamp）」，真正負責裝載的 loader 才是「RFC」；且「Pol ε」負責領先股、「Pol δ」負責延遲股，Pol α（primase）則「沒有 3'→5' 校對活性」。",
+      "ref": "Ch.4 Slide 69–71｜49:14"
+    },
+    {
+      "id": "exam_20",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.4",
+      "falseStmt": "❌ 細菌與真核的 DNA ligase 皆消耗 ATP 進行腺苷酸化；且真核錯配修復（MMR）與細菌一樣依賴 (5')GATC 的甲基化來區分新舊股。",
+      "correction": "✅ 錯！細菌 DNA ligase 使用「NAD⁺」（真核/病毒才用 ATP）；且真核 MMR「沒有 MutH」，亦不依賴 GATC 甲基化區分新舊股。",
+      "ref": "Ch.4 Slide 62, 82｜64:30"
+    },
+    {
+      "id": "exam_21",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.4",
+      "falseStmt": "❌ 人類體內具有 DNA photolyase，可利用藍光直接修復 UV 造成的嘧啶二聚體；而直接修復蛋白 MGMT 可反覆進行去甲基催化。",
+      "correction": "✅ 錯！人類（胎盤哺乳類）體內「缺乏 DNA photolyase」，必須靠 NER（缺損致 XP）與 Pol η（缺損致 XP-V）；且 MGMT 是「一次性自殺型蛋白」，把甲基接到自身 Cys 後即永久失活。",
+      "ref": "Ch.4 Slide 88, 91｜68:21"
+    },
+    {
+      "id": "exam_22",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.4",
+      "falseStmt": "❌ 細菌同源重組修復崩解的複製叉後，必須回到 oriC 由 DnaA 重新啟動複製；Ser recombinase 則會經過 Holliday intermediate。",
+      "correction": "✅ 錯！崩解複製叉修復後是靠 PriA/B/C 進行「origin-independent restart（不需回 oriC）」；且「Tyr recombinase」才會形成 Holliday intermediate，「Ser recombinase」同時切斷雙股旋轉接合，不形成 Holliday intermediate。",
+      "ref": "Ch.4 Slide 108, 118–119｜83:51"
+    },
+    {
+      "id": "exam_23",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.5",
+      "falseStmt": "❌ RNA polymerase 具有與 DNA polymerase 相同的 3'→5' exonuclease 校對活性；且染色體上所有基因的編碼股（coding strand）都在同一股 DNA 上。",
+      "correction": "✅ 錯！RNA 聚合酶「沒有」3'→5' exonuclease（僅有類似校對的逆反應暫停機制，且仍屬 unclear）；且雙股 DNA 的「兩股皆可編碼蛋白質」，不同基因可選用不同方向的那一股當模板。",
+      "ref": "Ch.5 Slide 13, 15｜07:42"
+    },
+    {
+      "id": "exam_24",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.5",
+      "falseStmt": "❌ 幾乎所有真核生物 RNA Pol II 啟動子都含有 TATA box，由 TBP 直接結合即可獨立起始。",
+      "correction": "✅ 錯！具有典型 TATA box 的真核 Pol II 啟動子其實只佔少數（約 20%）；多數啟動子（~80%）缺乏 TATA box，必須靠「TFIID」協助 TBP 定位。",
+      "ref": "Ch.5 Slide 28, 34｜24:00"
+    },
+    {
+      "id": "exam_25",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.5",
+      "falseStmt": "❌ 真核生物 mRNA 的 5' 加帽、剪接與 3' 加尾皆須等到轉錄完全終止釋出後，才在細胞質中依序進行。",
+      "correction": "✅ 錯！真核 mRNA 的 5' 加帽、剪接與 3' 加尾大多在「核內延長期間同步進行（共轉錄修飾 cotranscriptional）」，由 Pol II 磷酸化的 CTD 負責招募協調。",
+      "ref": "Ch.5 Slide 44｜36:00"
+    },
+    {
+      "id": "exam_26",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.5",
+      "falseStmt": "❌ 細菌 mRNA 加上 poly(A) tail 的功能與真核相同，皆是為了保護 mRNA 免於降解並促進轉譯。",
+      "correction": "✅ 錯！功能完全相反！真核 poly(A) tail 保護 mRNA 並促進轉譯；細菌 mRNA 的 poly(A) tail 則是標記並「促進 mRNA 降解」。",
+      "ref": "Ch.5 Slide 66｜52:05"
+    },
+    {
+      "id": "exam_27",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.5",
+      "falseStmt": "❌ 真核剪接體（Spliceosome）中真正具催化切割活性的是複合體內的蛋白質酵素；Group I 與 Group II 內含子自剪接皆會形成 lariat 中間物。",
+      "correction": "✅ 錯！Spliceosome 真正具催化能力的主體是「U2 + U6 snRNA（ribozyme）」，採雙 Mg²⁺ 機制；且只有「Group II 與 Spliceosome」會形成 lariat（內部 A 攻擊），Group I 靠「外部 G」攻擊，不形成 lariat。",
+      "ref": "Ch.5 Slide 54, 61｜49:54"
+    },
+    {
+      "id": "exam_28",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.5",
+      "falseStmt": "❌ α-Amanitin 能專一性抑制真核 RNA Pol I 與細菌 RNAP；而 PNPase（多核苷酸磷酸化酶）只能進行不可逆的 5'→3' 水解。",
+      "correction": "✅ 錯！α-Amanitin 專一抑制「真核 Pol II」（Pol I 與細菌具抗性）；PNPase 則是在細菌/胞器中以 Pᵢ 進行「可逆的 3'→5' 磷酸解（phosphorolysis）」，釋出 NDP。",
+      "ref": "Ch.5 Slide 39, 85｜72:24"
+    },
+    {
+      "id": "exam_29",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.6",
+      "falseStmt": "❌ 細菌核糖體由 30S 與 50S 次單元組成，合計為 80S；且核糖體中蛋白質佔 65%，為催化肽鍵形成的主體。",
+      "correction": "✅ 錯！Svedberg 單位（S）不具加減性，細菌 30S + 50S = 70S（真核 40S + 60S = 80S）；且核糖體含「65% rRNA、35% 蛋白」，催化肽鍵中心 18 Å 內無蛋白，真正催化者是「23S / 28S rRNA（ribozyme）」。",
+      "ref": "Ch.6 Slide 38, 41｜29:20"
+    },
+    {
+      "id": "exam_30",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.6",
+      "falseStmt": "❌ 核糖體在轉譯延長時會同時校對「密碼子－反密碼子配對」以及「tRNA 上所接的胺基酸是否正確」。",
+      "correction": "✅ 錯！核糖體「只校對密碼子－反密碼子配對」，不管 tRNA 上接的胺基酸對不對！胺基酸是否接對 tRNA 的忠實度完全由「Aminoacyl-tRNA synthetase (aaRS)」的校對活性把關。",
+      "ref": "Ch.6 Slide 57, 93｜39:48"
+    },
+    {
+      "id": "exam_31",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.6",
+      "falseStmt": "❌ 細菌體內有一種專門的 fMet-tRNA synthetase，能直接將 N-formylmethionine (fMet) 接上 tRNA^fMet。",
+      "correction": "✅ 錯！細胞內並沒有專門接 fMet 的合成酶！必須先由一般的 Met-tRNA synthetase 接上「Met」形成 Met-tRNA^fMet，再由 Transformylase 利用 N¹⁰-formyl-THF 加上甲醯基。",
+      "ref": "Ch.6 Slide 67｜45:52"
+    },
+    {
+      "id": "exam_32",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.6",
+      "falseStmt": "❌ 真核生物尋找起始 AUG 的方式與細菌相同，皆靠 mRNA 上的 Shine-Dalgarno (SD) 序列與小次單元 rRNA 配對。",
+      "correction": "✅ 錯！只有細菌靠 SD 序列與 16S rRNA 配對；真核沒有 SD 序列，而是靠 48S 複合體從 5' cap 往 3' 端進行「Scanning（掃描）」尋找第一個 AUG（Kozak sequence）。",
+      "ref": "Ch.6 Slide 70, 80｜51:34"
+    },
+    {
+      "id": "exam_33",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.6",
+      "falseStmt": "❌ 轉譯延長階段每加入一個胺基酸，肽鍵形成步驟本身需要消耗 1 分子 GTP 來驅動。",
+      "correction": "✅ 錯！肽鍵形成（peptidyl transferase）本身「不消耗 GTP」；消耗 GTP 的是「EF-Tu 送 AA-tRNA 進 A 位點（1 GTP）」與「EF-G 推動移位（1 GTP）」，加上 Stage 1 aaRS 耗 2 個高能鍵當量，共至少 4 個。",
+      "ref": "Ch.6 Slide 87, 98｜53:33"
+    },
+    {
+      "id": "exam_34",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.6",
+      "falseStmt": "❌ Class I 與 Class II aminoacyl-tRNA synthetase 最終皆是將胺基酸接在 tRNA 3' 端腺苷的 2'-OH 與 3'-OH 不同位置上。",
+      "correction": "✅ 錯！Class I 先接 2'-OH 再轉酯至 3'-OH，Class II 直接接 3'-OH，因此兩類「最終產物都是接在 3'-OH」形成酯鍵。",
+      "ref": "Ch.6 Slide 54｜38:30"
+    },
+    {
+      "id": "exam_35",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.6",
+      "falseStmt": "❌ Cycloheximide 與 Chloramphenicol 皆專一性抑制細菌 70S 核糖體的肽基轉移；Puromycin 則僅抑制細菌不影響真核。",
+      "correction": "✅ 錯！Chloramphenicol 抑細菌（與粒線體），而「Cycloheximide 專一抑制真核 80S」；Puromycin 模擬 AA-tRNA 3' 端進入 A 位點，對「原核與真核皆有抑制作用」。",
+      "ref": "Ch.6 Slide 113–115｜71:38"
+    },
+    {
+      "id": "exam_36",
+      "category": "exam_trap",
+      "chapterLabel": "Ch.6",
+      "falseStmt": "❌ 核定位序列（NLS）與 ER 訊號序列相同，當蛋白質進入細胞核後就會被核內蛋白酶切除；且 N-linked 醣基化主要在 Golgi 進行。",
+      "correction": "✅ 錯！ER 訊號序列入腔後會被切除，但「NLS 不會被切除」（因有絲分裂核膜瓦解後核蛋白須靠 NLS 重複入核）；且「N-linked 醣基化主要在 ER（依賴 Dolichol）」，O-linked 才主要在 Golgi。",
+      "ref": "Ch.6 Slide 124, 129｜80:20"
+    },
+    {
+      "id": "exam_37",
+      "category": "exam_trap",
+      "chapterLabel": "BM114",
+      "falseStmt": "加熱 dsDNA 時，A₂₆₀ 從 0.80 升至 1.20，若 78°C 時 A₂₆₀ = 1.15，則此 DNA 的 Tₘ 必定為 78°C。",
+      "correction": "錯！Tₘ 定義為變性中點溫度（A_mid = (0.80 + 1.20) / 2 = 1.00）；78°C 時 A₂₆₀ = 1.15 已遠高於 1.00，故 Tₘ 必低於 78°C。",
+      "ref": "BM114 Q3｜Ch.1"
+    },
+    {
+      "id": "exam_38",
+      "category": "exam_trap",
+      "chapterLabel": "BM114",
+      "falseStmt": "DNA 因 underwinding 累積的扭轉張力（torsional strain）會直接造成 DNA degradation。",
+      "correction": "錯！Underwinding 累積的扭轉張力可透過形成 supercoils、局部 DNA strand separation 或 cruciform structure（回文處）緩解，不會造成 DNA degradation。",
+      "ref": "BM114 Q16｜Ch.3"
+    },
+    {
+      "id": "exam_39",
+      "category": "exam_trap",
+      "chapterLabel": "BM114",
+      "falseStmt": "真核細胞核中，gene-rich chromosomes（如 Chr 16, 17, 19, 22）通常傾向位於核邊緣（nuclear periphery）。",
+      "correction": "錯！Gene-rich chromosomes（Chr 16, 17, 19, 22）傾向位於「nuclear interior（核中央）」，heterochromatin 豐富的染色體才位於 nuclear periphery（核邊緣）。",
+      "ref": "BM114 Q18｜Ch.3"
+    },
+    {
+      "id": "exam_40",
+      "category": "exam_trap",
+      "chapterLabel": "BM114",
+      "falseStmt": "細菌 DNA 複製終止時，由 DNA polymerase IV 負責將互纏的 catenanes 分離。",
+      "correction": "錯！名詞偷換陷阱——解開細菌複製終止 catenanes 的是 Type II 拓撲異構酶 **Topoisomerase IV**（Topo IV），非 DNA polymerase IV（TLS 聚合酶）。",
+      "ref": "BM114 Q19｜Ch.4"
+    },
+    {
+      "id": "oral_1",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.1",
+      "ref": "Ch.1 Slide 7｜05:41",
+      "falseStmt": "誤以為磷酸二酯鍵（Phosphodiester linkage）與 N-glycosidic bond 都是連接相鄰核苷酸的鍵結",
+      "correction": "老師明確區分：**N-β-glycosyl bond** 在單一核苷酸內部連接五碳糖 C-1' 與鹼基（N-1 / N-9）；串聯相鄰核苷酸骨幹的才是 3'-OH 接 5'-P 的 **Phosphodiester linkage**。"
+    },
+    {
+      "id": "oral_2",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.1",
+      "ref": "Ch.1 Slide 42｜40:25",
+      "falseStmt": "誤以為所有重複序列（含 Mirror repeat）都能形成 hairpin 或 cruciform",
+      "correction": "老師特別更正提醒：**只有 Palindrome（回文／反向重複序列）**才會配對形成 hairpin 或十字架二級結構，Mirror repeat 不會。"
+    },
+    {
+      "id": "oral_3",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.1",
+      "ref": "Ch.1 Slide 58｜62:21",
+      "falseStmt": "誤以為相同序列的 dsDNA 變性溫度 Tₘ 會高於 dsRNA",
+      "correction": "老師點名「這是一個很有趣的問題」：**dsRNA Tₘ > RNA-DNA hybrid > dsDNA**，原因為 RNA 含 2'-OH、採 A-form（C3'-endo）構型且 base stacking 較強。"
+    },
+    {
+      "id": "oral_4",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.1",
+      "ref": "Ch.1 Slide 56｜60:51",
+      "falseStmt": "誤以為 A₂₆₀ 上升是因為變性後核苷酸濃度變多，或把「完全變性平台溫度」當成 Tₘ",
+      "correction": "老師定義 **Tₘ 是 50% 變性溫度**，非變性終點溫度；而 A₂₆₀ 上升是因為雙股解開後鹼基堆疊效應解除，使吸光值上升（增色效應），核苷酸總量不變。"
+    },
+    {
+      "id": "oral_5",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.1",
+      "ref": "Ch.1 Slide 71｜75:20",
+      "falseStmt": "誤以為 ddNTP 是把 C-2' 的 OH 換成 H 來終止 DNA 延伸",
+      "correction": "老師口語中有短暫口誤，實際化學結構與 Sanger 原理是 **C-3' 的 –OH 被換成 –H（2',3'-dideoxy）**，導致無法與下一個 dNTP 形成 phosphodiester bond（核對 textbook 與 ch01.json）。"
+    },
+    {
+      "id": "oral_6",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.2",
+      "ref": "Ch.2 Slide 30｜31:31",
+      "falseStmt": "誤以為 ATP 濃度高會「抑制」嘧啶合成",
+      "correction": "老師在 `31:31` 當場更正口誤：「**不好意思我剛剛有點講錯了**」——ATP 充足代表 **Purine 很多**，因此 ATP 會**活化**嘧啶合成（ATCase），催促 pyrimidine 趕快合成以平衡兩者庫存！"
+    },
+    {
+      "id": "oral_7",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.2",
+      "ref": "Ch.2 Slide 35｜37:33",
+      "falseStmt": "誤以為 Ribonucleotide reductase（RNR）直接把 NTP 還原成 dNTP",
+      "correction": "老師特別提醒「這邊要注意一個很關鍵的部分」：RNR 的受質**必須是 NDP（Diphosphate）**，產物是 dNDP，再由 kinase 磷酸化為 dNTP。"
+    },
+    {
+      "id": "oral_8",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.2",
+      "ref": "Ch.2 Slide 22｜23:30",
+      "falseStmt": "誤以為 CPS I 與 CPS II 都在細胞質參與嘧啶合成",
+      "correction": "**CPS I** 在**粒線體**參與 **urea cycle**；**CPS II** 才在**細胞質**參與 **pyrimidine de novo synthesis**。"
+    },
+    {
+      "id": "oral_9",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.2",
+      "ref": "Ch.2 Slide 14｜14:07",
+      "falseStmt": "誤以為 IMP → AMP 用的是 ATP、IMP → GMP 用的是 GTP",
+      "correction": "恰恰相反，這是交叉供能平衡機制：**IMP → AMP 需要 GTP**；**IMP → GMP 需要 ATP**。"
+    },
+    {
+      "id": "oral_10",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.2",
+      "ref": "Ch.2 Slide 59｜75:24",
+      "falseStmt": "誤以為 Lesch-Nyhan 症候群的高尿酸單純是因為吃太多高普林食物",
+      "correction": "主因是 **HPRT 基因缺乏**造成回收失敗，迫使 **de novo 路徑大量加速合成**並伴隨 **PRPP 堆積**，進而產出過量尿酸與神經自殘症狀。"
+    },
+    {
+      "id": "oral_11",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.3",
+      "ref": "Ch.3 Slide 22｜19:06",
+      "falseStmt": "誤以為「細菌完全沒有 introns」",
+      "correction": "老師口頭特別提醒「**記得喔，是很少量的細菌才有 introns**」，多選題若寫「所有原核生物均無 introns」必錯。"
+    },
+    {
+      "id": "oral_12",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.3",
+      "ref": "Ch.3 Slide 50｜62:44",
+      "falseStmt": "誤以為真核生物的 Topoisomerase IIα/IIβ 跟細菌 DNA gyrase 一樣都能主動引入負超螺旋",
+      "correction": "老師指著紅字叮嚀：真核 Topo II **沒有辦法 underwind DNA**，也不能主動引入 negative supercoils，只能 **relax** 正／負超螺旋（負超螺旋靠纏繞 histone 產生）。"
+    },
+    {
+      "id": "oral_13",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.3",
+      "ref": "Ch.3 Slide 54｜66:29",
+      "falseStmt": "誤以為 DNA 萃取在溶液中最常見的 Plectonemic（互繞型）超螺旋就是細胞內主要的壓縮機制",
+      "correction": "老師強調：互繞型（right-handed plectonemic）長度減少有限（剩約 40%），**不足以塞進細胞**；真正負責細胞內主要壓縮的是 **left-handed solenoidal（左手螺旋狀）**。"
+    },
+    {
+      "id": "oral_14",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.3",
+      "ref": "Ch.3 Slide 40｜39:20",
+      "falseStmt": "誤以為環狀 DNA 只要出現一個小缺口（nick）或被熱運動扭轉，Linking number 仍可照常計算",
+      "correction": "連續形變（熱運動、旋轉）或 plectonemic/solenoidal 互轉皆**不改變 Lk**；但**一旦發生 nick（單股斷裂），Lk 即為 undefined（無法定義）**，必須是 closed circular DNA 才能討論。"
+    },
+    {
+      "id": "oral_15",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.3",
+      "ref": "Ch.3 Slide 77｜92:39",
+      "falseStmt": "誤以為 gene-rich chromosomes（Chr 1, 16, 17, 19, 22）位於核膜邊緣（nuclear periphery）",
+      "correction": "以投影片與課本為準（注意口語／逐字稿 92:39 易聽混為「核的周圍」）：**gene-rich 染色體位於細胞核中央（center）**，gene-poor / heterochromatin-rich 染色體才位於核邊緣（periphery）。"
+    },
+    {
+      "id": "oral_16",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.4",
+      "ref": "Ch.4 Slide 20｜12:45",
+      "falseStmt": "誤以為 DNA 延長聚合只要靠打斷 incoming dNTP 的磷酸酯鍵就足夠驅動反應向右",
+      "correction": "老師提醒：打斷一個鍵再接上一個鍵，自由能變化其實很小；**能量上的關鍵其實是釋放出的 PPi 再水解成 2 個 Pi**（加上 base stacking 與 base pairing）。"
+    },
+    {
+      "id": "oral_17",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.4",
+      "ref": "Ch.4 Slide 25｜16:11",
+      "falseStmt": "誤以為 DNA 複製的保真度（fidelity）只靠 A-T / G-C 之間的氫鍵",
+      "correction": "老師再重複一次：除了 Watson–Crick 鹼基配對氫鍵，**鹼基對的幾何構型（geometry）**也是聚合酶區分對錯的關鍵。"
+    },
+    {
+      "id": "oral_18",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.4",
+      "ref": "Ch.4 Slide 29｜20:04",
+      "falseStmt": "誤以為細菌內含量最多（most abundant）的 DNA Pol I 就是主要的染色體複製酶",
+      "correction": "老師明確對照：Pol I 雖然最豐富但速度慢且 low processivity，功能是 **clean up（移除 RNA primer）與 repair**；**Pol III** 才是 principal replication enzyme。"
+    },
+    {
+      "id": "oral_19",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.4",
+      "ref": "Ch.4 Slide 91｜70:47",
+      "falseStmt": "誤以為所有直接修復（Direct repair）烷基化鹼基的酵素都能重複催化",
+      "correction": "老師特別強調：**MGMT（$O^6$-methylguanine-DNA methyltransferase）是一次用途**，轉移甲基後就永久失活；只有 **AlkB** 才能重複一直使用。"
+    },
+    {
+      "id": "oral_20",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.4",
+      "ref": "Ch.4 Slide 119｜92:52",
+      "falseStmt": "誤以為位點專一性重組中 Tyr 與 Ser recombinase 都會經過 Holliday intermediate",
+      "correction": "老師簡潔口訣：**Tyr recombinase 切一刀接一次（有 Holliday intermediate）**；**Ser recombinase 直接切雙股並旋轉接合（沒有 Holliday intermediate）**。"
+    },
+    {
+      "id": "oral_21",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.5",
+      "ref": "Ch.5 Slide 28｜24:00",
+      "falseStmt": "誤以為所有真核基因啟動子（promoter）都有 TATA box。",
+      "correction": "老師口頭提醒：**並不是所有的 promoter 都有 TATA box**；有 TATA box 的只佔約 **20%**，沒有 TATA box 的反而佔了約 **80%**。"
+    },
+    {
+      "id": "oral_22",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.5",
+      "ref": "Ch.5 Slide 38｜32:10",
+      "falseStmt": "誤以為真核 mRNA 要等轉錄結束、poly(A) tail 全部加完，才會開始進行 5′ capping 與 splicing。",
+      "correction": "老師口頭提醒：**5′ capping、splicing 與 poly(A) addition** 都是在 **elongation 期間**透過磷酸化的 **Pol II CTD** 同步協調（co-transcriptionally）進行的。"
+    },
+    {
+      "id": "oral_23",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.5",
+      "ref": "Ch.5 Slide 15｜09:51",
+      "falseStmt": "誤以為 RNA polymerase 錯誤率高會像 DNA 複製錯誤一樣造成嚴重永久傷害。",
+      "correction": "老師口頭提醒：RNA 雖然沒有 DNA polymerase 的 proofreading 而錯誤率較高，但細胞會做**很多份 RNA copies** 且 RNA 最後都會被 **degrade**，因此細胞承受得了。"
+    },
+    {
+      "id": "oral_24",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.5",
+      "ref": "Ch.5 Slide 56｜45:32",
+      "falseStmt": "誤以為 Group II intron 自剪接需要外部自由的 G（external G）才能形成套鎖。",
+      "correction": "老師口頭提醒：用 external G 的是 Group I intron；**Group II intron** 沒有 external G，而是靠自身 intron 內部的 **internal A** 形成 **lariat（套鎖）**結構。"
+    },
+    {
+      "id": "oral_25",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.5",
+      "ref": "Ch.5 Slide 85｜72:26",
+      "falseStmt": "誤以為原核 RNA 降解酶 PNPase（polynucleotide phosphorylase）只能單向水解 RNA 並釋出 NMP。",
+      "correction": "老師口頭提醒：PNPase 是用 **Pi（磷酸解）**將 RNA 變成 N−1 並釋出 **NDP**，且其反應是**可逆的**（也能反向合成 RNA）。"
+    },
+    {
+      "id": "oral_26",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.6",
+      "ref": "Ch.6 Slide 38｜29:23",
+      "falseStmt": "誤以為核糖體（ribosome）主要是由蛋白質組成，且肽鍵形成由蛋白質酵素催化。",
+      "correction": "老師口頭提醒：核糖體中 **rRNA 佔 65%、蛋白僅佔 35%**，且凹槽處幾乎無蛋白，真正催化 peptide bond formation 的是 **23S rRNA（ribozyme）**。"
+    },
+    {
+      "id": "oral_27",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.6",
+      "ref": "Ch.6 Slide 15｜11:02",
+      "falseStmt": "誤以為在試管實驗中 poly-U 必須先有 AUG 起始密碼子才能開始合成多肽鏈。",
+      "correction": "老師口頭提醒：Nirenberg 的 cell-free 系統用 **poly-U** 完全沒有 AUG 卻仍能合成聚苯丙胺酸（是因為高 Mg²⁺ 等條件繞過了正常起始需求）。"
+    },
+    {
+      "id": "oral_28",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.6",
+      "ref": "Ch.6 Slide 6｜03:46",
+      "falseStmt": "誤以為 Nirenberg 可以用合成 poly-G 來解出 GGG 對應的胺基酸。",
+      "correction": "老師口頭提醒：**GGG 其實沒辦法直接做**，因為四條富含 G 的序列會互相黏在一起形成**四股螺旋（G-quadruplex）**。"
+    },
+    {
+      "id": "oral_29",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.6",
+      "ref": "Ch.6 Slide 95｜57:21",
+      "falseStmt": "誤以為原核與真核的轉譯終止釋放因子名稱相同，或真核也使用 fMet 作為起始胺基酸。",
+      "correction": "老師口頭提醒：細菌起始是 **fMet**、釋放因子是 **RF1/RF2**；真核起始是 Met、釋放因子稱為 **eRF**，千萬不要搞混。"
+    },
+    {
+      "id": "oral_30",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.6",
+      "ref": "Ch.6 Slide 114｜72:30",
+      "falseStmt": "誤以為細菌與真核的轉譯抑制劑可互相通用（例如 Chloramphenicol 與 Cycloheximide）。",
+      "correction": "老師口頭提醒：**Chloramphenicol** 阻斷細菌肽鏈轉移，**Cycloheximide** 則是專一針對**真核 80S ribosome**；此外 **Rifampin** 抑制轉錄而非轉譯。"
+    },
+    {
+      "id": "oral_31",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.7",
+      "ref": "Ch.7 Slide 6｜04:40",
+      "falseStmt": "誤以為「開啟基因叫 positive regulation、關閉基因叫 negative regulation」",
+      "correction": "老師口頭嚴格糾正：不要管最終是 turn on 還是 turn off！只要是靠 **repressor** 參與就叫 **negative regulation**（如 *lac* operon 加乳糖打開仍屬 negative），只要是靠 **activator** 參與就叫 **positive regulation**。"
+    },
+    {
+      "id": "oral_32",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.7",
+      "ref": "Ch.7 Slide 15｜12:20",
+      "falseStmt": "誤以為 *lac* operon 的真正誘導物（inducer）是乳糖（lactose）本身",
+      "correction": "老師連講兩遍「再重複一次」：真正的 inducer 是由 β-galactosidase（LacZ）異構化產生的 **allolactose**，不是 lactose；且在沒有乳糖時 repression 並非絕對（像水龍頭關不緊），仍有 **basal level** 轉錄。"
+    },
+    {
+      "id": "oral_33",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.7",
+      "ref": "Ch.7 Slide 26｜18:30",
+      "falseStmt": "誤以為 Leucine zipper 或 bHLH 是直接辨認 DNA 序列的 DNA-binding motif",
+      "correction": "老師提醒「要區分一下」：Leucine zipper（拉鍊）與 bHLH 主要是 **protein–protein interaction（dimerization）domain**，負責將兩條蛋白拉成 dimer；真正辨認 DNA 序列的是其相鄰的另一段 **basic region / domain**。"
+    },
+    {
+      "id": "oral_34",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.7",
+      "ref": "Ch.7 Slide 43｜32:07",
+      "falseStmt": "誤以為 RecA 是直接執行切割 LexA 的蛋白酶（protease）",
+      "correction": "投影片中文標註與課堂脈絡皆強調：RecA 結合 ssDNA 活化後扮演的是 **co-protease**，協助刺激 **LexA 進行自我切割（autocleavage）**，而不是 RecA 自己直接當剪刀切斷 LexA。"
+    },
+    {
+      "id": "oral_35",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.7",
+      "ref": "Ch.7 Slide 116｜80:35",
+      "falseStmt": "誤以為 T7 promoter 是細菌自身的強啟動子，或只靠 *lac* promoter 就能完全關閉表現",
+      "correction": "老師強調 T7 promoter 與 T7 RNAP **是噬菌體（phage）的，不是細菌的**！單靠細菌 *lac* promoter 容易 leaky（關不緊、有 basal level），所以才需要「IPTG 誘發 T7 RNAP ＋ 載體採 T7 promoter」雙重關卡。"
+    },
+    {
+      "id": "oral_36",
+      "category": "oral_trap",
+      "chapterLabel": "Ch.7",
+      "ref": "Ch.7 Slide 129｜89:25",
+      "falseStmt": "誤以為 RT-PCR 的「RT」代表 Real-Time，或以為 qPCR 的 $C_t$ 值越大代表模板越多",
+      "correction": "RT-PCR 的 RT 是 **Reverse Transcriptase（反轉錄酶）**，定量即時 PCR 才是 **qPCR**；且 qPCR 中 **$C_t$ 閾值循環數越小**，代表只需更少次放大就能跨過 threshold，即原本的 **DNA/RNA 模板越多**。"
+    }
+  ],
+  "skipItems": [
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 18｜19:01",
+      "content": "核酸序列簡寫標示法（pACGTA / OH）",
+      "reason": "老師原話「大家知道就好了」、「了解一下就可以了」，屬基本符號慣例。"
+    },
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 19｜20:01",
+      "content": "Oligonucleotide 與 Polynucleotide 長度定義（< 50 nt）",
+      "reason": "老師原話「定義，大家知道就好了」，低優先度。"
+    },
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 25｜25:20",
+      "content": "一級 / 二級 / 三級結構章節過場",
+      "reason": "僅停留約 10 秒作為架構標題過場，無新考點。"
+    },
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 68｜73:40",
+      "content": "PCR 基本概念導入（含 Slide 69）",
+      "reason": "兩張合計僅約 20 秒快速帶過（加熱變性、引子黏合、放大），實驗課已講過。"
+    },
+    {
+      "chapter": "Ch.1",
+      "ref": "Slide 80｜87:55",
+      "content": "ATP 三個磷酸根命名（α, β, γ）與水解 ΔG 數值",
+      "reason": "老師原話「大概知道一下」，屬先備常識。"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 7｜07:21",
+      "content": "Purine 發現史（John Buchanan）",
+      "reason": "僅停留約 10 秒簡單點名人物，屬背景介紹。"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 20｜22:37",
+      "content": "Pyrimidine 合成單元過場",
+      "reason": "僅停留約 10 秒「我們再複習一次 pyrimidine 怎麼合成」。"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 31｜33:01",
+      "content": "NMP 需轉為 NTP 概念過場",
+      "reason": "停留約 20 秒作為 Slide 32 kinase 反應的前導。"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 54｜70:10",
+      "content": "Purine 與 Pyrimidine 分解總覽過場",
+      "reason": "僅停留約 10 秒即切入重點「疾病的部分」。"
+    },
+    {
+      "chapter": "Ch.2",
+      "ref": "Slide 56｜73:10",
+      "content": "Salvage pathway 開場複習",
+      "reason": "僅停留約 10 秒重複 Slide 2 定義，無新增考點。"
+    },
+    {
+      "chapter": "Ch.3",
+      "ref": "Slide 3｜01:20",
+      "content": "Phenotype 名詞定義",
+      "reason": "僅帶過約 10 秒（「表現型」），屬基礎生物常識，低優先度。"
+    },
+    {
+      "chapter": "Ch.3",
+      "ref": "Slide 21｜17:30",
+      "content": "過渡示意圖頁",
+      "reason": "無語音、僅停留 10 秒，快速翻過。"
+    },
+    {
+      "chapter": "Ch.3",
+      "ref": "Slide 33｜29:59",
+      "content": "數學拓撲學（Topology）抽象定義",
+      "reason": "老師原話「這真的很抽象，但是我們大概知道它的一個概念」——只需記住 break/rejoin 才會改變拓撲性質即可。"
+    },
+    {
+      "chapter": "Ch.3",
+      "ref": "Slide 41｜40:14",
+      "content": "Lk = 36 中間步驟圖解",
+      "reason": "老師原話「中間這些不用理它」，直接看 $\\Delta Lk = Lk - Lk_0$ 結果即可。"
+    },
+    {
+      "chapter": "Ch.4",
+      "ref": "Slide 32｜22:38",
+      "content": "Pol I Klenow fragment（Large fragment）蛋白酶切割定義",
+      "reason": "老師原話連說兩次「知道就好」「自己知道就好了」，低優先度。"
+    },
+    {
+      "chapter": "Ch.4",
+      "ref": "Slide 73｜50:31",
+      "content": "抗疱疹病毒（Herpes）DNA 藥物",
+      "reason": "老師原話「這個藥物我們知道一下」，僅停留數秒即宣布中場休息。"
+    },
+    {
+      "chapter": "Ch.4",
+      "ref": "Slide 88｜69:01",
+      "content": "DNA photolyase 藍光與 FADH₂ / folate 修復 TT dimer 細節",
+      "reason": "老師原話「大概知道這樣就可以了」，不需死背電子轉移細節。"
+    },
+    {
+      "chapter": "Ch.4",
+      "ref": "Slide 129｜98:46",
+      "content": "V(D)J 基因重排片段數目細節（V≈40, J≈5）",
+      "reason": "尾聲快速舉例說明組合多樣性（~200 → ~500），了解概念即可。"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 3｜01:16",
+      "content": "RNA 四大分類概論（mRNA / tRNA / ribozyme / ncRNA）",
+      "reason": "僅停留約 10 秒快速列出四大類名詞，無展開細節，屬背景導讀。"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 17｜14:00",
+      "content": "細菌啟動子序列實驗推導細節（DNA footprinting 操作流程）",
+      "reason": "老師原話「那我們稍微看一下這怎麼做的」，屬實驗背景輔助理解，記住 −10/−35 結論即可。"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 73｜64:10",
+      "content": "七種常見修飾鹼基化學結構列表（tRNA 等轉錄後修飾）",
+      "reason": "老師表示「這邊又再講一次了」且停留僅約 10 秒，低優先度，了解常見修飾概念即可。"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 82｜70:00",
+      "content": "miRNA 生合成路徑細節（Pri-miRNA → Pre-miRNA → RISC）",
+      "reason": "老師原話「諾貝爾獎……稍微看一下好了」，停留約 20 秒快速帶過，理解 hairpin 加工流程即可。"
+    },
+    {
+      "chapter": "Ch.5",
+      "ref": "Slide 103｜85:00",
+      "content": "Telomere T-loop 與 TRF1/TRF2 保護蛋白命名細節",
+      "reason": "僅約 20 秒帶過「形成 T-loop 並由 TRF1/TRF2 保護 DNA」，遠不如 End-Replication Problem 與 Telomerase 本身重要。"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 37｜29:12",
+      "content": "細菌蛋白質合成五大階段所需元件總表（Table 27-5）",
+      "reason": "老師原話「這 Table 我們就自己看」，停留約 20 秒，用於考前對照查閱即可。"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 63｜44:44",
+      "content": "第 21、22 種非常規胺基酸（Selenocysteine / Pyrrolysine）",
+      "reason": "老師原話「大概知道一下就可以了」，僅說明特定環境／古菌下 stop codon 可編碼第 21/22 種胺基酸。"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 81｜52:13",
+      "content": "真核起始 Step 5：60S 次單元結合形成 80S 細節圖",
+      "reason": "老師原話「那這個部分我們就自己看了」，停留僅約 10 秒直接切入 elongation。"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 134｜83:34",
+      "content": "不同蛋白質半衰期（Short-lived vs. Long-lived 舉例）",
+      "reason": "僅約 20 秒舉例 regulatory 蛋白較短命、hemoglobin 屬 long-lived，概念性記憶即可。"
+    },
+    {
+      "chapter": "Ch.6",
+      "ref": "Slide 138｜85:33",
+      "content": "N-end Rule（N 端胺基酸決定蛋白半衰期）",
+      "reason": "老師原話「大概知道一下就好了」，隨即結尾下課，低優先度。"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 18｜13:55",
+      "content": "Major groove 氫鍵辨認與特定胺基酸配對細節（Gln-A、Arg-G）",
+      "reason": "老師原話「大概知道這樣就可以了」／只需掌握 major groove 資訊較多。"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 52｜38:40",
+      "content": "Riboswitch 各種 ligand 結合後的細部折疊方式",
+      "reason": "老師原話「知道這樣就可以了」／理解 *in cis* 自己調控自己即可。"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 84｜57:24",
+      "content": "海膽／果蠅胚胎發育（Morphogen/Bicoid 梯度、Hox、母源 mRNA translational repression）",
+      "reason": "老師原話「知道就可以了」「知道一下就可以了」／低優先度。"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 92｜61:12",
+      "content": "幹細胞分類（totipotent 受精卵 vs pluripotent ESC vs unipotent/adult stem cell）",
+      "reason": "老師原話「知道這樣就可以了」／掌握全能／多潛能／單能基本區分即可。"
+    },
+    {
+      "chapter": "Ch.7",
+      "ref": "Slide 132｜90:53",
+      "content": "比較基因學（BLAST、Genome annotation 三分類、RNA-seq / scRNA-seq、MS）與演化樹 outgroup",
+      "reason": "老師原話「一些定義知道就好了」「當故事看看就好了」（惟注意 **STR 親子／法醫鑑定**與 **SNP/haplotype** 定義不可漏掉，BM114 Q49 仍考了連鎖分析）。"
+    }
+  ],
+  "chapters": [
+    {
+      "chid": "ch01",
+      "chapterNum": 1,
+      "title": "Chapter 1：Nucleotides and Nucleic Acids（錄影約 92 分鐘｜83 張投影片）",
+      "durationMin": 92,
+      "bm114Range": "BM114 Q1–Q5, Q50（6 題）",
+      "teacherMustKnow": [
+        "[Slide 7｜05:40] N-β-glycosyl bond 連接五碳糖 C-1' 與嘧啶 N-1 或嘌呤 N-9（脫水反應）；Phosphoester bond 接五碳糖 C-5'。",
+        "[Slide 8｜07:05] A、G、C 同時存在於 DNA/RNA；T 僅在 DNA、U 僅在 RNA，T 比 U 在 C-5 多一個甲基（–CH₃）。",
+        "[Slide 10｜08:50] 核酸五碳糖一律為 β-furanose；B-DNA 採 C2'-endo，A-DNA 與 RNA 採 C3'-endo（糖環凹折決定雙螺旋構形）。",
+        "[Slide 17｜17:32] 鹼性環境下 RNA 因具 2'-OH 經 2',3'-cyclic monophosphate 中間物快速水解；DNA 缺 2'-OH 故在鹼性條件下相對穩定。",
+        "[Slide 21｜21:48] pH 7.0 下鹼基以 lactam (keto) 為主；稀有互變異構物（tautomers: enol/imino）改變氫鍵配對，導致誤配與點突變。",
+        "[Slide 23｜23:32] Base stacking interaction（凡德瓦力與偶極作用力）是穩定雙螺旋最重要的力量，將疏水鹼基藏於內部。",
+        "[Slide 30｜28:30] Avery-MacLeod-McCarty 實驗：唯有 DNase 能阻斷細菌轉形，直接證明 DNA 為遺傳物質。",
+        "[Slide 32｜30:44] Chargaff's Rules：A = T、G = C、A + G = T + C；同物種不同組織皆相同，不隨年齡、營養或環境改變。",
+        "[Slide 38｜34:10] 超級考點：氫鍵對雙螺旋「熱力學穩定性」貢獻並不顯著！真正穩定雙螺旋的是「金屬陽離子（metal cations）屏蔽磷酸負電」與「base stacking」。",
+        "[Slide 41｜37:21] A/B/Z-DNA 比較：B 為生理標準（右手 10.5 bp/turn、3.4 Å、C2'-endo）；A 在脫水環境較穩（11 bp、2.6 Å、C3'-endo）；Z 為左手鋸齒狀（12 bp、3.7 Å、嘌呤 syn / 嘧啶 anti）。",
+        "[Slide 42｜39:34] Palindrome（回文／inverted repeats）可形成 hairpin 與 cruciform；Mirror repeat 不會形成互補二級結構。",
+        "[Slide 44｜41:14] Triplex DNA 靠非 Watson-Crick 的 Hoogsteen pairing（利用嘌呤 N-7、N⁶、O⁶）形成三股結構。",
+        "[Slide 55｜59:21] Hyperchromic effect（增色效應）：雙股變性為單股時 A₂₆₀ 上升；復性時呈 hypochromic effect（減色效應）。",
+        "[Slide 56｜60:51] Tₘ = 50% DNA 變性溫度；G+C 含量越高、長度越長、鹽濃度越高則 Tₘ 越高。",
+        "[Slide 58｜62:21] 同序列熱穩定性：dsRNA（2'-OH、A-form、stacking 強）> RNA–DNA hybrid > dsDNA。",
+        "[Slide 60｜63:51] Cytosine 自發去胺基變 Uracil（約 100 次/天），解釋為何 DNA 用 T 不用 U（出現 U 才易被修復系統辨識移除）；5mC 去胺基變 T 則成突變熱點。",
+        "[Slide 61｜65:00] Depurination = N-β-glycosyl bond 水解斷裂，產生 AP site（abasic site），最常發生於嘌呤（A、G）。",
+        "[Slide 64｜67:51] 烷基化試劑產生 O⁶-methylguanine，使 G 無法配對 C 而誤配 T，造成 G≡C → A=T 突變。",
+        "[Slide 71｜75:20] Sanger 定序關鍵為 ddNTP：缺 3'-OH（第 3 碳接 –H）導致無法延長而鏈終止。",
+        "[Slide 80｜87:43] ATP 水解自由能：phosphoester bond ≈ 14 kJ/mol；每個 phosphoanhydride bond ≈ 30 kJ/mol。"
+      ],
+      "topics": [
+        {
+          "title": "一、核苷酸基本定義、四大功能與結構命名",
+          "bullets": [
+            "🔥 **核苷酸四大細胞功能**：",
+            "  - **遺傳資訊庫（Genetic information）**：DNA 與 RNA 儲存並傳遞遺傳藍圖。",
+            "  - **能量貨幣（Energy currency）**：ATP（及 GTP、UTP、CTP）驅動吸能代謝反應。",
+            "  - **細胞訊息傳遞（Cell signaling）**：cAMP、cGMP 擔任二級訊使，放大細胞外訊號。[Slide 2｜01:31]",
+            "  - **輔酶與代謝中間物（Cofactors & intermediates）**：NAD⁺、FAD、CoA 皆含腺苷結構。",
+            "🔥 **基因（Gene）與 DNA 唯二功能**：Gene 為編碼功能性產物（polypeptide 或功能性 RNA）的 DNA 片段；DNA 唯二功能為「儲存」與「傳遞」遺傳資訊。[Slide 4]",
+            "🔥 **四大類 RNA 功能區分**：",
+            "  - **messenger RNAs (mRNAs)**：攜帶遺傳訊息至核糖體作為轉譯模板。",
+            "  - **ribosomal RNAs (rRNAs)**：構成核糖體結構與催化中心（ribozyme）。",
+            "  - **transfer RNAs (tRNAs)**：攜帶特定胺基酸並以反密碼子辨識 mRNA。",
+            "  - **noncoding RNAs (ncRNAs)**：不轉譯為蛋白質，負責基因調控、剪接或催化（如 miRNA、snRNA）。[Slide 5｜03:59]",
+            "🔥 **Nucleotides（核苷酸）vs. Nucleoside（核苷）**：",
+            "  - **Nucleotides**：含氮鹼基（**pyrimidine** 嘧啶單環 或 **purine** 嘌呤雙環）+ 五碳糖（Pentose）+ 1 個以上磷酸基團。",
+            "  - **Nucleoside**：核苷酸移除磷酸基（without a phosphate group），僅含「鹼基 + 五碳糖」。[Slide 6｜05:14]",
+            "  - 原子編號慣例：鹼基環用純數字（Pyrimidine 1–6；Purine 1–9），五碳糖碳原子加撇號 prime（1'–5'）。",
+            "⭐ **共價鍵結（N-β-glycosyl bond 與 Phosphoester bond）** [Slide 7｜05:40]：",
+            "  - **N-β-glycosyl bond**：以脫水反應連接五碳糖 **C-1'** 與**嘧啶 N-1** 或**嘌呤 N-9**（β 代表鹼基與 C-5' 同側 cis）。",
+            "  - **Phosphoester bond**：磷酸基團酯化連接於五碳糖 **C-5'** 羥基（pKa ≈ 0，pH 7.0 下完全游離帶負電）。",
+            "⭐ **五大主要鹼基與命名法（Table 8-1）** [Slide 8–9｜07:05]：",
+            "  - Purines（雙環）：**adenine (A)**、**guanine (G)**（DNA/RNA 皆有）。",
+            "  - Pyrimidines（單環）：**cytosine (C)**（DNA/RNA 皆有）、**thymine (T)**（僅 DNA，即 5-methyluracil）、**uracil (U)**（僅 RNA）。",
+            "  - **Table 8-1 Nucleotide and Nucleic Acid Nomenclature**：依 Base → Nucleoside 核苷 → Nucleotide 核苷酸 → Nucleic Acid 對應命名（如 Adenine → Adenosine / Deoxyadenosine → Adenylate / Deoxyadenylate）；習慣上 **Ribonucleotides** 省略 ribo-，**Deoxyribonucleotides** 保留 deoxy-（僅 thymidine 常省略）。",
+            "⭐ **五碳糖構形與分類唯一標準** [Slide 10–12｜08:50]：",
+            "  - 核酸五碳糖一律為五元 β-furanose；**C2'-endo: B-form DNA**；C3'-endo: A-form DNA 與 RNA（判斷 DNA 或 RNA 的唯一標準是五碳糖種類而非鹼基）。",
+            "  - 次要修飾鹼基：Pseudouridine (Ψ，少見 C5–C1' 鍵)、7-Methylguanosine（真核 mRNA 5' cap）、Inosine（含 hypoxanthine）。[Slide 14｜13:52]"
+          ]
+        },
+        {
+          "title": "二、核酸共價骨幹、化學特性與雙螺旋結構",
+          "bullets": [
+            "🔥 **Phosphodiester linkage（磷酸二酯鍵）**：連接前一個核苷酸的 3'-OH 與下一個的 5'-phosphate，**both DNA and RNA** 皆以此鍵形成 5' → 3' 極性與負電親水骨幹。[Slide 16]",
+            "⭐ **鹼性水解差異（Alkaline conditions）** [Slide 17｜17:32]：",
+            "  - RNA 在 **alkaline conditions** 下，因具 2'-OH 會進行分子內親核攻擊，先形成 **ribonucleoside 2',3'-cyclic monophosphates** 中間物，再水解為 **ribonucleoside 3'-monophosphates**（或 2'-單磷酸）而快速斷裂。",
+            "  - **DNA, which lacks 2' hydroxyls, is stable under similar conditions.**（DNA 缺 2'-OH，無法形成環狀中間物故在鹼中穩定）。",
+            "⭐ **互變異構物（Tautomers 互變異構）** [Slide 21｜21:48]：pH 7.0 下鹼基以 lactam (keto) 為主；稀有 enol/imino 異構物會改變氫鍵供受體位置，造成誤配與突變。",
+            "🔥 **UV 260 nm 吸收與疏水性**：鹼基為芳香雜環，在 260 nm 有強吸收（A₂₆₀ 定量、A₂₆₀/A₂₈₀ 測純度）；游離鹼基 **hydrophobic and relatively insoluble in pH 7.0 water**。[Slide 22–23]",
+            "⭐ **Base stacking interactions 與 Hydrogen-bonding** [Slide 23–24｜23:32]：",
+            "  - **Base stacking interactions**（凡德瓦力與偶極作用力）為穩定雙螺旋的最主要力量，將疏水鹼基埋藏於內部。",
+            "  - **Base pairs** 藉由 **hydrogen-bonding**（A=T 2 氫鍵、G≡C 3 氫鍵）確保 Purine 配 Pyrimidine 使 C1'–C1' 間距一致（~11 Å），主要決定配對專一性。",
+            "⭐ **DNA 為遺傳物質之證據與 Chargaff 規則** [Slide 30–32｜28:30, 30:44]：",
+            "  - Avery-MacLeod-McCarty 實驗：唯有 DNase 能阻斷細菌轉形。",
+            "  - **Hershey and Chase’s Proof of DNA as Genetic Material**：³²P 標記噬菌體 DNA 進入細菌，³⁵S 標記蛋白質外殼留在體外。",
+            "  - **Erwin Chargaff** 規則：A = T、G = C、A + G = T + C；同物種不同組織比例恆定。",
+            "🔥 **Watson-Crick B-DNA 雙螺旋結構特徵** [Slide 34–38｜34:10]：",
+            "  - **Hydrophilic backbones**（由 **deoxyribose and phosphate groups** 組成）朝外接觸水相；**hydrophobic** 鹼基朝內堆疊。",
+            "  - 兩股 **antiparallel**（反向平行，5'→3' 與 3'→5'）且 **complementary**（互補）；水溶液中每圈 10.5 bp、螺距 36 Å、上升距離 3.4 Å、直徑 ~20 Å。",
+            "  - 因醣苷鍵非對稱偏移形成 **major groove**（寬深，暴露豐富氫鍵供受體，為轉錄因子等蛋白主要辨識結合處）與 **minor groove**（窄深）。",
+            "  - ⭐ **熱力學穩定性關鍵**：**Hydrogen bonding does not contribute significantly to the stability of the structure**；真正穩定雙螺旋的是 **metal cations**（如 Mg²⁺、Na⁺ 屏蔽磷酸負電排斥）與 **base stacking**。",
+            "⭐ **A-form DNA、B-form DNA 與 Z-form DNA 比較** [Slide 41｜37:21]：",
+            "  - **B-form DNA**：生理標準型，右手螺旋、10.5 bp/turn、rise 3.4 Å、**C2'-endo**、全部 anti。",
+            "  - **A-form DNA**：脫水環境、dsRNA 與 DNA–RNA hybrid 採此構形，右手螺旋、較寬短（~26 Å）、11 bp/turn、rise 2.6 Å、**C3'-endo**、全部 anti。",
+            "  - **Z-form DNA**：GC 交替重複或 5-methyl-C 時出現，**左手螺旋**、較細長（~18 Å）、骨幹呈鋸齒狀、12 bp/turn、rise 3.7 Å、**嘌呤 syn / 嘧啶 anti**。",
+            "⭐ **特殊 DNA 二級／三級結構與轉錄概念** [Slide 42–47｜39:34, 41:14]：",
+            "  - **Palindrome（回文／inverted repeats）**：兩股序列反向互補，可摺疊形成 **hairpin and cruciform structures**（限制酶常辨識回文序列）；**mirror repeat** 僅同股鏡像對稱，無法形成互補結構。",
+            "  - **Triplex DNAs**：靠非 Watson-Crick 的 **Hoogsteen pairing**（利用嘌呤的 **Hoogsteen positions** 如 N-7、N⁶、O⁶）形成三股結構（C≡G·C⁺ 需酸性使第三股 C 質子化）。",
+            "  - **G tetraplex（G-四聯體）**：富含 G 的序列（如真核端粒 telomere）形成平面四聯體，由中央 K⁺ 或 Na⁺ 穩定。",
+            "  - **Transcription（轉錄）**：以 DNA 為模板合成互補 mRNA；真核 mRNA 多為 **monocistronic**（編碼 **one polypeptide**），原核常見 **polycistronic**（編碼 **2+ different polypeptides**）。"
+          ]
+        },
+        {
+          "title": "三、核酸化學變性、損傷、甲基化與定序技術",
+          "bullets": [
+            "⭐ **變性、復性與增／減色效應** [Slide 54–58｜59:21, 60:51, 62:21]：",
+            "  - 高溫或極端 pH 會 **disrupts** 氫鍵與 base stacking（不打斷磷酸二酯鍵），使雙股解開；回復生理條件後兩股可重新 **Anneal**（含慢速 nucleation 與快速 zippering）。",
+            "  - **hyperchromic effect 增色效應**：雙股變性為單股時 A₂₆₀ 顯著上升；**hypochromic effect 減色效應**：單股復性回雙股時 A₂₆₀ 下降；**Tₘ 數據判讀陷阱（BM114 Q3）**：Tₘ 為 A₂₆₀ 達總增幅中點 `(A_min + A_max) / 2` 時的溫度（例：0.80→1.20 中點為 1.00，若 78°C 已達 1.15 則 Tₘ < 78°C，不可誤判為 78°C）。",
+            "  - **Tₘ（熔解溫度）**：使 **½ of DNA** 變性為單股的溫度；受 G+C 含量（越高越高）、長度、離子強度（高鹽升高 Tₘ）與變性劑影響。",
+            "  - 熱穩定性順序：dsRNA > RNA–DNA hybrid > dsDNA。",
+            "⭐ **Mutations（突變）與 DNA 化學損傷（alterations in DNA structure）** [Slide 59–64｜63:51, 65:00, 67:51]：",
+            "  - **去胺基（Deamination）**：Cytosine → Uracil（約 100 次/天，解釋為何 DNA 用 T 而非 U）；5-methylcytosine → Thymine（修復酵素難辨識，為脊椎動物 CpG 突變熱點）。",
+            "  - **去嘌呤（Depurination）**：N-β-glycosyl bond 水解斷裂，產生無鹼基的 **AP site（abasic site）**，發生率遠高於去嘧啶（約 10,000 次/天）。",
+            "  - **UV 輻射**：使相鄰嘧啶形成 cyclobutane pyrimidine dimer 與 6-4 photoproduct，造成雙螺旋扭折（kink）。",
+            "  - **烷基化試劑**：產生 **O⁶-methylguanine**，使 G 誤配 T，引發 G≡C → A=T 突變。",
+            "🔥 **DNA methylation（DNA 甲基化）** [Slide 66]：",
+            "  - 以 S-adenosylmethionine (SAM) 為甲基供體。",
+            "  - **In Bacteria**：**Dam methylation** 甲基化 GATC 序列，用以區分新舊股（協助錯配修復）。",
+            "  - **In Eukaryotes**：主要甲基化 **CpG** 島的 Cytosine，阻礙轉錄因子／RNA 聚合酶結合而抑制基因表現。",
+            "🔥 **PCR 與三代定序技術** [Slide 68–77｜75:20]：",
+            "  - **Polymerase chain reaction (PCR)**：利用耐熱 **DNA polymerases**（Taq）與 **primers**，經「變性→黏合→延伸」循環放大（**PCR can detect and amplify just one DNA molecule in almost any sample type**，20 cycles 約放大 10⁶ 倍）。",
+            "  - **Sanger sequencing（Frederick Sanger, 1918–2013）**：利用缺 3'-OH 的 **ddNTP** 造成鏈終止，配合四色螢光毛細管電泳判讀（讀出為新合成互補股 5'→3'）。",
+            "  - **NGS Workflow（Illumina）**：Bridge PCR 建簇 + **可逆 3' blocking group** 邊合成邊定序（SBS），讀長 100–300 bp、錯誤率 ~0.1%。",
+            "  - **PacBio SMRT**：單分子即時長讀長（30–40 kb），SMRTbell 環狀重複讀取產出 HiFi reads（準確率 >99.9%）。",
+            "  - 基因組組裝名詞：**sequencing depth or sequencing coverage**（單一鹼基平均被讀取次數）與 **contigs**（重疊片段拼接而成的連續長序列）。"
+          ]
+        },
+        {
+          "title": "四、核苷酸的非遺傳訊息功能",
+          "bullets": [
+            "⭐ **高能磷酸鍵水解自由能** [Slide 79–80｜87:43]：ATP 含 1 個 phosphoester bond（~14 kJ/mol）與 2 個 phosphoanhydride bonds（各 ~30 kJ/mol），藉消除靜電排斥、共振穩定與水合作用釋放大量能量。",
+            "🔥 **Why Is Adenosine So Common in Cofactors?** [Slide 81｜89:10]：",
+            "  - NAD⁺、FAD、CoA、5'-deoxyadenosylcobalamin 皆含 Adenosine，提供額外結合能卻不直接參與化學反應，源自「演化經濟（evolutionary economy）」與共用的 **Nucleotide-binding fold**。",
+            "🔥 **細胞內外訊號分子** [Slide 82–83]：",
+            "  - **second messengers**：**adenosine 3',5'-cyclic monophosphate (cyclic AMP / cAMP)**（由 adenylyl cyclase 生成）與 cGMP 傳遞細胞外荷爾蒙訊號；細菌缺胺基酸時產生 **ppGpp** 抑制 rRNA/tRNA 合成。",
+            "  - 細胞外訊號：ATP 作為神經遞質作用於 **P2X** 受體參與痛覺；血小板釋放 **ADP** 結合 **P2Y₁₂** 受體促進凝血（抗血小板藥物 **Clopidogrel / Plavix** 阻斷此受體預防血栓）。"
+          ]
+        }
+      ],
+      "quickTable": {
+        "title": "Ch.1 考前速查表",
+        "headers": [
+          "比較主題",
+          "核心考點與數值",
+          "常見陷阱 / 老師強調"
+        ],
+        "rows": [
+          [
+            "DNA vs. RNA 分類與鹼穩定性",
+            "唯一分類標準為五碳糖（2'-deoxyribose vs. ribose）；T 比 U 多 C-5 –CH₃",
+            "RNA 具 2'-OH 經 2',3'-cyclic 中間物在鹼中快速水解；DNA 無 2'-OH 故穩定"
+          ],
+          [
+            "B-DNA vs. A-DNA vs. Z-DNA",
+            "B：右手、10.5 bp、3.4 Å、C2'-endo；A：右手、11 bp、2.6 Å、C3'-endo；Z：左手、12 bp、3.7 Å、嘌呤 syn",
+            "雙螺旋穩定主因是「金屬陽離子屏蔽負電」＋「base stacking」，非氫鍵！"
+          ],
+          [
+            "DNA 損傷與甲基化",
+            "去胺基 C→U（~100/天）、5mC→T（熱點）；去嘌呤產 AP site（~10,000/天）；O⁶-mG 誤配 T",
+            "細菌 Dam 甲基化 GATC（區分新舊股）；真核甲基化 CpG（抑制轉錄）"
+          ],
+          [
+            "定序技術比較",
+            "Sanger：ddNTP（缺 3'-OH 不可逆終止）；Illumina：Bridge PCR + 可逆 3' blocking；PacBio：SMRTbell 長讀長",
+            "Sanger 直接讀出新合成互補股 5'→3'；Illumina 邊切邊讀"
+          ],
+          [
+            "核苷酸能量與訊號",
+            "ATP 酯鍵 ~14 kJ/mol、酐鍵 ~30 kJ/mol；NAD⁺/FAD/CoA 共用 adenosine（nucleotide-binding fold）",
+            "cAMP/cGMP 為二級訊使；ADP 經 P2Y₁₂ 促血小板凝集（Plavix 阻斷）"
+          ]
+        ]
+      },
+      "tier1MustKnow": [
+        {
+          "ref": "Slide 17｜17:32",
+          "title": "**RNA 與 DNA 鹼性水解機制**：老師指出鹼性環境下「RNA 比較容易水解」，關鍵在於核糖 C-2' 上的 **2'-OH** 被 OH⁻ 去質子化後攻擊相鄰磷酸根形成 **2',3'-cyclic monophosphate** 中間物；DNA 因缺 2'-OH 而相對穩定。",
+          "detail": "",
+          "tag": "🎯 BM114 Q1"
+        },
+        {
+          "ref": "Slide 16｜16:40",
+          "title": "**磷酸二酯鍵（Phosphodiester linkage）**：老師說明相鄰核苷酸靠「第三個 OH 跟下一個第五個磷酸根」連接，形成 **5' → 3'** 共價骨幹，同時存在於 DNA 與 RNA 中。",
+          "detail": "",
+          "tag": "🎯 BM114 Q2"
+        },
+        {
+          "ref": "Slide 55｜59:21",
+          "title": "**減色與增色效應（Hypochromic / Hyperchromic effect）**：雙股變性為單股時鹼基堆疊解除，**OD₂₆₀ 上升（增色效應）**，可用來監測雙股解鏈或復性（annealing）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q3"
+        },
+        {
+          "ref": "Slide 81｜88:20",
+          "title": "**含腺苷輔因子與調節性核苷酸**：CoA、NAD⁺、FAD 皆含 Adenosine 單元（老師口訣：共用 A 是為了 **CP 值比較高**）；接續說明 **cAMP/cGMP** 二級訊使、細菌 **ppGpp** 與 **ATP/ADP** 作為神經傳遞與痛覺訊號（Slide 82–83）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q4"
+        },
+        {
+          "ref": "Slide 60｜63:52",
+          "title": "**自發去胺基反應（Deamination）**：**Cytosine 自發去胺基會變成 Uracil**，細胞一天約發生 100 次；老師指出這部分解釋為何 DNA 採用 **Thymine（T）** 而非 Uracil（U），讓修復系統能辨識並移除錯誤出現的 U。",
+          "detail": "",
+          "tag": "🎯 BM114 Q5"
+        },
+        {
+          "ref": "Slide 77｜85:40",
+          "title": "**NGS 定序深度（Depth / Coverage）與 Contigs**：老師強調 NGS 最重要的是 **sequencing depth 與 coverage**——深度為 5 的區域準確度高於深度僅為 1 的區域；將重疊片段拼回來的長序列稱為 **Contigs**。",
+          "detail": "",
+          "tag": "🎯 BM114 Q50"
+        },
+        {
+          "ref": "Slide 7｜05:41",
+          "title": "**核苷酸內部兩大共價鍵**：老師提醒「名詞自己記一下」——五碳糖 **C-1'** 接嘧啶 **N-1** 或嘌呤 **N-9** 稱為 **N-β-glycosyl bond**；磷酸根接 **C-5'** 稱為 **Phosphoester bond**。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（口頭叮嚀「名詞自己記一下」）"
+        },
+        {
+          "ref": "Slide 10｜08:31",
+          "title": "**五碳糖 C-2' 差異與糖環皺摺（Sugar pucker）**：停留 2.7 分鐘強調 DNA（C-2' 為 H）與 RNA（C-2' 為 OH）是最重要的差異，且會影響糖環 **C2'-endo / C3'-endo** 構型。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（長時停留 2.7 分鐘）"
+        },
+        {
+          "ref": "Slide 30｜28:30",
+          "title": "**Avery-MacLeod-McCarty 實驗**：停留 2.0 分鐘逐管拆解——加 Protease 或 RNase 仍能轉型，唯獨加 **DNase** 去除 DNA 後轉型消失，證明 **DNA 為遺傳物質**。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（長時停留 2.0 分鐘）"
+        },
+        {
+          "ref": "Slide 41｜37:21",
+          "title": "**B / A / Z-form DNA 構型比較**：停留 2.5 分鐘強調 **B-form**（右旋、3.4 Å、**C2'-endo**、anti）、**A-form**（緊密、2.6 Å、**C3'-endo**、anti，脫水較穩定）與 **Z-form**（左旋鋸齒狀、3.7 Å、purine 為 **syn** / pyrimidine 為 **anti**）。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（長時停留 2.5 分鐘＋強調「很重要」）"
+        },
+        {
+          "ref": "Slide 43｜40:53",
+          "title": "**回文序列（Palindrome）與特殊二級結構**：老師直指「很重要，都是回文序列造成的」——反向重複序列可形成 **hairpin（髮夾）**與 **cruciform（十字架）**，也是限制酶辨識位點（對照 Mirror repeat 不會形成二級結構）。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（口頭強調「很重要」）"
+        },
+        {
+          "ref": "Slide 56｜60:51",
+          "title": "**融解溫度 Tₘ 與雙股穩定性**：Tₘ 定義為 **50% DNA 變性**的溫度；G+C 有 3 個氫鍵故 **GC content 越高 Tₘ 越高**，而 **AT-rich** 區域較容易先行解鏈。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（定義＋課本例題比較）"
+        },
+        {
+          "ref": "Slide 71｜75:20",
+          "title": "**Sanger 定序核心 ddNTP 與長短讀長差異**：老師強調「很重要的一個就是 **ddNTP**」，缺乏 3'-OH 導致鏈延伸終止；後續對比 Illumina 短讀長（約 100–300 bp）與 SMRT 長讀長（1–4 萬 bp）。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（口頭強調「很重要」）"
+        }
+      ]
+    },
+    {
+      "chid": "ch02",
+      "chapterNum": 2,
+      "title": "Chapter 2：Nucleotides Metabolism（錄影約 85 分鐘｜69 張投影片）",
+      "durationMin": 85,
+      "bm114Range": "BM114 Q6–Q12（7 題）",
+      "teacherMustKnow": [
+        "[Slide 3｜02:52] Purine de novo 合成：先有核糖磷酸骨架（PRPP），再於其上逐步建構雙環；Pyrimidine：先合成完整單環（Orotate），再接上 PRPP。",
+        "[Slide 6｜05:05] 細胞內 dNTP/NTP 庫存 ≤ 複製基因組所需的 1%，因此合成必須與 DNA 複製同步，成為抗癌藥物標靶；Metabolon 藉 substrate channeling 保護不穩定中間物。",
+        "[Slide 9｜08:02] 嘌呤合成 Step 1（PRPP → 5-phosphoribosylamine，由 Glutamine-PRPP amidotransferase 催化）為 first committed step。",
+        "[Slide 11｜11:26] 嘌呤合成的羧化步驟不需要 Biotin（重要例外）；高等真核生物以 AIR carboxylase 一步將 AIR 羧化為 CAIR。",
+        "[Slide 14｜14:09] 交叉能量需求：IMP → AMP 消耗 GTP（氮源為 Aspartate）；IMP → GMP 先經 NAD⁺ 氧化為 XMP，再消耗 ATP（氮源為 Glutamine）。",
+        "[Slide 16｜18:20] Glutamine-PRPP amidotransferase 受 IMP、AMP、GMP 回饋抑制，且 AMP + GMP 具協同抑制（synergistic inhibition）。",
+        "[Slide 17｜20:11] Sequential feedback inhibition：AMP/GMP 各自抑制分支酵素，兩者皆足導致 IMP 堆積，再回頭抑制 Step 1。",
+        "[Slide 18｜21:22] 交叉驅動平衡：「G 多幫忙做 A（GTP 驅動 AMP），A 多幫忙做 G（ATP 驅動 GMP）」，維持 ATP 與 GTP 等比例平衡。",
+        "[Slide 19｜22:03] 抑制最上游 PRPP synthetase 的是雙磷酸核苷「ADP 與 GDP」（非單磷酸 AMP/GMP）。",
+        "[Slide 26｜27:11] Orotate phosphoribosyltransferase（或 UMPS）缺乏導致乳清酸尿症（Orotic aciduria）。",
+        "[Slide 30｜31:31] ATP 活化 ATCase 並拮抗 CTP 抑制，作為「嘌呤充足」訊號以平衡嘌呤與嘧啶比例。",
+        "[Slide 35｜37:33] RNR 催化的受質與產物均為雙磷酸層級（NDP → dNDP）；最終電子來自 NADPH，經 Thioredoxin 或 Glutaredoxin 傳遞。",
+        "[Slide 45｜63:34] Thymidylate synthase 利用 N⁵,N¹⁰-methylene-THF 將 dUMP 甲基化為 dTMP（產物為 DHF）；DHFR 消耗 NADPH 將 DHF 還原回 THF。",
+        "[Slide 55｜70:20] ADA 缺乏症 → [dATP] 暴增 100 倍 → 抑制 RNR → 其他 dNTP 匱乏 → T/B 細胞無法發育（SCID）。",
+        "[Slide 57｜73:40] 嘌呤再利用雙核心：APRT 回收 Adenine → AMP；HPRT 回收 Guanine → GMP 與 Hypoxanthine → IMP（皆耗 PRPP）。",
+        "[Slide 59｜74:33] Lesch-Nyhan syndrome（X-linked HPRT 缺乏）→ 回收失敗且 PRPP 堆積推動 de novo → 高尿酸血症＋神經自殘行為。",
+        "[Slide 62｜78:15] Allopurinol 經 Xanthine oxidase 轉為 Oxypurinol 並緊密抑制之，使代謝停在較易溶的 Hypoxanthine/Xanthine。",
+        "[Slide 67｜82:08] 5-FU 經 salvage 轉為 FdUMP，與 Thymidylate synthase 形成死端共價複合體（mechanism-based / suicide inhibition）。",
+        "[Slide 68｜82:55] Methotrexate 抑制人類 DHFR（親和力高 DHF 100 倍）用於抗癌；Trimethoprim 對細菌 DHFR 選擇性高出人類 100,000 倍，作為抗生素。"
+      ],
+      "topics": [
+        {
+          "title": "一、核苷酸合成策略總覽與共同前驅物",
+          "bullets": [
+            "🔥 **兩大代謝路徑**：",
+            "  - **de novo pathways（從頭合成）**：自胺基酸、Ribose 5-phosphate、CO₂ 與 NH₃ 出發（**不含游離鹼基中間物**）。",
+            "  - **salvage pathways（再利用／補救路徑）**：回收游離鹼基與核苷重新接上核糖磷酸，大幅節省 ATP。",
+            "⭐ **Key Question — Purine vs. Pyrimidine 組裝順序** [Slide 3｜02:52]：",
+            "  - **Purine**：先有 **PRPP** 提供 **ribose-phosphate backbone**，再直接在骨架上逐步建構 **Purine ring**（先形成 IMP）。",
+            "  - **Pyrimidine**：先合成完整的六元 **Pyrimidine ring（orotate）**，之後才接上 PRPP 形成 OMP。",
+            "🔥 **共同前驅物與胺基酸分工** [Slide 4–5｜04:36]：",
+            "  - **PRPP**（由 ribose 5-P + ATP 生成）：同時為嘌呤、嘧啶與 salvage 路徑提供核糖-磷酸骨架。",
+            "  - **Glutamine**：提供最多胺基（共 5 個步驟）；**Glycine**：**專一用於 Purine**（提供 C4–C5–N7）；**Aspartate**：同時參與 Purine 與 Pyrimidine（於嘧啶直接構成環骨架）。",
+            "⭐ **細胞生理兩大特徵** [Slide 6｜05:05]：",
+            "  - **Feature 1. Metabolons**：多酵素複合體透過 **substrate channeling** 傳遞 **unstable intermediates**（如 5-phosphoribosylamine），避免擴散或分解。",
+            "  - **Feature 2. 無法儲存（cannot store）**：細胞內游離核苷酸庫存僅占複製基因組所需的 **1% (or less)**，因此 **Nucleotide synthesis and DNA replication occur simultaneously**，成為抗癌化療關鍵標靶。"
+          ]
+        },
+        {
+          "title": "二、嘌呤核苷酸的從頭合成與四重回饋調控",
+          "bullets": [
+            "⭐ **嘌呤環合成關鍵步驟與例外** [Slide 8–13｜08:02, 11:26]：",
+            "  - **Step 1（first committed step）**：Glutamine-PRPP amidotransferase 將 PRPP 轉為 **5-phosphoribosylamine**。",
+            "  - **Step 2 & 4 & 5 & 8（requires ATP）**：Step 2 耗 ATP 活化最小的 Glycine 接上；Step 3（GAR transformylase）與 Step 10（AICAR transformylase）利用 **N¹⁰-formyltetrahydrofolate（formyltetrahydrofolate）** 提供 C-8 與 C-2；Step 4、5、8 亦 **requires ATP**（Step 8–9 先接 Asp 再切除 fumarate 引入 N-1）。",
+            "  - **Step 6a（羧化例外）**：**Purine biosynthesis uses bicarbonate directly instead**（**不需要 Biotin**！），高等真核以 AIR carboxylase 一步完成。",
+            "  - **Step 11**：閉環生成第一個完整雙環嘌呤核苷酸——**inosinate (IMP)**。",
+            "⭐ **IMP 分支為 AMP 與 GMP（交叉能量驅動）** [Slide 14｜14:09]：",
+            "  - **IMP → AMP**：以 Aspartate 為氮源並消耗 **GTP**（腺苷酸琥珀酸合成酶＋裂解酶）。",
+            "  - **IMP → GMP**：先經 NAD⁺ 氧化為 XMP，再以 Glutamine 為氮源並消耗 **ATP**（→ AMP + PPi）。",
+            "⭐ **嘌呤合成的四重回饋調控** [Slide 16–19｜18:20, 20:11, 21:22, 22:03]：",
+            "  - 機制 1：Glutamine-PRPP amidotransferase 受 IMP、AMP、GMP 抑制，且 AMP + GMP 具協同抑制（synergistic）。",
+            "  - 機制 2（**sequential feedback inhibition**）：AMP/GMP 各自抑制分支酵素，兩者皆足時 **IMP** 堆積，再回頭抑制 Step 1。",
+            "  - 機制 3：交互促進（GTP 驅動 AMP；ATP 驅動 GMP），維持 ATP 與 GTP 平衡。",
+            "  - 機制 4：最上游 PRPP synthetase 受雙磷酸的 **ADP 與 GDP** 抑制。"
+          ]
+        },
+        {
+          "title": "三、嘧啶核苷酸的從頭合成、調控與乳清酸尿症",
+          "bullets": [
+            "🔥 **合成路徑與酵素組織** [Slide 21–27｜27:11]：",
+            "  - 先由 Glutamine + HCO₃⁻ + 2 ATP 經 **CPS II（cytosol → Pyrimidine biosynthesis）**（區別於粒線體尿素循環之 CPS I）生成 Carbamoyl phosphate。",
+            "  - 細菌 CPS 具約 100 Å 內部通道保護不穩定中間物；真核則將 **CPS II、ATCase、Dihydroorotase** 融合為單一三功能蛋白 **CAD**（具備 **three separate active sites**，體現 **metabolons** 概念）。",
+            "  - **aspartate transcarbamoylase (ATCase)** 催化細菌嘧啶合成的 **first committed step**（Carbamoyl-P + Asp → N-carbamoylaspartate），再經 **Dihydroorotase** 脫水閉環、DHODH（粒線體內膜）氧化生成完整單環 **orotate**。",
+            "  - Orotate 經 OPRT 接上 PRPP 得 OMP，再經 OMP decarboxylase 脫羧為 **UMP**；真核兩酵素融合為 UMPS，**Deficiency causes: Orotic aciduria（乳清酸尿症）**。",
+            "  - **UMP phosphorylated to UTP**，再由 cytidylate synthetase 利用 **glutamine and ATP** **converts UTP to CTP**（在三磷酸層級進行氨基化）。",
+            "⭐ **ATCase 的異位調控（細菌第一決定步驟）** [Slide 28–30｜31:31]：",
+            "  - **CTP binds to the regulatory subunits**，將 **aspartate transcarbamoylase (ATCase)** 穩定於低活性 **inactive (T) state and inhibits pyrimidine biosynthesis**（K₀.₅ 上升）。",
+            "  - **ATP** 則穩定高活性 R 態並拮抗 CTP 抑制，作為「嘌呤充足」訊號以維持嘌呤與嘧啶比例平衡（人類主要調控點為 CPS II，受 UTP 抑制、PRPP/ATP 活化）。"
+          ]
+        },
+        {
+          "title": "四、NMP 轉 NTP 與核糖核苷酸還原酶 (RNR)",
+          "bullets": [
+            "🔥 **How are NTPs generated from NMPs** [Slide 32–33]：",
+            "  - **Step 1: nucleoside monophosphate kinases**（具鹼基專一性）：以 **ATP** 為供體催化 NMP + ATP ⇌ NDP + ADP（Adenylate kinase 專一於 AMP）。",
+            "  - **Step 2: Nucleoside diphosphate kinases**（廣效性，不區分鹼基與核糖）：催化 NDP + NTP ⇌ NTP + NDP。",
+            "⭐ **Ribonucleotide reductase (RNR) 結構與自由基機制** [Slide 35–38｜37:33]：",
+            "  - 所有去氧核糖核苷酸皆由 **Ribonucleotide reductase** 直接將 **NDP 還原為 dNDP**（非 NMP 或 NTP！）。",
+            "  - α₂β₂ 結構：α₂ 含催化雙硫醇（–SH）與兩個調控位點；β₂ 含 Fe³⁺ 中心產生 Tyr¹²² 自由基，藉借用核糖 C-3' 氫原子移除 C-2' –OH（生成 H₂O）並還原為 dNDP。",
+            "  - 兩條平行還原力傳遞鏈（最終皆來自 **NADPH**）：**Thioredoxin**（經 **thioredoxin reductase** 在 **oxidized / reduced** 態間循環）與 **Glutaredoxin**（經 glutathione reductase + GSH 維持還原態）。",
+            "⭐ **RNR 的雙重異位調控** [Slide 39–42]：",
+            "  - **Primary regulatory site（overall enzyme activity）**：ATP 開啟整體活性；**at high dATP concentrations, a ring-shaped structure forms（α₄β₄）**，**block the radical reaction** 並關閉整體活性。",
+            "  - **Substrate specificity site（alters substrate specificity in response to the effector molecule that is bound）**：ATP / 低濃度 dATP → 促進 CDP、UDP 還原；dTTP → 促進 GDP 還原；dGTP → 促進 ADP 還原。"
+          ]
+        },
+        {
+          "title": "五、胸苷酸 (dTMP) 合成與葉酸代謝",
+          "bullets": [
+            "⭐ **dTMP 合成與葉酸循環** [Slide 44–46｜63:34]：",
+            "  - dUTPase 迅速將 dUTP 水解為 **dUMP**，防止 **uracil** 誤摻入 DNA，同時供應受質。",
+            "  - **Thymidylate synthase**（唯一 de novo 合成 dTMP 的酵素）利用 **N⁵,N¹⁰-methylenetetrahydrofolate** 提供 **methyl group**（同時將其氧化為 DHF），將 dUMP 甲基化為 dTMP。",
+            "  - **dihydrofolate reductase (DHFR)** 消耗 NADPH 將 DHF 還原回 THF，再由 SHMT（需維生素 B6）再生 N⁵,N¹⁰-methylene-THF。",
+            "  - 葉酸缺乏 → dTMP↓、dUTP↑ → Uracil 誤摻入 DNA → 修復切除引發 DNA 斷裂（癌症、心血管病變、胎兒神經管缺陷）。"
+          ]
+        },
+        {
+          "title": "六、嘌呤與嘧啶分解代謝與 ADA 缺乏症",
+          "bullets": [
+            "🔥 **嘌呤分解至尿酸（尿酸 = 尿酸，~0.6 g/day）** [Slide 48–52｜67:09]：",
+            "  - 經 **5'-nucleotidase** 去磷酸、**Adenosine deaminase (ADA)** 去胺基、PNP 去核糖，匯流至 Hypoxanthine 與 Xanthine。",
+            "  - **Xanthine oxidase**（含 Mo、4 Fe-S、FAD 的 **flavoenzyme**）以 O₂ 氧化 Hypoxanthine → Xanthine → **uric acid（尿酸）**（產生 H₂O₂）。",
+            "  - 終產物具物種差異（**organism-dependent**）：靈長類缺乏 **Urate oxidase** 故止步於尿酸（**~0.6 g/day**，源自 **Dietary purines and Turnover of nucleic acids**）；多數哺乳類氧化為水溶性較高的 **allantoin（尿囊素）**，部分魚類／兩棲類進一步分解為 **allantoate（尿囊酸）**、urea 與 NH₄⁺。",
+            "🔥 **嘧啶開環分解** [Slide 53–54]：NH₄⁺ 進入尿素循環；Cytosine/Uracil → β-Alanine → Acetyl-CoA；Thymine → β-Aminoisobutyrate → Succinyl-CoA（皆水溶性高、不易沉積）。",
+            "⭐ **ADA 缺乏症（SCID）** [Slide 55｜70:20]：**adenosine deaminase (ADA) deficiency** → dATP 暴增 ~100 倍 → **a strong inhibitor of ribonucleotide reductase** → 其餘 dNTP 匱乏 → 阻斷 DNA 合成 → T/B 淋巴球無法發育（嚴重複合型免疫缺乏症）。"
+          ]
+        },
+        {
+          "title": "七、再利用路徑、痛風與化療／抗菌藥物標靶",
+          "bullets": [
+            "⭐ **嘌呤再利用酵素與 Lesch-Nyhan 症候群** [Slide 57, 59｜73:40, 74:33]：",
+            "  - **Adenosine phosphoribosyltransferase (APRT)**：Adenine + **PRPP** → AMP + PPi。",
+            "  - **hypoxanthine-guanine phosphoribosyltransferase (HPRT)**：Hypoxanthine/Guanine + PRPP → IMP/GMP + PPi。",
+            "  - **Lesch-Nyhan syndrome**：X-linked **genetic lack of HPRT activity** → 回收失敗且未消耗的 PRPP 堆積並過度活化 de novo 合成 → 嚴重高尿酸血症、神經障礙與強迫性自殘行為（**Clinical Features**）。",
+            "🔥 **痛風（Gout）與 Allopurinol** [Slide 60, 62｜78:15]：",
+            "  - 痛風主因尿酸排泄不足導致尿酸鈉結晶沉積於關節與腎小管（需 **Lifestyle modification** 與藥物治療）。",
+            "  - **Allopurinol**（1988 年 **Nobel Prize in Physiology or Medicine**，Elion & Hitchings）：於 Xanthine oxidase 活性位點被氧化為 Oxypurinol 後緊密抑制酵素，使代謝停在較易溶於水的 Hypoxanthine 與 Xanthine。",
+            "🔥 **抗病毒與廣效抑制劑** [Slide 63, 65]：",
+            "  - **Acyclovir**（**guanine analog**）：經病毒胸苷激酶磷酸化後終止病毒 DNA 延長，治療疱疹（1988 諾貝爾獎）。",
+            "  - **Azaserine and Acivicin (glutamine analogs)**：共價抑制各類 **glutamine amidotransferases**，全面阻斷嘌呤與嘧啶合成（毒性較高）。",
+            "⭐ **葉酸／dTMP 路徑核心化療與抗菌藥物** [Slide 67–69｜81:23, 82:08, 82:55]：",
+            "  - **5-Fluorouracil (5-FU)**（**Fluoro uracil**）：經 salvage 轉為 FdUMP，因 C-5 氟原子無法脫離，與 Thymidylate synthase 及葉酸形成死端共價複合體（自殺／機制型失活）。",
+            "  - **methotrexate** 與 **aminopterin**：競爭性抑制人類 DHFR（親和力比 DHF 高 ~100 倍），用於癌症化療。",
+            "  - **trimethoprim**：對細菌 DHFR 選擇性比人類高出 ~100,000 倍，作為安全抗菌劑；非洲錐蟲缺乏 de novo 路徑，可用 Allopurinol 等選擇性毒殺。"
+          ]
+        }
+      ],
+      "quickTable": {
+        "title": "Ch.2 考前速查表",
+        "headers": [
+          "主題 / 酵素 / 藥物",
+          "關鍵機制 / 累積或缺乏物",
+          "考點與臨床意義"
+        ],
+        "rows": [
+          [
+            "Purine vs. Pyrimidine de novo",
+            "Purine：先 PRPP 再組環（IMP）；Pyrimidine：先建 Orotate 再接 PRPP（OMP→UMP）",
+            "Purine 羧化不需 Biotin；Glycine 僅用於 Purine；Aspartate 兩者皆用"
+          ],
+          [
+            "Purine 四重調控 & ATCase",
+            "Step 1 受 AMP+GMP 協同抑制；GTP 促 AMP、ATP 促 GMP；ADP/GDP 抑 PRPP synthetase",
+            "細菌 ATCase（第一決定步）：CTP 穩 T 態抑制、ATP 穩 R 態活化平衡兩者"
+          ],
+          [
+            "RNR (NDP → dNDP)",
+            "α₂β₂ 自由基機制，NADPH 經 Thioredoxin/Glutaredoxin 供氫",
+            "高 dATP 形成 α₄β₄ 關閉總活性；dTTP→GDP、dGTP→ADP"
+          ],
+          [
+            "ADA 缺乏 vs. Lesch-Nyhan vs. Gout",
+            "ADA 缺乏：dATP↑↑ 抑 RNR；HPRT 缺乏：PRPP↑ 促 de novo；Gout：尿酸鈉結晶",
+            "ADA 缺乏致 SCID；HPRT 缺乏致自殘與高尿酸；痛風多因排泄不足"
+          ],
+          [
+            "五大核心藥物標靶",
+            "Allopurinol→XO；5-FU (FdUMP)→TS（自殺抑制）；MTX→人類 DHFR；TMP→細菌 DHFR；Acyclovir→病毒 Pol",
+            "Azaserine/Acivicin 抑 Gln amidotransferases；非洲錐蟲缺 de novo 靠 salvage"
+          ]
+        ]
+      },
+      "tier1MustKnow": [
+        {
+          "ref": "Slide 2｜00:35",
+          "title": "**De novo 與 Salvage 兩大合成途徑**：老師開場即區分 **De novo（從頭合成，需胺基酸、ribose-5-phosphate、CO₂、NH₃）**與 **Salvage（回收游離鹼基 A/G/T/C）**；共享前驅物為 **PRPP**（Slide 4）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q6"
+        },
+        {
+          "ref": "Slide 9｜08:02",
+          "title": "**嘌呤從頭合成 First committed step 與調控**：老師三度強調「**這是最關鍵的、很重要**」——PRPP 進入嘌呤合成的第一個決定步驟受 **IMP、AMP、GMP** 回饋抑制（Slide 16、19）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q7"
+        },
+        {
+          "ref": "Slide 28｜28:52",
+          "title": "**嘧啶合成回饋抑制與 ATP 活化**：**ATCase** 是細菌嘧啶合成的 First committed step，受 **CTP** 抑制；老師特別更正 **ATP 代表 Purine 充足，會活化 ATCase 促進嘧啶合成以維持平衡**（Slide 30）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q8"
+        },
+        {
+          "ref": "Slide 62｜78:15",
+          "title": "**Allopurinol 治療痛風機轉（1988 諾貝爾獎）**：Allopurinol 結構類似 hypoxanthine，經 **Xanthine oxidase** 氧化為強效抑制劑 **Oxypurinol**，阻斷尿酸生成，停在水溶性較高的 hypoxanthine / xanthine。",
+          "detail": "",
+          "tag": "🎯 BM114 Q9"
+        },
+        {
+          "ref": "Slide 55｜70:20",
+          "title": "**ADA 缺乏症與 SCID**：老師直言「**幾乎是必考的**」——**Adenosine deaminase（ADA）**缺乏導致 **[dATP]** 暴增，強烈抑制 **RNR**，使其他 dNTP 匱乏、T/B 淋巴球無法發育。",
+          "detail": "",
+          "tag": "🎯 BM114 Q10"
+        },
+        {
+          "ref": "Slide 59｜74:40",
+          "title": "**Lesch-Nyhan 症候群（HPRT 缺乏）**：X-linked 遺傳，造成運動協調不良、智能障礙、咬手指自殘行為與高尿酸血症；主因是 **Salvage 回收失敗**迫使 **De novo 過度活化**且 **PRPP 堆積**。",
+          "detail": "",
+          "tag": "🎯 BM114 Q11"
+        },
+        {
+          "ref": "Slide 68｜82:51",
+          "title": "**Methotrexate 與 Trimethoprim 抑制 DHFR**：老師強調「這幾個藥物也要記得，都是很重要的 inhibitor」——**MTX** 抑制人類 **DHFR** 抗癌（阻斷 THF 再生與 dUMP → dTMP）；**Trimethoprim** 選擇性抑制細菌 DHFR 當抗生素。",
+          "detail": "",
+          "tag": "🎯 BM114 Q12"
+        },
+        {
+          "ref": "Slide 6｜05:02",
+          "title": "**Metabolons（代謝體）與低庫存特性**：停留 2.3 分鐘強調傳統路徑與代謝體的最大差別在於酵素聚集以提升催化效率，避免不穩定中間物擴散；細胞內游離核苷酸庫存極少（約 ≤ 1%）。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（長時停留 2.3 分鐘＋強調「重要特徵」）"
+        },
+        {
+          "ref": "Slide 14｜14:07",
+          "title": "**IMP → AMP / GMP 的交叉供能**：老師強調「**重點就是紅色的**」——**IMP → AMP 需要 GTP**；**IMP → GMP 需要 ATP**，藉此互相牽制以維持 A 與 G 的平衡。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（口頭強調「重點就是紅色的」）"
+        },
+        {
+          "ref": "Slide 22｜23:30",
+          "title": "**CPS I vs CPS II 定位與功能差異**：**CPS I** 位於**粒線體**，參與 **urea cycle**；**CPS II** 位於**細胞質**，參與 **pyrimidine synthesis**（真核前三個酵素融合為 **CAD**）。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（雙酵素經典對比）"
+        },
+        {
+          "ref": "Slide 35｜37:33",
+          "title": "**RNR 的受質為 NDP（二磷酸核苷）**：老師兩度強調「**這邊很重要，關鍵是 Diphosphate**」——Ribonucleotide reductase 只能將 **NDP → dNDP**，而非 NMP 或 NTP；最終還原力由 Thioredoxin / Glutaredoxin 系統提供。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（口頭兩度強調「關鍵是 Diphosphate」）"
+        },
+        {
+          "ref": "Slide 39｜44:12",
+          "title": "**RNR α 亞基雙調控位點**：停留 2.3 分鐘（Slide 40 續講 2.2 分鐘）說明 **Primary regulation site** 決定酵素整體開關（ATP 活化、dATP 抑制），**Substrate specificity site** 決定偏好還原哪一種受質（A/G/C/U 平衡）。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（連續兩頁長時停留 4.5 分鐘）"
+        },
+        {
+          "ref": "Slide 45｜62:41",
+          "title": "**Thymidylate synthase 與葉酸循環**：催化 **dUMP → dTMP**，甲基來自 **N⁵,N¹⁰-methylene-THF**；老師強調「**為什麼這很重要？因為跟葉酸有關**」，缺乏葉酸會直接影響 DNA 合成。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（口頭強調「葉酸很重要」）"
+        },
+        {
+          "ref": "Slide 66｜81:23",
+          "title": "**5-FU / FdUMP 與 Glutamine 類似物抗癌機轉**：老師強調「**這幾個藥物都很重要**」——**5-FU** 經 salvage 轉為 **FdUMP** 共價抑制 Thymidylate synthase；**Azaserine / Acivicin** 為 Glutamine 類似物（Slide 65），抑制嘌呤合成轉胺反應。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（口頭強調「這幾個藥物都很重要」）"
+        }
+      ]
+    },
+    {
+      "chid": "ch03",
+      "chapterNum": 3,
+      "title": "Chapter 3：Genes and Chromosomes（錄影約 99 分鐘｜85 張投影片）",
+      "durationMin": 99,
+      "bm114Range": "BM114 Q13–Q18（6 題）",
+      "teacherMustKnow": [
+        "[Slide 5｜04:47] Beadle 與 Tatum 紅色麵包黴（Neurospora crassa）營養缺陷型實驗：突變株於完全培養基可生長、基本培養基無法生長，單獨補回 Arginine 才恢復生長 → 提出「One Gene: One Enzyme」，後因非酵素蛋白與多亞基蛋白修正為「One Gene: One Polypeptide」。",
+        "[Slide 7｜05:50] 現代基因定義（必考）：編碼「最終基因產物（final gene product）」一級序列的所有 DNA 片段，產物除多肽鏈／蛋白質外，也包含具結構或催化功能的 RNA（rRNA、tRNA、miRNA 等）。",
+        "[Slide 10｜09:43] 基因體規模對比：E. coli 約 4.64 × 10⁶ bp（~4,300 蛋白基因）；人類約 3.1 × 10⁹ bp（24 種染色體、體細胞 46 條，僅 ~20,000 蛋白基因）。",
+        "[Slide 22｜18:44] 考試陷阱提醒：Exons 僅佔人類基因體 ~1.5%，Introns 遠大於 Exons 打破共線性；一般認為細菌無 introns，但「極少數細菌與古菌其實含有 introns」，切勿答細菌完全沒有。",
+        "[Slide 32｜26:53] 細胞維持 DNA 欠旋（underwound）的兩大原因：(1) 空間壓縮（compaction）；(2) 促進複製與轉錄時的雙股分離（strand separation）。聚合酶移動時前方 overwound（正超螺旋）、後方 underwound（負超螺旋），需靠 Topoisomerases 解決。",
+        "[Slide 35｜32:23] 實驗課連結：純化的閉合環狀質體仍維持 supercoil 而非 relaxed，因為萃取過程沒有斷裂重接（break/rejoin），拓撲性質（欠旋）被完整保留。",
+        "[Slide 46｜57:38] Topoisomerase 核心分類：Type I 切單股（ΔLk = ±1，不耗 ATP，經 5'-phosphotyrosyl 中間物）；Type II 切雙股（ΔLk = ±2，耗 ATP）。",
+        "[Slide 48 & 50｜60:51, 62:40] 原核 vs 真核 Type II 關鍵差異：細菌 Type II（DNA gyrase）可耗 ATP 主動「引入負超螺旋」；真核 Type II（IIα、IIβ）不能引入負超螺旋，僅能耗 2 ATP 同時「放鬆正與負超螺旋」。",
+        "[Slide 63｜76:22] 真核缺乏 DNA gyrase 如何產生負超螺旋？靠 DNA 左手螺線管纏繞組蛋白八聚體產生受束縛負超螺旋 + 游離區正超螺旋，再由真核 Topoisomerase 消除正超螺旋，淨結果使 ΔLk = −1。",
+        "[Slide 81｜94:58] SMC 蛋白細胞週期接力：G₁ 載入 Cohesin（SMC1–SMC3）→ S 期複製後緊扣姊妹染色分體 → 前期 Condensin（SMC2–SMC4）引入正超螺旋凝集成花環（rosette）→ 後期 Separase 切除 Cohesin 分離 → 末期卸載 Condensin。"
+      ],
+      "topics": [
+        {
+          "title": "一、基因定義、染色體組成元件與基因體結構",
+          "bullets": [
+            "🔥 **染色體（Chromosomes）與核心課題**：DNA 的**三級包裝結構（tertiary packaging of DNA）**，作為遺傳資訊資料庫；必須解決「極度壓縮（如 T2 噬菌體 DNA 長度遠超外殼數百倍）」與「複製／轉錄可近性（accessibility）」的矛盾。[Slide 2｜00:53]",
+            "🔥 **表現型與 Beadle–Tatum 實驗**：**表現型（Phenotype）**為外顯可見性狀。1940 年 Beadle 與 Tatum 以 X 光誘變**紅色麵包黴（*Neurospora crassa*）**，篩選出在**完全培養基（Complete medium）**可生長、**基本培養基（Minimal medium，含碳源與無機鹽）**無法生長的突變株，單獨補回 **Arginine** 即恢復生長，提出「**一基因一酵素假說（one gene–one enzyme）**」。[Slide 4–5｜04:47]",
+            "  - **突變（Mutations）與假說修正**：突變即 DNA 序列改變；因許多基因產物非酵素（如結構蛋白）且多亞基蛋白由不同基因編碼，假說修正為「**一基因一多肽鏈（one gene–one polypeptide）**」。[Slide 6｜05:00]",
+            "⭐ **基因（Gene）的現代定義**：編碼**最終基因產物（final gene product）**一級序列的所有 DNA 片段，包含蛋白質／多肽鏈，以及具結構或催化功能的 **rRNA、tRNA、miRNA** 等非編碼 RNA。[Slide 7｜05:50]",
+            "🔥 **調控序列（Regulatory sequences）**：不編碼蛋白質或功能性 RNA，負責標示基因起終點、調控轉錄（如細菌 **Promoter** 的 -35、-10 區）及作為複製起點（如 *E. coli* ***oriC***）。[Slide 8｜06:45]",
+            "🔥 **共線性（Colinearity）與真核例外**：每 3 個連續核苷酸（codon）對應 1 個胺基酸（350 aa ≥ 1,050 bp）。細菌多維持共線性，但多數真核基因被非轉譯的 **introns** 打斷而打破共線性；人類基因體 **Exons 僅佔 1.5%**、**Introns 佔 25.9%**（如卵白蛋白基因 Introns 85% > Exons 15%），而組蛋白基因不含 introns。[Slide 9, 22–23｜08:00, 18:44]",
+            "  - ⭐ **常見陷阱**：極少數細菌與古菌基因也含有 introns，不可誤答細菌完全沒有 introns。[Slide 22｜18:44]",
+            "🔥 **轉位子與高度重複序列**：人類基因體近一半為轉位子（LINEs 20.4%、SINEs 13.1% 等）；**高度重複序列（Highly repetitive sequences / simple-sequence DNA / SSR）**為 <10 bp 短重複序列，佔人類基因體 ~3%，因鹼基密度異於主體 DNA，在 **CsCl 密度梯度離心**呈衛星副帶而稱**衛星 DNA（satellite DNA）**，集中於著絲點與端粒。[Slide 23–24｜21:01]",
+            "🔥 **病毒複製型（Replicative forms）與噬菌體尺度**：Table 24-1 顯示噬菌體（φX174, T7, λ, T4）DNA 遠長於外殼；**RNA 病毒**基因體通常極小（如 HIV ~9,000 nt），**DNA 病毒**大小差異大。病毒進入宿主後的特定複製型態稱為 **replicative forms**：線性 DNA 常**環化（circularize）**，所有單股 DNA（ssDNA）皆轉為**雙股（dsDNA）**。[Slide 11–14｜11:12]",
+            "🔥 **細菌染色體與質體（Plasmids）**：*E. coli* 為單一環狀雙股 DNA（4,641,652 bp，長 1.7 mm，為菌體長 850 倍）。**質體（Plasmids）**為細菌細胞質中可自主複製的小型環狀染色體外 dsDNA，常攜帶**抗生素抗藥性基因（Antibiotic Resistance）**，可透過**水平基因轉移（Horizontal Gene Transfer, HGT）**散播。[Slide 15–16｜13:52]",
+            "🔥 **真核染色體與胞器 DNA（mtDNA / cpDNA）**：真核體細胞為**雙套（diploid, 2n）**，人類 46 條染色體（24 種）、每細胞 DNA 長約 2 m（全身 ~2 × 10¹¹ km），每條染色體含單一長雙股 DNA 與特有基因組。**粒線體 DNA（mtDNA）**遠小於核染色體（動物 <20 kb、植物 200–2,500 kb；每粒線體 2–10 拷貝），僅編碼自身 tRNA、rRNA 與少數蛋白（>95% 粒線體蛋白來自核基因）；植物 **葉綠體 DNA（cpDNA）**亦為環狀雙股（120–160 kb）。[Slide 17–21｜16:31]",
+            "🔥 **著絲點（Centromere）與端粒（Telomeres）**：**Centromere** 在分裂時連結紡錘絲以均分染色體（酵母菌 ~130 bp 富 A=T；高等真核為數千個 5–10 bp **串聯重複 tandem copies**）。**Telomeres** 位於線性染色體兩端以**穩定（stabilize）**末端防降解與縮短，人類序列為 **(5'-TTAGGG-3')ₙ**（n > 1,500）。[Slide 25–26｜21:43]"
+          ]
+        },
+        {
+          "title": "二、DNA 超螺旋結構、拓撲學與拓撲異構酶",
+          "bullets": [
+            "🔥 **DNA 壓縮兩大機制**：(1) 以 **Mg²⁺** 與 **polyamines**（如衍生自 ornithine 的 spermine/spermidine）中和 DNA **磷酸基團（phosphoryl groups）負電荷（negative charges）**；(2) **DNA 超螺旋（supercoiling）**。[Slide 28｜23:25]",
+            "🔥 **欠旋（Underwound）vs. 弛豫（Relaxed）DNA**：標準 B-form DNA 約 10.5 bp/turn（**105 bp = 10 圈**為 **Relaxed DNA**，軸線無淨彎曲）；若右手螺旋圈數減少（如 **105 bp = 9 圈**）即為 **Underwound DNA**，產生結構張力驅動超螺旋。[Slide 29–31｜24:40]",
+            "⭐ **維持欠旋的兩大生理優勢與聚合酶拓樸問題**：(1) 將 DNA 壓縮進小空間；(2) 儲存扭轉自由能，**促進複製與轉錄所需的雙股分離（strand separation）**。聚合酶移動時會造成**前方 overwound（正超螺旋）、後方 underwound（負超螺旋）**，須靠 **Topoisomerases** 解決。[Slide 32｜26:53]；欠旋累積的扭轉張力（torsional strain）可藉由形成 **supercoils**、局部 **DNA strand separation** 或 **cruciform structure** 緩解，**不會**直接導致 DNA degradation（BM114 Q16）。",
+            "🔥 **拓撲學（Topology）與閉合環狀 DNA**：熱運動或蛋白結合造成的彎曲屬**連續形變（continuous deformations）**，不改變拓撲性質；唯有骨幹斷裂與重接的**非連續形變（discontinuous deformations）**才能改變拓撲性質。純化後的**閉合環狀 DNA（closed-circular DNAs）**因無斷裂，故完整保留細胞內的超螺旋狀態。[Slide 33–35｜29:41, 32:23]",
+            "  - **維持欠旋的兩大條件**：(1) **閉合環狀（closed circle）**無切口；(2) **與蛋白質結合穩定**（如真核線性染色體纏繞組蛋白）。[Slide 37｜35:41]",
+            "🔥 **連結數（Linking number, *Lk*）與超螺旋密度（σ）**：*Lk* 為雙股互相纏繞的次數，必為**整數（integer）**；右手螺旋為**正值（positive）**、左手螺旋為**負值（negative）**（天然 B-DNA 不會出現負 *Lk*）。弛豫態 ***Lk*₀ = bp ÷ 10.5**；若任一股出現 **nick（斷裂）**，***Lk* 無法定義（undefined）**。[Slide 38–40｜36:52, 39:00]",
+            "  - **σ = Δ*Lk* / *Lk*₀**（specific linking difference / superhelical density，Δ*Lk* = *Lk* − *Lk*₀），與 DNA 長度無關；細胞內 DNA 通常欠旋 **5–7%（σ = −0.05 至 −0.07）**。[Slide 42–43｜42:40]",
+            "  - **拓撲異構體（Topoisomers）**：序列相同但 *Lk* 不同的環狀 DNA（Δ*Lk* < 0 為負超螺旋；Δ*Lk* > 0 為正超螺旋）。[Slide 44｜43:49]",
+            "  - **十字形結構（Cruciform）**：DNA 欠旋有助維持局部雙股分離，促進迴文序列形成 **cruciform**（及左手螺旋 Z-DNA）。[Slide 45｜45:32]",
+            "⭐ **拓撲異構酶（Topoisomerases）分類與機制**：[Slide 46–52｜57:38]",
+            "  - **Type I（Topo I、III）**：切斷**單股**，經 **5'-phosphotyrosyl** 共價中間物保留鍵能（**不耗 ATP**），**Δ*Lk* = ±1**（細菌與真核皆可移除負超螺旋以放鬆 DNA；電泳膠上可見 Δ*Lk* = 1 階梯條帶）。另嗜熱菌／古菌具 **Reverse gyrase**（Type IA，耗 ATP 引入正超螺旋）。",
+            "  - **細菌 Type II（DNA gyrase & Topo IV）**：切斷**雙股**並讓另一雙股穿過（**Δ*Lk* = ±2**，耗 **ATP**）。**DNA gyrase** 主動**引入負超螺旋（↓*Lk*）**；**Topo IV** 專職解開複製後互相套連的環狀 DNA **連環體（Catenanes）**。",
+            "  - ⭐ **真核 Type II（IIα、IIβ）**：經 N gate 與 C gate 消耗 2 ATP 運作，**無法引入負超螺旋（cannot underwind DNA）**，但可同時放鬆**正與負超螺旋**並執行 **decatenation**（尤以 **Topoisomerase IIα** 協助分離複製後互相纏繞的姊妹 DNA 連環 catenanes；BM114 Q15）。",
+            "🔥 **負超螺旋的兩種構形**：**互繞型（Plectonemic）**為右手伸展分支狀（純化游離 DNA 在溶液中之構形，軸長 ~40%，壓縮度不足）；**螺線管型（Solenoidal）**為左手緊密纏繞（靠組蛋白等穩定，為細胞內壓縮**主要機制**）。兩者皆屬負超螺旋且可互轉（Δ*Lk* 不變）。[Slide 53–55｜65:53]"
+          ]
+        },
+        {
+          "title": "三、真核與原核染色體的結構、包裝與調控",
+          "bullets": [
+            "🔥 **染色質（Chromatin）與組蛋白（Histones）**：**Chromatin** 由 DNA、蛋白質（1:1）及 RNA 組成，間期呈**無定形（amorphous）**，S 期複製出姊妹染色分體，有絲分裂（mitosis）高度凝集成**染色體（chromosome）**。真核五大組蛋白（H1, H2A, H2B, H3, H4）富含帶正電的 **Lys 與 Arg（~25%）**以結合負電 DNA，其中 **H3 與 H4** 在演化上極度保守。[Slide 57–59｜68:46, 71:41]",
+            "🔥 **核小體（Nucleosome）結構與 N 端尾部**：染色質基本結構單位，由 **8 個（eight）**核心組蛋白（**H2A、H2B、H3、H4 各兩份**）組成八聚體，纏繞 **146 bp**（左手螺線管超螺旋），加上約 54 bp **Linker DNA**（由 **Histone H1** 結合），每個重複單元約 **200 bp**。**N 端尾部（amino-terminal tails）**為本質無序結構，是**組蛋白共價修飾（乙醯化、甲基化、磷酸化等）**與**核小體間接觸**的主要位置，調控染色質鬆緊與基因表現。[Slide 60–62｜72:10, 74:18]",
+            "⭐ **真核負超螺旋建立與核小體定位／組裝**：[Slide 63–66｜76:22, 79:58]",
+            "  - **無 Gyrase 機制**：DNA 纏繞組蛋白產生負超螺旋同時在游離區產生正超螺旋，真核 **Topoisomerase** 移除正超螺旋，使淨 **Δ*Lk* = −1**。",
+            "  - **非隨機定位**：核小體偏好富含 **A=T 鹼基對**且 AA/AT/TT 每 **10 bp 週期**出現的序列（利於彎曲）。",
+            "  - **複製後組裝與變體**：先沉積 **(H3–H4)₂ 四聚體**，再加兩組 **H2A–H2B 二聚體**，由 **組蛋白伴護蛋白（histone chaperones，如 ASF1、CAF1）**媒介；非複製期置換特殊變體（**H2AX** 參與 DSB 修復、**H3.3/H2AZ** 利轉錄、**CENPA** 位於著絲點）則由 **histone exchange factors** 執行。",
+            "🔥 **染色體骨架、DNA 環與拓撲異構酶抑制劑**：有絲分裂染色體總壓縮比 >10,000 倍且不打結，靠 **DNA loops** 錨定於非組蛋白的 **chromosomal scaffold** 以及高豐度的 **Topoisomerase II**。[Slide 67–68｜82:00]",
+            "  - **臨床藥物（考點）**：細菌 Type II 抑制劑——**Coumarins**（Novobiocin，阻斷 ATP 結合）與 **Quinolones**（Nalidixic acid, Ciprofloxacin，阻斷 DNA 重接）；人類抗癌藥——**Topo I 抑制劑**（Camptothecin, Irinotecan, Topotecan）與 **Topo II 抑制劑**（Doxorubicin, Etoposide, Ellipticine），皆穩定酵素–DNA 切斷共價複合體誘導凋亡。[Slide 69｜83:11]",
+            "🔥 **間期染色體區室、TADs 與染色體領域**：間期分為鬆散活躍的 **Active compartments（euchromatin）**與緻密沉默的 **Inactive compartments（heterochromatin）**；內部由 **CTCF** 蛋白結合邊界拉近 DNA 形成約 800 kb 的 **Topologically associating domains（TADs）**。**Chromosome territory** 指每條染色體佔據獨立核區：基因豐富染色體（Chr 16, 17, 19, 22）近核中央，異染色質近核邊緣，轉錄發生於領域間的 **Interchromatin compartment**。[Slide 70–72, 77｜84:30, 92:24]",
+            "🔥 **長鏈非編碼 RNA（lncRNAs）與 X 染色體去活化**：lncRNA（>200 nt，不編碼蛋白）可作為蛋白骨架調控染色質結構。雌性哺乳類為達**劑量補償（dosage compensation）**，胚胎早期**隨機**由 ***Xist* lncRNA** 順式包覆並沉默其中一條 X 染色體形成 **Barr body**（*Tsix* 拮抗之），造成如**三色貓（Calico cat）**的鑲嵌表現型。[Slide 73–76｜86:01, 87:10]",
+            "⭐ **SMC 蛋白家族（Cohesins & Condensins）**：V 字形二聚體 ATPase。**Cohesins（SMC1–SMC3）**於 G₁/S 期裝載並扣住姊妹染色分體，直到後期由 Separase 切除；**Condensins（SMC2–SMC4）**於有絲分裂前期引入正超螺旋，消耗 ATP 形成花環（rosette）結構驅動凝集。[Slide 78–81｜93:24, 94:58]",
+            "🔥 **細菌類核體（Nucleoid）**：無核膜與真正組蛋白，染色體壓縮成 **nucleoid** 並附著於細胞質膜；分為約 500 個拓撲獨立且動態移動的 **looped domains**（各 ~10,000 bp），並由 **histone-like proteins（如 HU）**於數分鐘內快速結合／解離，適應極短細胞週期（~15 min）與高轉錄複製活性。[Slide 82–85｜96:16]"
+          ]
+        }
+      ],
+      "quickTable": {
+        "title": "Ch.3 考前速查表",
+        "headers": [
+          "核心主題",
+          "關鍵數字／名詞",
+          "高頻考點與臨床／機制連結"
+        ],
+        "rows": [
+          [
+            "基因與基因體組成",
+            "1 aa = 3 bp；Exons 1.5% / Introns 25.9%；SSR ~3%",
+            "極少數細菌亦有 introns；mtDNA 動物 <20 kb（>95% 蛋白來自核基因）；人類端粒 (TTAGGG)ₙ"
+          ],
+          [
+            "DNA 拓撲與超螺旋",
+            "10.5 bp/turn；σ = ΔLk/Lk₀（−0.05 ~ −0.07）",
+            "有 nick 則 Lk undefined；細胞維持欠旋以利壓縮與 strand separation；Solenoidal 為細胞內主要壓縮形式"
+          ],
+          [
+            "拓撲異構酶分類",
+            "Type I（ΔLk = ±1，免 ATP）；Type II（ΔLk = ±2，耗 ATP）",
+            "細菌 DNA gyrase 可引入負超螺旋；真核 Topo IIα/β 不能引入負超螺旋（僅能放鬆正負超螺旋）；Topo IV 解 catenanes"
+          ],
+          [
+            "抑制劑（藥理）",
+            "Coumarins / Quinolones vs. Irinotecan / Etoposide",
+            "Coumarins 阻斷細菌 ATP 結合；Quinolones 阻斷重接；Camptothecin/Irinotecan 抑人 Topo I；Doxorubicin/Etoposide 抑人 Topo II"
+          ],
+          [
+            "核小體與高階結構",
+            "八聚體（2× H2A/H2B/H3/H4）+ 146 bp + H1（共 ~200 bp）",
+            "H3/H4 最保守；先裝 (H3-H4)₂ 再加 H2A-H2B；真核靠組蛋白+Topo I/II 使淨 ΔLk = −1；Xist 形成 Barr body"
+          ],
+          [
+            "SMC 蛋白與細菌類核體",
+            "Cohesins (SMC1-3) / Condensins (SMC2-4)；Nucleoid ~500 loops",
+            "G₁/S 載入 Cohesin、後期 Separase 切斷；Condensin 引入正超螺旋凝集；細菌 HU 蛋白快速結合解離（週期 ~15 min）"
+          ]
+        ]
+      },
+      "tier1MustKnow": [
+        {
+          "ref": "Slide 9｜08:00",
+          "title": "**共線性（Colinearity）與編碼區長度估算**：DNA → mRNA → polypeptide 呈現「**三個三個一組（triplet codon）**」的線性對應，理論最小 coding region = 胺基酸數 × 3（900 aa → **2,700 bp**）。老師強調原核多具 colinearity，真核則因 **introns** 插入而被打斷（interrupt）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q13"
+        },
+        {
+          "ref": "Slide 22｜18:34",
+          "title": "**Exons vs Introns 與重複序列比例**：老師重複強調人類 DNA 中 **exons 僅佔約 1.5%**（編碼蛋白質的突變位置），**introns + exons 合計不到 30%**，其餘多為 repeat sequences 與 transposons（如 LINEs、SINEs、satellite DNA）。特別提醒「**記得喔，很少量的細菌是有 introns 的**」。",
+          "detail": "",
+          "tag": "🎯 BM114 Q14"
+        },
+        {
+          "ref": "Slide 50｜62:40",
+          "title": "**真核 vs 原核 Topoisomerase II 關鍵差異（含 Decatenation）**：老師指著紅字反覆強調真核 **Topo IIα / IIβ 無法 underwind DNA，也不能主動引入 negative supercoils**（只能消耗 ATP **relax** 正與負超螺旋），與細菌 DNA gyrase 不同！同時 **Slide 51｜64:02** 強調複製結束後如兩個戒指纏繞的 **catenanes（連環體）**，需靠 **Topo IIα** 切雙股再重接執行 **decatenation** 分離。",
+          "detail": "",
+          "tag": "🎯 BM114 Q15"
+        },
+        {
+          "ref": "Slide 36｜34:20",
+          "title": "**DNA 欠旋（Underwinding）扭轉張力釋放途徑**：老師再複習一次——84 bp 由 8 圈少一圈變 7 圈（12 bp/turn）產生 torsional strain，主要靠 **(1) 形成 negative supercoils** 與 **(2) 局部 strand separation（斷開氫鍵）** 釋放；此外 **Slide 45｜45:32** 補充欠旋促使股分離後，迴文序列可形成 **cruciform（十字形結構）**——並不會造成 DNA degradation。",
+          "detail": "",
+          "tag": "🎯 BM114 Q16"
+        },
+        {
+          "ref": "Slide 62｜75:11",
+          "title": "**Histone N 端尾部修飾、Chaperones 與 Exchange Factors**：核小體由 **Histone octamer**（2×H2A/H2B/H3/H4）組成；伸出核心的 **amino-terminal tails** 無固定結構，是 **共價修飾（modification）的主要位置** 並負責連結相鄰核小體。**Slide 65｜80:22** 強調兩種因子分工：**Histone chaperones** 負責複製後組裝標準組蛋白（先裝 H3–H4 再裝 H2A–H2B）；**Histone exchange factors** 則負責替換為特殊 **histone variants**（如 H2A.Z、H2A.X）參與修復與轉錄。",
+          "detail": "",
+          "tag": "🎯 BM114 Q17"
+        },
+        {
+          "ref": "Slide 77｜92:30",
+          "title": "**Chromosome Territories、SMC Proteins 與 *Xist* lncRNA**：間期染色體各佔特定區域（**chromosome territories**），領域間的 **interchromatin compartment** 富含 transcription machinery。**Cohesins** 連結 sister chromatids；**lncRNA（>200 nt）**提供骨架（scaffold），代表 **Xist lncRNA**（**Slide 74｜87:10**）執行隨機 **X-chromosome inactivation** 平衡雌雄劑量。",
+          "detail": "",
+          "tag": "🎯 BM114 Q18"
+        },
+        {
+          "ref": "Slide 32｜27:30",
+          "title": "**為何細胞內 DNA 維持 Underwound 狀態（兩大重點＋轉錄雙域）**：老師明言「**重點也很重要**」——**(1)** 形成 supercoil 才能塞進微小細胞空間；**(2)** 讓兩股較容易 **strand separation**，利於複製與轉錄。並特別指著紅字圖示：**轉錄／複製泡前方**產生 **overwinding（positive supercoils，較難解開需 topo 幫忙）**，**後方**產生 **underwinding（negative supercoils）**。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（老師標紅強調）"
+        },
+        {
+          "ref": "Slide 40｜39:00",
+          "title": "**Linking Number（Lk）公式與 Nick 定義**：$Lk_0 = \\text{bp} / 10.5$（例：2,100 bp → 200），少兩圈則 $Lk = 198$、$\\Delta Lk = Lk - Lk_0 = -2$。老師強調**唯有閉合環狀（closed circular）DNA 才能討論 Lk；一旦發生 nick（斷裂）即為 undefined**！**Slide 43｜42:40** 補充比連結差 $\\sigma = \\Delta Lk / Lk_0$，細胞內一般欠旋比例約 **5%–7%（−0.05 to −0.07）**。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（計算必考公式）"
+        },
+        {
+          "ref": "Slide 48｜60:51",
+          "title": "**細菌 Type I vs Type II（DNA gyrase）比較**：老師特別提醒「**我們剛剛要注意，我們講的都是細菌**」——細菌 **Type I**（Topo I/III）切單股、不耗 ATP、移除負超螺旋，**每次改變 $\\Delta Lk = +1$**；細菌 **Type II（DNA gyrase）** 切雙股、耗 ATP、**主動引入負超螺旋**（如 200 → 198 → 196），**每次改變 $\\Delta Lk = -2$**。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（細菌酵素對照）"
+        },
+        {
+          "ref": "Slide 55｜67:20",
+          "title": "**兩種負超螺旋構形（Plectonemic vs Solenoidal）**：老師強調 **solenoidal（左手螺旋狀）** 才是細胞內壓縮 DNA 的 **primary mechanism**（可被蛋白質穩定），而 plectonemic（右手互繞型，**Slide 54｜66:29**）僅縮減長度至約 40% 不足以塞入細胞。兩者可互相轉換且因無斷裂重接，**Lk 不會改變**。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（構形必辨）"
+        },
+        {
+          "ref": "Slide 63｜76:22",
+          "title": "**真核缺乏 DNA Gyrase 如何維持負超螺旋（Key Question）**：老師花近 3 分鐘反覆問「**聽得懂嗎？**」——DNA 以**左手螺旋（left-handed solenoidal）**纏繞 histone octamer，**bound 區產生負超螺旋**；因整體 Lk 不變，**unbound 區被迫互補產生正超螺旋**，再由 **topoisomerase（relax）消除該正超螺旋**，最後淨結果 $\\Delta Lk = -1$ 即維持負超螺旋！",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（老師重點提問）"
+        },
+        {
+          "ref": "Slide 80｜94:35",
+          "title": "**Condensin 凝集染色體機制（花環結構）**：老師明言「**這張圖比較重要**」——在有絲分裂時，**condensin** 消耗 ATP 將 DNA 捲成**花環狀（rosette / loop）結構**並引入 **positive supercoils**，使染色體高度凝集（condense）。需與負責連結姊妹染色分體的 **cohesin** 區分。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（老師點名圖表）"
+        }
+      ]
+    },
+    {
+      "chid": "ch04",
+      "chapterNum": 4,
+      "title": "Chapter 4：DNA Replication, Repair, Recombination, Rearrangement and Amplification（錄影約 101 分鐘｜132 張投影片）",
+      "durationMin": 101,
+      "bm114Range": "BM114 Q19–Q24（6 題｜另 Q43 跨章考 SOS response）",
+      "teacherMustKnow": [
+        "[Slide 2｜00:01] 細菌基因命名：3 個斜體小寫字母 + 發現順序大寫字母（如 dnaA、dnaE、dnaQ），大寫字母僅代表「發現順序」而非酵素催化順序；蛋白質則為正體且首字母大寫（如 DnaA、RecA）。",
+        "[Slide 8 & 14｜02:48, 07:14] DNA 複製三大鐵律：半保留（Semiconservative）、起點雙向進行（Origin + Bidirectional）、5'→3' 半不連續（Semidiscontinuous）。Leading strand 與複製叉同向連續合成，Lagging strand 反向以 Okazaki fragments 合成，兩者本身合成方向皆為 5'→3'。",
+        "[Slide 15｜07:55] Exonuclease（從 5' 或 3' 末端單向切除）vs. Endonuclease（從內部特定位點切斷，如限制酶、MutH、AP endonuclease）。",
+        "[Slide 20, 23, 26｜12:14, 14:25, 16:05] DNA 合成單步 ΔG°' 變化極小，靠產物 base-stacking 與「PPi → 2 Pi 水解」拉動反應；活性中心分 Insertion site（新進 dNTP）與 Postinsertion site（滑動後新鹼基對）；挑選正確 dNTP 不只靠氫鍵，更靠標準 A=T/G≡C 的幾何構型（geometry）。",
+        "[Slide 30–31｜21:00, 21:50] E. coli 五大 DNA 聚合酶必考：Pol III 為主複製酶（速率 250–1,000 nt/s、processivity ≥ 500,000）；唯獨 Pol I 具有 5'→3' exonuclease（執行 nick translation 移除 RNA 引子）；Pol IV & V 缺乏 3'→5' 校對，負責易錯跨損傷合成（TLS）。",
+        "[Slide 36｜27:10] DNA Pol III*（含核心與 clamp loader 但無 β clamp，processivity 低）+ β sliding clamp（二聚體環狀防解離）= DNA Pol III holoenzyme（processivity 極高）。",
+        "[Slide 43, 47–48｜32:54, 35:04, 36:21] 細菌每個細胞週期僅複製一次的雙重機制：(1) Hda（同為 AAA+ ATPase）結合 β clamp 促進 DnaA 水解 ATP 為無活性的 ADP-DnaA（再充電需 20–40 min）；(2) Dam methylase 將 (5')GATC 腺嘌呤甲基化，複製後呈 hemimethylated oriC 被細胞膜與 SeqA 隔離，待完全甲基化才可再啟動。",
+        "[Slide 66–71｜48:00, 49:14] 真核複製對照：ORC ↔ DnaA；MCM2–7（沿領先股模板 3'→5'）↔ DnaB（沿延遲股模板 5'→3'）；PCNA ↔ β clamp；RFC ↔ clamp loader；RPA ↔ SSB。Pol ε 領先股、Pol δ 延遲股、Pol α 引子酶（無校對）。",
+        "[Slide 87, 91, 98｜67:25, 70:42, 76:33] NER 切除長度：E. coli UvrABC 切 12–13 nt vs. 真核 excinuclease 切 27–29 nt；MGMT 為自殺型直接修復酶（甲基轉移至自身 Cys 永久失活），AlkB 為 Fe²⁺ 雙加氧酶可重複使用。臨床疾病對應：XP（XPA–XPG, NER）、XP-V（Pol η, TLS）、HNPCC（hMLH1/hMSH2, MMR）、乳癌／卵巢癌（BRCA1/2, DSB/HR）。",
+        "[Slide 119｜92:29] 位點專一性重組酶差異：Tyr recombinase 分兩步切割接合且「會形成」Holliday intermediate（如 XerCD）；Ser recombinase 同時切雙股並旋轉接合，「不會形成」Holliday intermediate。"
+      ],
+      "topics": [
+        {
+          "title": "一、命名慣例、複製基本原則與 DNA 聚合酶催化機制",
+          "bullets": [
+            "⭐ **基因與蛋白質命名慣例**：細菌基因以三個斜體小寫字母＋發現順序大寫字母表示（如 *dnaA*、*dnaQ*），蛋白質改為正體且首字母大寫（DnaA、RecA）。真核基因無單一規則：酵母菌全大寫斜體（*RAD51*）、人類全大寫（*BRCA1*）、小鼠首字母大寫（*Brca1*）；酵母菌蛋白質可採基因名＋p（Rad51p）。[Slide 2–5｜00:01]",
+            "🔥 **DNA 複製三大基本原則**：每條股皆可作為**模板（template）**合成**互補股（complement）**；複製為**半保留（semiconservative）**（Meselson–Stahl ¹⁵N/¹⁴N 實驗證實）、從**複製起點（origin）雙向進行（bidirectionally）**（John Cairns 放射自顯影觀察到環狀 **replication bubble** 與兩個 **replication forks**）、以及 **5'→3' 方向且半不連續（semidiscontinuous）**。[Slide 7–12｜02:48]",
+            "🔥 **領先股、延遲股與岡崎片段**：新股必沿 5'→3' 延長；**Leading strand** 與複製叉同向連續合成；**Lagging strand** 反向不連續合成 **Okazaki fragments**（細菌 1,000–2,000 nt；真核 150–200 nt），最後由 **DNA ligase** 接合。[Slide 13–14｜07:14]",
+            "⭐ **核酸酶分類**：**Nucleases** 水解磷酸二酯鍵（專切 DNA 稱 **DNases**），分為從末端單向切的 **exonucleases** 與從內部特定位點切的 **endonucleases**。[Slide 15｜07:55]",
+            "🔥 **DNA 聚合酶催化與熱力學驅動**：需 **template** 與 **primer**（提供游離 3'-OH，稱為 **primer terminus**）。聚合屬磷醯基轉移：3'-OH 親核攻擊 dNTP 的 **α-磷原子（α-phosphorus）**，由兩個 **Mg²⁺ 離子**協同催化（Mg²⁺(1) 去質子化 3'-OH；Mg²⁺(2) 結合 dNTP 並促 PPi 離去）。[Slide 16–19｜10:17]",
+            "  - **熱力學驅動力**：形成一個磷酸二酯鍵僅消耗一個能量稍高的磷酸酐鍵（ΔG°' 變化極小），全靠雙股 **base-stacking/pairing 穩定產物**以及焦磷酸酶將 **PPi → 2 Pi** 水解推動。[Slide 20–22｜12:14]",
+            "⭐ **活性中心與持續合成能力（Processivity）**：右手結構含 **insertion site**（結合新進 dNTP）與 **postinsertion site**（容納滑動後的新生鹼基對）。**Processivity** 指解離前平均連續加入的核苷酸數目。[Slide 23–24｜14:25]",
+            "🔥 **複製忠實度三道防線（總錯誤率 10⁻⁹–10⁻¹⁰）**：(1) **鹼基篩選**（10⁴–10⁵）：依賴 **Watson–Crick 氫鍵**與標準 A=T、G≡C **幾何構型（geometry）**；(2) **校對（Proofreading，10²–10³×）**：錯配阻礙轉位，3' 端移至 **3'→5' exonuclease** 位點切除；(3) **錯配修復（Mismatch repair，10²–10³×）**。[Slide 25–28｜16:05]"
+          ]
+        },
+        {
+          "title": "二、原核 DNA 聚合酶分工、複製體組件與三階段複製機制",
+          "bullets": [
+            "🔥 **E. coli 五大 DNA 聚合酶（Table 25-1）**：**Pol III**（*polC/dnaE*）為主複製酶（250–1,000 nt/s、processivity ≥ 500,000）；**Pol I**（*polA*）速率慢（10–20 nt/s）且 processivity 低（3–200），負責複製／修復的 cleanup，且**唯獨 Pol I 具 5'→3' exonuclease**，執行 **nick translation** 移除 RNA 引子（溫和蛋白酶切去此域可得保留 5'→3' 聚合與 3'→5' 校對活性的 **Klenow fragment**）；**Pol II**（*polB*）參與修復；**Pol IV（*dinB*）與 Pol V（*umuC*）**無 3'→5' 校對，參與 TLS。[Slide 29–33｜21:00]",
+            "🔥 **Pol III 全酶與複製體（Replisome）**：Pol III 核心由 **α**（聚合）、**ε**（3'→5' 校對）、**θ**（穩定 ε）組成；最多三組核心由 **clamp-loading complex（τ₃δδ'χψ）**連接形成 **Pol III***（無 β clamp，processivity 低），裝上 **β sliding clamps**（二聚體環狀防解離）後成為 **Pol III holoenzyme**（processivity 極高）。整個 **replisome** 含 20+ 種蛋白，包括 **helicases（DnaB）**、**topoisomerases（DNA gyrase）**、**SSB**、**primases（DnaG）**、**Pol I**、**RNase H1**（降解 RNA–DNA 雜合股中的 RNA）與 **DNA ligase**。[Slide 34–39｜27:10]",
+            "🔥 **Stage 1 起始期（Initiation at *oriC*）**：*oriC* 含 5 個 9-bp R sites、3 個 I sites 及富含 **A=T 的 DUE（DNA unwinding element）**，另有 IHF/FIS 結合位（Table 25-3 列十大起始蛋白）。**DnaA**（**AAA+ ATPase**，ATP-bound 為活化態）結合並因 DNA 纏繞產生的**正超螺旋應力（strain due to positive supercoiling）**打開 DUE；**DnaC**（AAA+ ATPase）將兩個環狀 **DnaB helicase**（沿單股 5'→3' 解旋）套上兩股；**SSB** 穩定單股、**DNA gyrase** 解除正超螺旋。[Slide 40–46｜30:14]",
+            "  - ⭐ **防重複起始雙重機制**：(1) **Hda 蛋白**結合 Pol III 的 β clamp，促 ATP-DnaA 水解為無活性的 ADP-DnaA（再充電需 20–40 min）；(2) **Dam methylase** 甲基化 *oriC* 的 `(5')GATC` 腺嘌呤，複製後呈 **hemimethylated *oriC***，被細胞膜與 **SeqA** 隔離至完全甲基化後才能再啟動。[Slide 47–48｜35:04]",
+            "🔥 **Stage 2 延長期（Elongation）與長號模型（Trombone model）**：**Primase（DnaG）**須與 **DnaB helicase** 交互作用以合成 RNA 引子。Pol III 三組核心中，**一組（one set）**連續合成領先股，另**兩組（two sets）**在彎曲成迴圈（**loops**）的延遲股模板上交替合成岡崎片段。**Clamp loader（τ₃δδ'）**結合 ATP 打開 β clamp、水解 ATP 閉合套緊 DNA。最後由 Pol I / RNase H1 移除引子並由 **DNA ligase** 封合缺口。[Slide 49–61｜38:51]",
+            "  - 🔥 **DNA ligase 腺苷酸化（Adenylylation）**：將 5'-磷酸接上 AMP 活化後再與 3'-OH 形成磷酸二酯鍵；**細菌使用 NAD⁺**（釋出 NMN），**真核與病毒使用 ATP**（釋出 PPi）。[Slide 62]",
+            "🔥 **Stage 3 終止期（Termination）**：兩複製叉於對側多組 20-bp ***Ter* 序列**結合 **Tus 蛋白**形成的單向複製叉陷阱會合停滯；複製結束產生互鎖的環狀子代染色體 **Catenanes**，由 **Topoisomerase IV（Type II）**切雙股解連環分離。[Slide 63–64｜46:45]"
+          ]
+        },
+        {
+          "title": "三、真核 DNA 複製與抗病毒藥物靶點",
+          "bullets": [
+            "🔥 **複製起點與週期授權（Licensing）**：真核起點稱為 **replicators**（酵母菌為 ~400 個 ARS；人類 3–5 萬個以彌補較慢的複製叉速率 ~50 nt/s）。由 **cyclin-dependent kinases（CDKs）**調控：M 期末 cyclin 經泛素化降解使 CDK 活性歸零 → G1 期於起點組裝 **prereplicative complexes（pre-RCs）**（**Licensing**）→ S 期 CDK 活化複製並阻止新 pre-RC 組裝，確保每週期僅複製一次。[Slide 65–66, 68｜48:00]",
+            "🔥 **真核核心複製蛋白（對照細菌）**：**ORC**（6 蛋白複合體，對應 DnaA）辨識起點；**MCM2–7**（對應 DnaB，但沿**領先股模板 3'→5'** 解旋）。**DNA polymerase ε** 合成領先股（有校對）、**Pol δ** 合成延遲股（有校對）、**Pol α** 為引子酶／短延伸複合體（**無 3'→5' 校對**）。**PCNA**（三聚體滑動夾，對應 β clamp）、**RFC**（對應 clamp loader）、**RPA**（單股結合蛋白，對應 SSB）。鄰近複製叉會合即自然終止。[Slide 67, 69–72｜49:14]",
+            "🔥 **抗病毒藥物 Acyclovir**：無 3'-OH 的鳥嘌呤核苷類似物，選擇性被單純疱疹病毒（HSV）編碼的 **viral thymidine kinase** 磷酸化活化為 **acyclo-GTP**，既競爭性抑制病毒 DNA 聚合酶，嵌入後更因缺乏 3'-OH 造成**鏈終止（chain termination）**。[Slide 73]"
+          ]
+        },
+        {
+          "title": "四、DNA 突變、六大修復系統與遺傳疾病",
+          "bullets": [
+            "🔥 **突變類型與 Ames 試驗**：DNA 序列永久性改變（置換、插入、缺失；對功能無影響或位於非必需區稱 **silent mutation**）。**Ames test** 以無法合成組胺酸的鼠傷寒沙門氏菌（*S. typhimurium* `his⁻`）於無組胺酸培養基測試回復突變，回復菌落越多代表致突變性／潛在致癌性越高（常加肝臟 S9 模擬代謝活化）。[Slide 75–76｜60:05]",
+            "🔥 **錯配修復（Mismatch Repair, MMR）**：修正複製後錯配。細菌依賴 `(5')GATC` 甲基標籤區分新舊股：**MutS** 辨識錯配 → **MutL** 橋接 → **MutH** 活化內切酶（**endonuclease activity**）專門切開**未甲基化新股**的 `(5')GATC` → UvrD 解旋、單股外切酶切除（常切除 **1,000+ bp**，故能量代價極高）、Pol III 填補、ligase 封口。真核具同源物 **hMSH2、hMLH1**（無 MutH，不靠 GATC 甲基化）。[Slide 78–82｜63:48]",
+            "🔥 **鹼基切除修復（Base-Excision Repair, BER）**：處理不扭曲雙螺旋的單一受損鹼基。**DNA glycosylases** 切斷 *N*-糖苷鍵移除錯誤鹼基，留下 **AP site（abasic site）** → **AP endonucleases** 切斷骨幹 → Pol I（真核 Pol β）填補 → DNA ligase 封口。[Slide 83–84｜65:10]",
+            "🔥 **核苷酸切除修復（Nucleotide-Excision Repair, NER）**：修復造成雙螺旋大型扭曲的損傷（如 UV 嘧啶二聚體）。由多亞基 **Excinuclease** 在損傷兩側各切一刀：*E. coli* **UvrA/UvrB/UvrC**（UvrB 切 3' 側、UvrC 切 5' 側）移除 **12–13 nt**；真核需 16+ 種蛋白（無同源性），移除 **27–29 nt**。[Slide 85–87｜67:25]",
+            "🔥 **直接修復（Direct Repair）**：",
+            "  - **DNA photolyases**：含 **FADH⁻（FADH₂）**與 **folate（MTHFpolyGlu）**輔因子，吸收藍光直接拆解嘧啶二聚體；**胎盤哺乳類（含人類）體內缺乏此酵素**。[Slide 88–89｜68:21]",
+            "  - **MGMT（*O*⁶-methylguanine-DNA methyltransferase）**：將 *O*⁶-methylguanine 的甲基轉移至自身 Cys 殘基使 G 瞬間復原，屬**一次性自殺型酵素（suicide enzyme）**；**AlkB** 則為 α-酮戊二酸–Fe²⁺ 雙加氧酶，可重複催化氧化去甲基。[Slide 90–92｜70:40]",
+            "🔥 **跨損傷合成（Error-prone TLS）與細菌 SOS 反應**：當複製叉遇損傷停滯且細胞面臨死亡危機時啟動 **SOS response**，由 **RecA** 促 LexA 降解，誘導 **DNA Pol IV（DinB）**與 **DNA Pol V（UmuD'₂–UmuC–RecA）**。兩者無 3'→5' 校對且活性中心較開放，可強行越過損傷保命並促進演化。哺乳類 **DNA Pol η** 則專門無誤越過 T–T 二聚體。[Slide 93–97｜73:00]",
+            "⭐ **DNA 修復缺陷與人類遺傳癌症（必考）**：NER（***XPA–XPG***）→ **著色性乾皮症（XP）**；TLS（***DNA Pol η***）→ **XP-Variant**；MMR（***hMLH1, hMSH2***）→ **HNPCC（早發性大腸癌）**；DSB/HR（***BRCA1, BRCA2*** + Rad51）→ **遺傳性乳癌與卵巢癌**。[Slide 98｜76:33]"
+          ]
+        },
+        {
+          "title": "五、DNA 重組、轉座子與免疫球蛋白基因重排",
+          "bullets": [
+            "🔥 **三大遺傳重組類型**：(1) **同源遺傳重組（Homologous genetic recombination）**（大範圍相似序列）；(2) **位點專一性重組（Site-specific recombination）**（特定短序列）；(3) **DNA 轉座（DNA transposition）**。[Slide 100]",
+            "🔥 **細菌同源重組與複製叉重啟（Recombinational DNA repair）**：專責修復停滯或崩解複製叉產生的雙股斷裂。**RecBCD nuclease/helicase**（耗 ATP）雙股降解，直到 RecC 結合 **Chi sequence `(5')GCTGGTGG`** 後停止切 3' 股、專一降解 5' 股，產生 **3' ssDNA overhang** 並直接裝載 **RecA**（沿 5'→3' 組裝螺旋絲狀體）。RecA 執行股入侵 → **Branch migration** 形成 X 狀 **Holliday intermediate** → **RuvC** 對稱切割解離 + DNA ligase 封口。最後由 **PriA、PriB、PriC、DnaT** 組成的 **replication restart primosomes** 執行 **origin-independent restart of replication**（不需回到 *oriC*）。[Slide 101–108｜81:16, 83:51]",
+            "🔥 **真核減數分裂（Meiosis）與雙股斷裂修復模型（DSBR）**：減數分裂 I 前期透過同源重組形成交叉點 **Chiasmata**，確保同源染色體正確分離並增加遺傳多樣性。DSBR 模型中，雙股斷裂修剪出 3' 端入侵同源雙股形成雙 Holliday intermediate，經 resolvase 不同切法產生非互換或真正的**互換（crossover）**產物。[Slide 109–114｜86:06]",
+            "🔥 **非同源末端接合（NHEJ）**：當細胞未進行複製（如 G1 期）、**缺乏姊妹染色分體（sister chromatids are not present）**時，由 **Ku70–Ku80** 結合斷裂端，招募 **DNA-PKcs** 與 **Artemis** 修剪末端，再由 DNA ligase IV 接合，屬**易致突變（mutagenic）**修復。[Slide 115–116｜90:36]",
+            "⭐ **位點專一性重組（Site-specific recombination）**：依活性中心殘基分為兩大類 **recombinase**：**Tyr 重組酶**分兩步切割接合，**會形成** Holliday intermediate（如 **XerCD** 將同源重組誤產生的染色體二聚體切回兩個單體）；**Ser 重組酶**同時切斷雙股並旋轉接合，**不形成** Holliday intermediate。同分子相反方向位點產生 **Inversion**、相同方向產生 **Deletion**、不同分子含環狀則產生 **Insertion**。[Slide 117–121｜92:29]",
+            "🔥 **轉座子（Transposons）與轉座機制**：分為僅含轉座酶與邊界重複序列（**binding sites**）的 **Insertion sequences（IS）**，以及額外攜帶如抗生素抗藥性基因的 **Complex transposons**。轉座酶於目標位點錯位切割填補，造成插入兩側的**目標位點序列重複（target-site duplication）**。[Slide 122–124｜95:11]",
+            "  - **Direct transposition（Cut and paste）** vs. **Replicative transposition（Copy and paste）**：後者原位點保留一份複本，並形成含兩份轉座子的環狀 **cointegrate** 中間物再解離。[Slide 125–127｜97:21]",
+            "🔥 **免疫球蛋白 V(D)J 基因重排**：人類僅 ~20,000 個基因卻能產生數百萬種抗體，靠 B 淋巴球成熟時的體細胞重組（每個成熟 B 細胞僅產生一種抗體）。輕鏈 Vκ(40) × Jκ(5) = 200 種**組合多樣性**，加上接合處核苷酸增減（**junctional diversity**）可達 500+ 種；分子機制由 **RAG1/RAG2** 辨識保守的 **RSS（recombination signal sequences）**製造雙股斷裂與髮夾末端，再經 **NHEJ** 接合。[Slide 128–132｜97:41]"
+          ]
+        }
+      ],
+      "quickTable": {
+        "title": "Ch.4 考前速查表",
+        "headers": [
+          "主題分類",
+          "原核（E. coli）關鍵機制／蛋白",
+          "真核／臨床關鍵機制／疾病"
+        ],
+        "rows": [
+          [
+            "DNA 聚合酶",
+            "Pol III (主複製, α/ε/θ + β clamp)、Pol I (唯一 5'→3' exo, Klenow)、Pol IV/V (TLS)",
+            "Pol ε (領先股)、Pol δ (延遲股)、Pol α (引子, 無校對)；Pol η (無誤越過 T-T dimer)"
+          ],
+          [
+            "複製體對應",
+            "oriC / DnaA / DnaB (5'→3' 延遲股) / SSB / β clamp / γ complex / DNA ligase (NAD⁺)",
+            "ARS / ORC / MCM2-7 (3'→5' 領先股) / RPA / PCNA / RFC / DNA ligase (ATP)"
+          ],
+          [
+            "防重複複製",
+            "Hda 促 DnaA 水解 ATP；Dam methylase + SeqA 隔離 hemimethylated oriC",
+            "M 期末 cyclin 降解 → G1 組裝 pre-RC（Licensing）→ S 期 CDK 活化並阻新 pre-RC"
+          ],
+          [
+            "DNA 修復與疾病",
+            "MMR (MutS/L/H 切未甲基化 GATC, 1000+ bp)；NER (UvrABC 切 12–13 nt)；Photolyase",
+            "MMR (hMSH2/hMLH1) → HNPCC；NER (XPA-XPG, 切 27–29 nt) → XP；Pol η → XP-V；MGMT 自殺酶"
+          ],
+          [
+            "重組與 DSB 修復",
+            "RecBCD (Chi 切 5' 留 3') → RecA → Holliday → RuvC；PriA/B/C 重啟；XerCD 解二聚體",
+            "HR (Rad51, BRCA1/2) → 乳癌/卵巢癌；Meiosis Chiasmata；G1 期 NHEJ (Ku70/80, DNA-PKcs, Artemis)"
+          ],
+          [
+            "轉座與免疫重排",
+            "IS vs. Complex transposons (抗藥性)；Direct (剪貼) vs. Replicative (cointegrate)",
+            "V(D)J 重組：RAG1/RAG2 辨識 RSS → 雙股斷裂 → NHEJ 接合；組合 + junctional diversity"
+          ]
+        ]
+      },
+      "tier1MustKnow": [
+        {
+          "ref": "Slide 43｜32:00",
+          "title": "**細菌 DNA 複製起始、延長與終止（DnaA / DnaB / Topo IV）**：細菌僅有**單一複製起點（*oriC*）**；**DnaA-ATP 為活化態**（結合 *oriC* 打開富含 AT 的 DUE），ADP 態不活化。**DnaB helicase**（由 DnaC 裝載）沿**延遲股模板（lagging strand template）以 5'→3' 方向**移動解旋（**Slide 55｜43:20**）。終止時互鎖的環狀 **catenanes** 需靠 **Topoisomerase IV** 分離（**Slide 64｜47:00**，非 Pol IV！）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q19"
+        },
+        {
+          "ref": "Slide 36｜26:50",
+          "title": "**DNA Pol III Holoenzyme 與 β Sliding Clamp 持續合成能力**：老師強調區分：**Pol III*（核心 α, ε, θ + clamp loader，無 β clamp）→ low processivity**；加上 **β subunit（sliding clamp 夾子）** 才構成完整 **Pol III holoenzyme → high processivity**（防止從模板脫落）。**Slide 70｜49:21** 補充真核生物的對應夾子為 **PCNA**（由 **RFC** 裝載）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q20"
+        },
+        {
+          "ref": "Slide 84｜66:00",
+          "title": "**四大 DNA 修復系統酵素比較（MMR / BER / NER / Direct）**：**(1) MMR**：真核**有**類似 MutS/MutL 的蛋白（只是不靠 GATC 甲基化，**Slide 82｜64:33**）；**(2) BER**：**DNA glycosylase 切斷 *N*-glycosyl bond** 移除受損鹼基產生 **AP site**，再由 **AP endonuclease** 切骨幹；**(3) NER**（**Slide 85｜66:52**）：*E. coli* **ABC Excinuclease（UvrABC）** 在損傷左右兩側各切一刀移除 12–13 nt（人類切 27–29 nt）；**(4) Direct**：Photolyase 修 TT dimer，**AlkB** 修烷基化鹼基。",
+          "detail": "",
+          "tag": "🎯 BM114 Q21"
+        },
+        {
+          "ref": "Slide 98｜76:41",
+          "title": "**DNA 修復缺陷與遺傳疾病對應（必背四大金剛）**：老師點出重點——**XP（著色性乾皮症）→ Nucleotide Excision Repair（NER）**缺陷；**XP-V（變異型）→ TLS（Pol η）**；**HNPCC（遺傳性非息肉性大腸癌）→ Mismatch Repair（MMR）**；**乳癌／卵巢癌 → Double-strand break repair（HR / BRCA1,2）**。",
+          "detail": "",
+          "tag": "🎯 BM114 Q22"
+        },
+        {
+          "ref": "Slide 116｜90:50",
+          "title": "**基因重組比較（NHEJ / Tyr vs Ser / Transposition）**：**NHEJ** 因無模板，由 **Ku70–Ku80、DNA-PKcs 與 Artemis** 直接修剪黏合（突變率高，**非 MutS–MutL**）。**Slide 119｜92:40** 老師口訣：**Tyr recombinase 切一刀接一次（有 Holliday intermediate）vs Ser recombinase 一次切雙股旋轉接合（無 Holliday intermediate）**。**Slide 125｜96:32** 強調 **DNA transposition** 錯位切割會產生 **duplicate target-site sequence**。",
+          "detail": "",
+          "tag": "🎯 BM114 Q23"
+        },
+        {
+          "ref": "Slide 105｜83:01",
+          "title": "**細菌同源重組：RecA Filament 與 RuvC**：雙股斷裂產生 **3' overhang**（由 RecBCD 遇 Chi 序列製造）後，**RecA**（細菌重組酶）組裝上去執行 **homologous pairing 與 strand exchange**，形成 **Holliday intermediate** 並進行 branch migration；最後由 **RuvC** 蛋白切開解離（**Slide 106｜83:16**）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q24"
+        },
+        {
+          "ref": "Slide 25｜16:11",
+          "title": "**DNA 複製高準確度的關鍵（不止氫鍵！）**：老師連重複兩次「**構型很重要！不止 ATCG 氫鍵，幾何構型也很重要**」——DNA polymerase 活性中心會嚴格辨識 **Watson–Crick 鹼基對的幾何形狀（geometry）**，結合 3'→5' proofreading 與 MMR 才能達到 $10^9$–$10^{10}$ 僅錯 1 次。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（老師連講兩次）"
+        },
+        {
+          "ref": "Slide 31｜21:51",
+          "title": "**E. coli Pol I 獨有活性與 Clean Up（Nick Translation）**：Pol I 含量最豐富但速度慢、processivity 低（3–200），**主力複製酶其實是 Pol III（>500,000）**！但老師特別劃重點：**Pol I 獨具 5'→3' exonuclease 活性**，專門負責在岡崎片段間移除 RNA primer（**clean up / nick translation**），再由 DNA ligase 封口。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（酵素分工必考）"
+        },
+        {
+          "ref": "Slide 47｜35:10",
+          "title": "**如何確保細菌每個週期「只複製一次」？（雙重保險）**：老師連說兩次「**其實這個問題是很重要的**」——**(1) Hda（AAA+ ATPase）** 促進 DnaA-ATP 水解為無活性的 **DnaA-ADP**，阻止重新起始；**(2) GATC 腺嘌呤甲基化（Slide 48｜36:22）**：新複製完為 **hemimethylated DNA**，被 **SeqA** 隔離避免再次起始（且甲基化同時用於 MMR 辨識親代股與子代股）。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（老師連說重要）"
+        },
+        {
+          "ref": "Slide 63｜46:05",
+          "title": "**細菌複製終止：*Ter* 位點與 Tus 蛋白**：染色體末端具特殊 ~20 bp 序列 ***Ter***，與 **Tus protein** 結合後形成單向阻障，使複製叉停止於終止區；兩側會合完成後形成如兩個戒指套住的 catenanes，再由 **Topo IV** 解開。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（起始終止對照）"
+        },
+        {
+          "ref": "Slide 91｜70:30",
+          "title": "**Direct Repair：自殺式 MGMT vs 可重複使用 AlkB**：老師特別強調 **$O^6$-methylguanine-DNA methyltransferase（MGMT）**「**處理完甲基後就永久 inactivated，只能使用一次！**」；相對地，**AlkB**（需 **Fe²⁺** 參與，**Slide 92｜71:20**）修補甲基化 A/C 時是可逆／可一直重複使用的酵素。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（老師特別區分）"
+        },
+        {
+          "ref": "Slide 94｜73:00",
+          "title": "**細菌 SOS Response（緊急易錯跨損傷修復）**：嚴重 DNA 損傷時，**RecA** 結合 ssDNA 並促進 **LexA repressor** 被切掉（解除抑制），誘導 *uvrA/B*、*umuC/D* 等基因與易錯的 **DNA Pol IV、Pol V** 進行急救式跨損傷合成（TLS）。（*註：亦跨章命中 **BM114 Q43***）",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（跨章高頻考點）"
+        }
+      ]
+    },
+    {
+      "chid": "ch05",
+      "chapterNum": 5,
+      "title": "Chapter 5：Transcription（錄影約 97 分鐘｜120 張投影片）",
+      "durationMin": 97,
+      "bm114Range": "BM114 Q25–Q30（6 題；另跨題命中 Q41）",
+      "teacherMustKnow": [
+        "⭐ **核心主軸：Ribozyme（具催化活性之 RNA）與 RNP（RNA–蛋白質複合體）**貫穿全章（核糖體、剪接體、端粒酶、RNase P 皆屬之）。[Slide 2｜00:39]",
+        "⭐ **人類基因體轉錄比例**：約 **~76%** 會被轉錄為 RNA，但僅約 **1.5%** 編碼蛋白質，絕大多數產物為 **ncRNA**。[Slide 5｜02:51]",
+        "⭐ **原核 vs. 真核轉錄關鍵差異**：原核 Holoenzyme = Core (`α₂ββ′ω`) + `σ`（如 `σ⁷⁰`、`σ³²`）；真核 Pol II 獨有 **CTD（`-YSPTSPS-` 重複）**，透過磷酸化協調共轉錄修飾。[Slide 14｜08:29, Slide 31｜25:40]",
+        "⭐ **轉錄抑制藥物必考**：**Rifampin** 抑制細菌 RNAP β 次單元（治肺結核）；**α-Amanitin** 專一抑制真核 **Pol II**（Pol I 與細菌具抗性）；**Actinomycin D** 嵌入 `G≡C` 阻斷延長。[Slide 39｜32:42]",
+        "⭐ **剪接體（Spliceosome）催化核心為 U2 + U6 snRNA（Ribozyme）**，非蛋白質；由 Group II intron 演化而來，採雙 `Mg²⁺` 機制形成 **lariat（套索）**中間物。[Slide 58–61｜48:07–49:54]",
+        "⭐ **原核 vs. 真核 Poly(A) tail 功能相反**：真核 Poly(A) 保護 mRNA 並促進轉譯；細菌 Poly(A) 反而**促進降解**。[Slide 66｜52:05]",
+        "⭐ **snoRNPs 分工**：**Box C/D** 負責 **2′-O-methylation**；**Box H/ACA** 負責 **Pseudouridylation（ψ）**。[Slide 76｜66:03]",
+        "⭐ **RNA 依賴性合成與核酶**：反轉錄酶具備三大活性且無 3′→5′ 校對；**Telomerase** 為自帶 `CᵧAₓ` RNA 模板的特化反轉錄酶；**E. coli RNase P** 由 M1 RNA 單獨催化。[Slide 93｜77:34, Slide 102｜83:31, Slide 112｜90:43]"
+      ],
+      "topics": [
+        {
+          "title": "一、轉錄導論與細菌（原核）轉錄機制",
+          "bullets": [
+            "🔥 ⭐ **Ribozymes 與 Ribonucleoproteins (RNPs)**：Ribozyme 為具催化活性的 RNA（如 Group I/II introns、RNase P、23S rRNA）；RNP 為 RNA 與蛋白質組成的複合體（如核糖體、剪接體、端粒酶）。[Slide 2｜00:39]",
+            "🔥 **Transcription（轉錄）與四大類 RNA**：以 dsDNA 單股為模板合成互補單股 RNA。產物分四大類：**mRNAs**（編碼蛋白質）、**tRNAs**（胺基酸轉接器）、**rRNAs**（核糖體核心與催化中心）、**ncRNAs**（非編碼 RNA，執行催化、結構與調控）。[Slide 3–4｜01:39]",
+            "🔥 ⭐ **Transcriptome（轉錄體）**：細胞在特定條件下產生的所有 RNA 總和。人類基因體約 **~76%** 會被轉錄，絕大多數為 ncRNAs（真正編碼蛋白質僅 ~1.5%）。[Slide 5｜02:51]",
+            "🔥 ⭐ **DNA-dependent RNA polymerase（RNA 聚合酶）**：需 **DNA template**、4 種 **rNTPs（ATP, GTP, UTP, CTP）** 與 **2 個 Mg²⁺**；從新生鏈 **3′-OH** 親核攻擊 α-磷酸（釋放 PPᵢ），合成方向永遠為 **5′→3′**，不需引子。[Slide 7–8｜03:51]",
+            "  - ⭐ **Transcription bubble 與拓撲張力**：轉錄泡約 17 bp，內含約 **8 bp** RNA–DNA hybrid；聚合酶前方產生正超螺旋、後方產生負超螺旋，需靠 **topoisomerases** 緩解。[Slide 11｜05:55]",
+            "🔥 ⭐ **Template strand vs. Nontemplate (Coding) strand**：模板股作為配對藍圖；**Coding strand（非模板股）**序列與新生 RNA 幾乎相同（僅 T 換成 U）。染色體**兩股 DNA 皆可編碼蛋白質**（不同基因選用不同股為模板）。[Slide 12–13｜06:49–07:42]",
+            "🔥 ⭐ **E. coli RNAP Holoenzyme 與校對爭議**：**Core enzyme (`α₂ββ′ω`)** 負責延長催化；加上 **σ (sigma) subunit** 組成 **Holoenzyme** 負責辨識啟動子。[Slide 14｜08:29]",
+            "  - **校對活性（Whether this represents true proofreading remains unclear）**：RNAP **沒有** 3′→5′ 外切酶，僅能在錯配暫停時以逆反應移除核苷酸（錯誤率 `10⁻⁴–10⁻⁵` 遠高於 DNA 複製，因 RNA 具多拷貝且會降解而不遺傳）。[Slide 15｜10:01]",
+            "🔥 ⭐ **細菌啟動子（Promoters）與 Consensus sequence**：**σ⁷⁰ factor** 辨識 **−35 element（TTGACA）** 與 **−10 element（TATAAT）**；上游 −40~−60 的 AT-rich **UP element** 由 **α 次單元**結合。[Slide 16–17｜12:57]",
+            "  - ⭐ **Footprinting（足跡法）**：加入 RNAP 保護結合區（約 −50 至 +20）不被 DNase I（或羥基自由基）切割，電泳膠片出現空白區以定位啟動子。[Slide 18｜14:07]",
+            "🔥 ⭐ **細菌轉錄起始、延長與 σ 替換**：**Closed complex**（雙股未解）→ **Open complex**（−10 區解旋）→ **Promoter clearance**；延長時 **σ subunit dissociates**，由 **NusA protein** 接手結合。[Slide 19–20｜16:32–18:10]",
+            "  - ⭐ **熱休克調控**：環境壓力時以 **σ³²** 取代 σ⁷⁰ 專一辨識 **heat shock promoters**；轉錄起始亦受 **cAMP receptor protein (CRP)** 等活化子與 **repressors**（結合 operator）嚴密調控。[Slide 21–22｜19:23–20:13]",
+            "🔥 ⭐ **細菌兩大終止機制**：",
+            "  - **ρ-independent terminators**：不需蛋白，mRNA 形成自我互補 **RNA hairpin** 緊接連續 **U 序列**（rU–dA 氫鍵最弱），使轉錄本釋放。[Slide 23｜21:00]",
+            "  - **ρ-dependent terminators**：無連續 U 區，需新生 RNA 上游裸露富含 CA 的 **rut (rho utilization) element**；同源六聚體 **ρ 蛋白**具 **ATP-dependent RNA–DNA helicase** 活性，沿 RNA 5′→3′ 追上並拆離雜交區。[Slide 24｜21:41]"
+          ]
+        },
+        {
+          "title": "二、真核生物 RNA 聚合酶、啟動子組裝與轉錄抑制劑",
+          "bullets": [
+            "🔥 ⭐ **真核核內三種 RNA 聚合酶（Table 26-1）**：**Pol I** → pre-rRNA（28S, 18S, 5.8S）；**Pol II** → mRNA 與多數 ncRNA；**Pol III** → tRNA、5S rRNA 與部分 ncRNA（如 U6 snRNA）。粒線體/葉綠體 RNAP 較接近細菌型。[Slide 25–26｜22:44–23:08]",
+            "🔥 ⭐ **真核啟動子與染色質包裝**：真核 DNA 與 histones 包裝成核小體，需輔助蛋白協助。僅約 **~20%** Pol II 啟動子含典型 **TATA box（−30）**，多數（~80%）缺乏 TATA box 而依賴 **Inr sequence（+1）** 與調控蛋白。[Slide 28, 30, 35｜24:00, 25:07, 29:50]",
+            "🔥 ⭐ **Pol II 獨有構造：Carboxyl-terminal domain (CTD)**：位於 RBP1 尾端（以 linker sequence 連接），含七肽重複 `-YSPTSPS-`（酵母菌 **26 次**、人類 **52 次**）；細菌、Pol I、Pol III 皆無此構造。[Slide 31｜25:40]",
+            "🔥 ⭐ **Transcription factors vs. General transcription factors (GTFs)**：TF 泛指所有轉錄調控蛋白；GTFs 專指組裝 **Preinitiation complex (PIC)** 的基礎因子（`TFII...` 系列）。[Slide 32–34｜26:40–28:42]",
+            "  - **TBP（屬 TFIID 次單元）**：結合 TATA box 小溝使 DNA 彎曲 ~80°；TATA-less 啟動子則靠整個 **TFIID** 跨距 +1 協助定位。[Slide 34–35｜28:42–29:50]",
+            "  - ⭐ **TFIIH（雙重關鍵活性）**：同時具 **DNA helicase**（解開啟動子雙股）與 **CTD kinase（CDK7 磷酸化 Ser5）** 活性，促發 **Promoter clearance**，並參與核苷酸切除修復（NER）。[Slide 33, 36｜27:26, 30:21]",
+            "  - **CTD 動態磷酸化（CTD code）**：Ser5 磷酸化啟動轉錄並招募加帽酶；隨後 CDK9 (pTEFb) 磷酸化 Ser2 促進延長、招募剪接與加尾因子；終止時去磷酸化回收。[Slide 36–38｜30:21–32:10]",
+            "🔥 ⭐ **必考轉錄抑制藥物**：",
+            "  - **Actinomycin D / Acridine**：嵌入雙股 DNA 的 **G≡C base pairs** 之間，阻斷 RNA 鏈延長（抗癌研究）。[Slide 39｜32:42]",
+            "  - **Rifampin**：結合細菌 RNAP **β subunit** 阻斷 promoter clearance，為治療**肺結核（TB）**第一線藥物。[Slide 39｜32:42]",
+            "  - **α-Amanitin（毒鵝膏毒素）**：專一結合並抑制真核 **Pol II** 活性位點（極低濃度 `~10⁻⁸ M` 即有效；高濃度 `~10⁻⁵ M` 才抑 Pol III；**Pol I 與細菌 RNAP 具抗性**）。[Slide 39｜32:42]"
+          ]
+        },
+        {
+          "title": "三、真核 mRNA 共轉錄修飾：5′ 加帽與內含子剪接",
+          "bullets": [
+            "🔥 ⭐ **共轉錄修飾（Cotranscriptional processing）與 mRNP**：真核 **primary / precursor transcript** 含非編碼 **introns** 與編碼 **exons**；5′ 加帽、剪接與 3′ 加尾皆在延長期間由 **磷酸化 CTD** 招募並同步進行。細胞內 mRNA 全程結合動態蛋白形成 **messenger ribonucleoprotein (mRNP)** 複合體（never alone）。[Slide 41–46｜35:45–37:30]",
+            "🔥 ⭐ **5′ Cap（7-Methylguanosine, m⁷G）**：以特殊的 **5′–5′ triphosphate bond** 連接 GTP 至 mRNA 5′ 端並於 N7 甲基化，相鄰第 1、2 核苷酸核糖常有 **2′-O-methylation**。[Slide 48–49｜39:00–40:08]",
+            "  - **功能**：無游離 5′-磷酸故能抵抗 5′→3′ exonuclease 降解（移除帽子即 decapping 啟動降解）、招募 cap-binding proteins（eIF4E）、促進轉譯與核輸出。[Slide 48–51｜39:00–41:03]",
+            "  - ⭐ **流感病毒 Cap-Snatching Mechanism**：流感病毒不自製帽子，利用 **PB2** 結合宿主 mRNA 5′ cap → **PA**（內切酶）切下含帽片段 → **PB1**（RdRP）以此為引子合成病毒 mRNA。[Slide 52｜41:31]",
+            "🔥 ⭐ **Introns 與共線性（Colinearity）**：細菌基因具共線性；真核基因多含內含子打破共線性（**重要例外：Histone 基因無 introns**）。[Slide 53｜42:51]",
+            "🔥 ⭐ **四大 RNA 剪接機制（Table 26-3）**：",
+            "  - **Group I introns（自剪接核酶）**：不需蛋白，仰賴 **外部游離鳥苷（external G）** 的 3′-OH 發動第一次轉酯攻擊，**無 lariat** 中間物；需精準摺疊為複雜 2°/3° 結構。[Slide 54–55, 57｜43:58–46:51]",
+            "  - **Group II introns（自剪接核酶）**：不需蛋白，由內含子內部 **branch-point A** 的 2′-OH 發動攻擊，形成特徵性 **lariat（套索）**中間物（該 A 具三個磷酸二酯鍵）。[Slide 54, 56｜43:58–45:24]",
+            "  - **Spliceosome（真核 pre-mRNA）**：由 **snRNAs（U1, U2, U4, U5, U6）+ 蛋白質**組成 RNP，剪接位點為 5′ **GU**、3′ **AG**。**U1** 認 5′ 端、**U2** 認 branch-point A；**U4** 平時配對抑制 **U6**，U4 離開後由 **U2 + U6 snRNA** 構成雙 `Mg²⁺` 催化核心（Ribozyme），機制與 Group II 相同且由其演化而來；屬 **Single turnover enzyme**，組裝與拆解需耗 ATP（解旋酶）。[Slide 58–61｜48:07–49:54]",
+            "  - **Protein-catalyzed splicing**：見於特定 **tRNA** 與少數 mRNA（如 **XBP1 mRNA**），由 **endonucleases + ligases** 蛋白酵素催化，不經轉酯反應。[Slide 54, 65｜43:58]"
+          ]
+        },
+        {
+          "title": "四、3′ 加尾、RNA 編輯、非編碼 RNA 加工與 RNA 降解",
+          "bullets": [
+            "🔥 ⭐ **3′ Poly(A) tail 加尾機制與原核/真核對比**：**Endonuclease** 於 `(5′)AAUAAA(3′)` 下游 **10–30 nt**（且於 GU-rich 區上游 20–40 nt）切割，**Poly(A) polymerase (PAP)** 不需模板直接於 3′-OH 加上約 80–250 個 A。[Slide 66–67｜52:05–52:30]",
+            "  - ⭐ **功能對比（必考）**：真核 Poly(A) tail 保護 mRNA 並促進轉譯；細菌加上 Poly(A) tail 反而**促進 mRNA 降解**。[Slide 66｜52:05]",
+            "🔥 ⭐ **RNA Editing（RNA 編輯）**：不改變 DNA 而修改 mRNA 編碼資訊（含插入/刪除/鹼基轉換）。例如錐蟲粒線體利用 **guide RNAs (gRNAs)** 引導插入 U；人類小腸利用胞苷去胺酶將 ApoB mRNA 的 **CAA → UAA (C→U)** 提前終止，產生 ApoB-48（肝臟未編輯為全長 ApoB-100）。[Slide 69｜59:56]",
+            "🔥 ⭐ **Alternative splicing 與 Poly(A) site choice**：同一基因可依組織產生不同蛋白。典型例子：**大鼠 Calcitonin 基因**在甲狀腺表現 Exon 1–4（**Calcitonin**），在腦部則選擇下游 Poly(A) 位點並跳過 Exon 4，表現 Exon 1–3, 5–6（**CGRP**）。[Slide 70–71｜62:42]",
+            "🔥 ⭐ **rRNA 與 tRNA 加工修飾**：",
+            "  - **pre-rRNA 加工**：經 **ribonucleases** 切割與大量修飾（**pseudouridine (ψ)**、**2′-O-methylation**）。主要由來自宿主基因 **introns** 的 **snoRNAs** 組成 **snoRNPs** 引導：**Box C/D snoRNPs** 進行 **2′-O-methylation**；**Box H/ACA snoRNPs** 進行 **Pseudouridylation**。[Slide 72–77, 80｜63:28–68:37]",
+            "  - **tRNA 加工**：**RNase P**（Ribozyme）切 5′ 端；RNase D 切 3′ 端；**tRNA nucleotidyltransferase**（不需外部模板）於 3′ 端加上 **CCA**；另有鹼基修飾（ψ, dihydrouridine 等）。[Slide 79｜67:55]",
+            "🔥 ⭐ **microRNAs (miRNAs) 加工與調控（2024 諾貝爾生醫獎）**：核內 `pri-miRNA` → **Drosha + DGCR8** 切為 `pre-miRNA` → **Exportin-5/Ran** 輸出至細胞質 → **Dicer** 切為雙股 → 裝入 **RISC（含 Argonaute/Ago）**。與目標 mRNA **部分互補**時抑制轉譯，**幾乎完全互補**時直接切割降解 mRNA。[Slide 81–82｜69:41–70:08]",
+            "🔥 ⭐ **RNA 降解（Turnover）**：",
+            "  - **Polynucleotide phosphorylase (PNPase)**：見於細菌、粒線體與葉綠體，以 **Pᵢ** 進行 **3′→5′ exoribonuclease 磷酸解（phosphorolysis）**釋出 **NDP**（**可逆反應**）；遇 **hairpin** 卡住時藉由反覆**延長與縮短（lengthening and shortening）**破壞二級結構以徹底降解。[Slide 85–86｜72:24–72:51]",
+            "  - **Exosomes（真核）**：由 ~10 個蛋白組成的 3′→5′ 降解複合體（核/質/核仁皆有），**中央桶狀核心無催化活性**，負責導引 RNA 至末端結合的核酸酶降解。[Slide 87｜73:50]"
+          ]
+        },
+        {
+          "title": "五、RNA 依賴性合成：反轉錄酶、移動元件、端粒酶與 RdRP",
+          "bullets": [
+            "🔥 ⭐ **Reverse transcriptase（反轉錄酶）與 Retroviruses（1975 諾貝爾獎）**：Temin 與 Baltimore 發現。反轉錄病毒三大基因：**gag**（核心蛋白）、**pol**（protease + integrase + reverse transcriptase）、**env**（套膜蛋白），兩端有 **LTR** 負責整合；部分攜帶 **oncogene**。[Slide 90, 92, 95｜75:10–75:50]",
+            "  - ⭐ **三大酵素活性**：(1) RNA-dependent DNA 合成、(2) **RNase H**（降解雜交股中的 RNA）、(3) DNA-dependent DNA 合成。需宿主 **tRNA** 當引子，**無 3′→5′ proofreading exonuclease**（錯誤率高 `~1/20,000`）。[Slide 93｜77:34]",
+            "  - **應用與藥物**：實驗室用於 **RT-PCR** 合成 **complementary DNA (cDNA)**；臨床上 **AZT 與 DDI** 為缺乏 3′-OH 的核苷酸類似物，磷酸化後競爭性抑制 HIV 反轉錄酶並終止病毒 DNA 延長。[Slide 94, 96｜77:52–78:40]",
+            "🔥 ⭐ **Retrotransposons 與 Homing（歸巢內含子）**：移動遺傳元件分 **DNA-based** 與 **RNA intermediate** 兩類。Group I 內含子利用轉譯出的 **DNA endonuclease** 切斷無內含子的同源對偶基因產生 DSB，經修復完成 **DNA-based homing**；Group II 內含子與 **retrotransposons** 則利用與反轉錄酶同源的酵素，經 **RNA intermediate** 完成 **retrohoming**（**intron RNA 與 intron-encoded protein (IEP) 形成複合體**，辨識特定 DNA target site 插入並由 **reverse transcriptase** 活性反轉錄完成複製；BM114 Q30）。[Slide 97–100｜80:30–81:46]",
+            "🔥 ⭐ **Telomerase（端粒酶，2009 諾貝爾獎）與 T loop**：為自帶 **`CᵧAₓ` RNA 模板**的特化反轉錄酶（RNP），延長染色體 3′ 端 **`TₓGᵧ` 重複序列**（人類為 `5′-TTAGGG-3′`）後由細胞 **RNA primase** 填補互補股。末端蛋白 **TRF1 與 TRF2** 協助單股 3′ 突出端回插形成 **T-loop**，避免被 **nucleases** 降解或被誤認為 **double-strand breaks** 引發修復。[Slide 102–103｜83:31–84:37]",
+            "🔥 ⭐ **RNA-dependent RNA polymerase (RdRP / RNA replicase)**：存在於 RNA 病毒（具相似結構同源性）。僅 **Positive-sense RNA** 病毒可直接轉譯出 RdRP；Negative-sense RNA 病毒須先以自帶 RdRP 合成正股 mRNA 才能轉譯。[Slide 104–105｜85:32]"
+          ]
+        },
+        {
+          "title": "六、核酶動力學與 RNA 世界假說",
+          "bullets": [
+            "🔥 ⭐ **核酶特性與結構依賴性**：核酶具備飽和動力學、受質專一性、受質定位、共價催化與 `Mg²⁺` 金屬離子催化，且仰賴精準 **3-D structure**，加熱或加入變性劑（如 urea）會失去摺疊而 **inactivated**。[Slide 108–109｜88:20]",
+            "  - **Tetrahymena L-19 IVS**：移除自剪接 Group I 內含子前 19 nt 後無法自我環化，轉而利用 **internal guide sequence (IGS)** 反覆結合、切割並轉移 `(C)₅` 受質，展現真正蛋白酵素般的**多次周轉（turnover）**活性。[Slide 110–111｜89:21]",
+            "  - ⭐ **E. coli RNase P**：由 **M1 RNA + 蛋白質**組成，實驗證明**單獨 M1 RNA** 即可精準切割 tRNA 前驅物（為真正催化次單元）。[Slide 112｜90:43]",
+            "  - **槌頭核酶（Hammerhead ribozyme）**：催化分子內 **hydrolysis of an internal phosphodiester bond**，可設計用於專一切割致病 mRNA。[Slide 113]",
+            "🔥 ⭐ **RNA World Hypothesis（RNA 世界假說）**：早期生命由 RNA 同時擔任 **information carrier（資訊載體）** 與 **catalyst（催化劑）**。[Slide 114]",
+            "  - **四大實驗證據**：(1) 生命前化學實驗可由 `NH₄CN`（HCN 聚合）高效合成 **adenine**（解釋為何腺苷成為 ATP/CoA 等輔酶核心）[Slide 115｜92:25]；(2) **SELEX** 技術可從數百萬條隨機 RNA 中篩選出催化醯胺鍵、C–C 鍵與 `Sₙ2` 反應的核酶 [Slide 117｜93:24]；(3) 核糖體負責 **formation of peptide bonds** 合成蛋白質的活性中心正是 **rRNA** [Slide 118｜94:16]；(4) 交叉催化核酶可彼此連接形成磷酸二酯鍵 [Slide 120｜95:00]。最終因 DNA 化學更穩定而接手遺傳資訊載體角色。[Slide 118]"
+          ]
+        }
+      ],
+      "quickTable": {
+        "title": "Ch.5 考前速查表",
+        "headers": [
+          "主題 / 分子",
+          "核心機制 / 特性",
+          "考試必抓重點與對比"
+        ],
+        "rows": [
+          [
+            "細菌 RNAP vs. 真核 Pol II",
+            "細菌：`α₂ββ′ω + σ`；Pol II：具獨特 **CTD (`-YSPTSPS-`)**",
+            "σ 決定細菌啟動子（σ⁷⁰ 正常、σ³² 熱休克）；CTD 磷酸化協調真核共轉錄修飾（酵母 26 / 人 52 次重複）"
+          ],
+          [
+            "真核核內 RNA 聚合酶",
+            "Pol I (pre-rRNA)｜Pol II (mRNA/ncRNA)｜Pol III (tRNA/5S rRNA)",
+            "**α-Amanitin**：極低濃度抑 Pol II、高濃度抑 Pol III、Pol I 與細菌具抗性；**Rifampin** 抑細菌 β 次單元"
+          ],
+          [
+            "四大剪接機制",
+            "Group I (外 G, 無 lariat)｜Group II (內 A, lariat)｜Spliceosome｜tRNA 蛋白酵素",
+            "Spliceosome 核心為 **U2+U6 snRNA**（演化自 Group II）；U1 認 5′ GU、U2 認 branch-point A；**Histone 基因無 introns**"
+          ],
+          [
+            "snoRNPs 與 miRNA",
+            "Box C/D (`2′-O-methylation`) vs. Box H/ACA (`Pseudouridylation`)",
+            "snoRNA 多藏於宿主 **introns**；miRNA 經 **Drosha → Exportin-5 → Dicer → RISC (Ago)**"
+          ],
+          [
+            "RNA 編輯與替代剪接",
+            "ADAR (A→I)｜APOBEC (C→U)｜gRNA (插 U)｜Calcitonin 基因",
+            "小腸 APOBEC 使 ApoB CAA→UAA 產 **ApoB-48**（肝為 **ApoB-100**）；大鼠甲狀腺產 Calcitonin、腦產 CGRP"
+          ],
+          [
+            "RNA 降解與 3′ Poly(A)",
+            "真核：Poly(A) 保護 + **Exosome** 降解；細菌：Poly(A) 促 **PNPase** 降解",
+            "PNPase 用 **Pᵢ** 行可逆 **3′→5′ 磷酸解**釋出 NDP，遇 hairpin 靠延長縮短破壞；Exosome 桶狀核心無催化活性"
+          ],
+          [
+            "反轉錄酶、端粒酶與核酶",
+            "RT (3 活性, 無校對, AZT 抑制)｜Telomerase (`CᵧAₓ` 模板 + TRF1/2 T-loop)",
+            "RNase P 之 **M1 RNA** 單獨具催化力；L-19 IVS 藉 **IGS** 多次周轉；SELEX 與 rRNA 肽鍵催化支持 **RNA 世界假說**"
+          ]
+        ]
+      },
+      "tier1MustKnow": [
+        {
+          "ref": "Slide 24｜21:52",
+          "title": "**ρ-Dependent 終止子與 rut element**：老師說明 ρ（rho）是一個 **ATP-dependent RNA–DNA helicase**，會辨識新生 mRNA 上富含 CA（CA-rich）的 **rut（rho utilization）element**，追趕 RNAP 並解離 RNA–DNA 雜合雙股。",
+          "detail": "",
+          "tag": "🎯 BM114 Q25"
+        },
+        {
+          "ref": "Slide 14｜08:29",
+          "title": "**細菌 RNAP Holoenzyme（Core enzyme + σ 次單元）**：老師強調「**現在要記得，現在講的是細菌**」；紫色 core enzyme（α₂ββ′ω）負責催化 RNA 合成，橘色 **σ factor** 決定 DNA binding site（辨識 promoter 序列）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q26"
+        },
+        {
+          "ref": "Slide 39｜32:45",
+          "title": "**Actinomycin D（抗癌藥）與轉錄抑制劑**：老師點出 **Actinomycin D** 是抗癌藥物（與 Acridine 功能類似），藉由嵌入雙股 DNA 阻斷 **RNA elongation**；同頁亦介紹 Rifampin 與 α-Amanitin。",
+          "detail": "",
+          "tag": "🎯 BM114 Q27"
+        },
+        {
+          "ref": "Slide 38｜32:10",
+          "title": "**Pol II CTD 協調共轉錄修飾時序**：老師明確說明在 **elongation 期間**，**5′ capping、splicing 與 poly(A) addition** 其實是**透過磷酸化 CTD 一起進行（co-transcriptional）**，而非全部等轉錄結束才依序發生。",
+          "detail": "",
+          "tag": "🎯 BM114 Q28"
+        },
+        {
+          "ref": "Slide 101｜82:40",
+          "title": "**Telomere 與 End-Replication Problem**：老師講解線性染色體兩端的 telomere 負責保護 DNA；複製時 **leading strand 沒有問題，lagging strand 會產生末端縮短問題**，需靠 **telomerase**（2009 諾貝爾獎，Slide 102）維持。",
+          "detail": "",
+          "tag": "🎯 BM114 Q29"
+        },
+        {
+          "ref": "Slide 100｜81:52",
+          "title": "**Group II Intron 的 Retrohoming 機制**：老師解釋切出的 Group II intron RNA 會配合具有 endonuclease 與 reverse transcriptase 活性的蛋白，切開無 intron 的對偶基因（allele B），將 RNA 插入並反轉錄為 DNA。",
+          "detail": "",
+          "tag": "🎯 BM114 Q30"
+        },
+        {
+          "ref": "Slide 21｜19:32",
+          "title": "**替代 σ 因子：σ⁷⁰ vs. σ³²（Heat Shock）**：老師特別重申「為什麼說 σ 很重要」，因為細菌可透過更換不同 σ variant 轉錄特定基因；**σ³²** 專一辨識 **heat shock promoter**，啟動熱休克反應基因（亦跨題命中 **BM114 Q41**）。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（跨題 BM114 Q41）"
+        },
+        {
+          "ref": "Slide 15｜09:51",
+          "title": "**RNAP 無 Proofreading 高錯誤率（停留 2.0 分）**：老師花長篇解釋為何 RNAP 錯誤率比 DNA polymerase 高卻影響不大——因為細胞會合成大量 **RNA copies** 且 RNA 終究會被 **degrade**，傷害遠小於永久突變的 DNA。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（長停留核心觀念）"
+        },
+        {
+          "ref": "Slide 17｜12:41",
+          "title": "**細菌啟動子共有序列（−10 / −35 / UP element）**：老師逐一唸出 **−10 區 TATAAT（Pribnow box）**、**−35 區 TTGACA** 以及上游 AT-rich 的 **UP element（Upstream element）**，為原核啟動子辨識必背座標。 起始時 σ 導引形成 closed complex → −10 區局部解旋為 open complex → promoter clearance [Slide 19｜16:32]。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（座標高頻考點）"
+        },
+        {
+          "ref": "Slide 23｜21:00",
+          "title": "**ρ-Independent（Intrinsic）終止子特徵**：與 BM114 Q25 對照，老師指圖強調兩大結構特徵：(1) 形成 **RNA hairpin**；(2) 緊接著連續 **U 殘基（UUU…）**與 DNA 的 A 配對最弱，促使 mRNA 脫落。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（與 Q25 對比熱區）"
+        },
+        {
+          "ref": "Slide 33｜27:26",
+          "title": "**真核 GTFs（TBP / TFIIB / TFIIH）與 CTD 重複序列**：老師特別指出紅色標記的蛋白很重要：**TBP** 辨識 TATA box，而 **TFIIH / CTD（重複序列尾巴）**更是調控起始與延伸轉換的核心，與原核最大差異即在 CTD（Slide 37｜31:39）。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（老師連提 3 次重要）"
+        },
+        {
+          "ref": "Slide 67｜52:31",
+          "title": "**Poly(A) 訊號切位與 PAP（停留 1.5 分）**：老師明確唸出切位兩側訊號——**AAUAAA 下游 10–30 nt** 與 **GU-rich 上游 20–40 nt** 之間即為切割處，隨後由 **Poly(A) polymerase（PAP）**無模板加上 poly(A) tail。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（數字與酵素考點）"
+        },
+        {
+          "ref": "Slide 58｜48:12",
+          "title": "**Spliceosome 組成階層（snRNA + Protein = snRNP）**：老師特別說「**我們在今天上課的時候都會特別強調**」組裝關係圖——**snRNA + protein 組成 snRNP**，再由多個 **snRNPs + 其他蛋白**組成 **spliceosome**。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（老師明講特別強調）"
+        }
+      ]
+    },
+    {
+      "chid": "ch06",
+      "chapterNum": 6,
+      "title": "Chapter 6：Translation（錄影約 87 分鐘｜138 張投影片）",
+      "durationMin": 87,
+      "bm114Range": "BM114 Q31–Q38（8 題）",
+      "teacherMustKnow": [
+        "⭐ **核糖體是 Ribozyme（65% rRNA、35% 蛋白質）**：大次單元 **23S rRNA**（真核 28S rRNA）構成 peptidyl transferase center，催化中心 **18 Å 內無任何蛋白質**；`S` 值不具加減性（`30S + 50S = 70S`）。[Slide 38–41｜29:20–31:20, Slide 87｜53:33]",
+        "⭐ **轉譯忠實度的雙重分工**：**Aminoacyl-tRNA synthetase (aaRS)** 負責「第二遺傳密碼」與胺基酸校對（Class I 先接 `2′-OH`、Class II 直連 `3′-OH`）；**核糖體只校對密碼子－反密碼子配對，不檢查 tRNA 上接的胺基酸**。[Slide 54–61｜38:30–42:50, Slide 93｜56:41]",
+        "⭐ **原核 vs. 真核起始定位差異（必考）**：細菌靠 **Shine-Dalgarno (SD) 序列**與 **16S rRNA** 配對定位 AUG，起始胺基酸為 **fMet**（先接 Met 再由 Transformylase 甲醯化）；真核無 SD 序列，靠 **eIF4F–PABP 環狀化**與 48S 複合體從 5′ cap **Scanning** 找第一個 AUG，起始用 **Met**。[Slide 67–80｜45:52–52:02]",
+        "⭐ **延長能量與分子擬態**：每加 1 個胺基酸至少消耗 **4 個高能磷酸鍵**（Stage 1 耗 **2 個**、EF-Tu 耗 **1 GTP**、EF-G 耗 **1 GTP**，目的在確保忠實度）；**EF-G** 模擬 `EF-Tu–GTP–tRNA` 複合體推動移位。[Slide 89–98｜54:30–60:13]",
+        "⭐ **必考轉譯抑制劑與毒素**：**Puromycin** 模擬 AA-tRNA 3′ 端致早產終止（原真核皆殺）；**Tetracycline** 擋細菌 A 位點；**Chloramphenicol** 抑細菌 peptidyl transferase；**Cycloheximide** 抑真核 80S；**Streptomycin** 致誤讀與抑起始；**Diphtheria toxin** 失活 eEF2；**Ricin** 破壞真核 28S rRNA（60S）。[Slide 113–116｜71:38–73:25]",
+        "⭐ **蛋白質靶向運輸與修飾**：**N-linked 醣基化在 ER**（Dolichol 組裝後轉移至 Asn，被 **Tunicamycin** 阻斷）、**O-linked 在 Golgi**；溶小體酵素靠 **M6P**；**NLS（4–8 個 Lys/Arg）不會被切除**（有絲分裂後須重返細胞核）。[Slide 124–130｜77:34–81:04]",
+        "⭐ **泛素–蛋白酶體降解**：**E1（活化）→ E2（轉接）→ E3（連接至目標蛋白 Lys）**標記多聚泛素鏈，送入 **26S proteasome** 分解，由 **DUBs** 回收泛素。[Slide 136–137｜84:11–84:50]"
+      ],
+      "topics": [
+        {
+          "title": "一、遺傳密碼的破譯、基本特性與閱讀框",
+          "bullets": [
+            "🔥 **三聯體密碼（Triplet code）與 Reading frame**：4 種鹼基以 3 個為一組產生 `4³ = 64` 種組合（2 個僅 `4² = 16` 不足編碼 20 種胺基酸）。密碼子以**無重疊（nonoverlapping）**且無標點間隔方式連續讀取；任何 ssDNA 或 mRNA 皆有 **3 種閱讀框（reading frames）**，由第一個密碼子決定起點。[Slide 3–5]",
+            "🔥 ⭐ **破譯遺傳密碼的關鍵實驗**：",
+            "  - **Nirenberg & Matthaei（1961）**：以人工均聚物 `poly(U)` 加無細胞萃取液與單一放射性標記胺基酸，破譯 **UUU = Phe**（`CCC = Pro`、`AAA = Lys`）；**poly(G)** 因形成 **tetraplexes (G-quadruplex)** 無法被核糖體結合而失敗。於 **cell-free experimental conditions** 下因高 `Mg²⁺` 放寬門檻，無需正常 AUG 起始訊號即可合成多肽。[Slide 6, 15｜02:24, 11:00]",
+            "  - **Polynucleotide phosphorylase (PNPase)**：Ochoa 發現，**不需 DNA 模板（Does not require a DNA template）**即可將 NDP 聚合成 RNA；Nirenberg 與 Ochoa 利用不同比例混聚物（如 **A:C = 5:1**）推算密碼子鹼基組成，但無法定出排列順序。[Slide 7–8｜04:16–05:04]",
+            "  - **Nirenberg & Leder 三核苷酸結合法**：以特定三聯體 RNA 誘導對應胺醯-tRNA 結合至核糖體過濾分析，解決順序問題并指認出 **54/64** 個密碼子。[Slide 9｜06:40]",
+            "  - **H. Gobind Khorana 化學合成法**：合成重複序列如 **`(AC)ₙ`**（等量產生 His 與 Thr，鎖定 CAC=His, ACA=Thr）與 `(GUAA)ₙ`（證實 **UAA** 為終止密碼子），成功解出 **61/64** 個密碼子。[Slide 10–11｜08:00–09:10]",
+            "🔥 ⭐ **起始、終止與開放閱讀框（ORF）**：**AUG** 兼任 **Initiation codon（Met）**與內部 Met 密碼子；**UAA, UAG, UGA** 為 **termination (nonsense) codons**（突變提前出現會產生截短或無功能 **“missense”/nonsense protein**）。隨機序列平均每 `~21` 個密碼子遇到一次終止，故生資定義 **Open reading frame (ORF)** 須連續 **50+ 個密碼子**無終止訊號。[Slide 13–14, 16｜12:10]",
+            "  - **遺傳密碼例外**：粒線體中 **UGA** 編碼 **Trp**（非 Stop），脊椎動物粒線體 AGA/AGG 為 Stop、AUA 為 Met。[Slide 18｜13:50]"
+          ]
+        },
+        {
+          "title": "二、搖擺假說、突變容錯、計畫性移碼與 RNA 編輯",
+          "bullets": [
+            "🔥 **簡併性（Degeneracy）與搖擺假說（Wobble hypothesis）**：除 Met、Trp 外多數胺基酸具多個密碼子；密碼子（5′→3′）與 **anticodon（反密碼子，3′→5′）**採 **antiparallel（反向平行）**配對。密碼子**前兩位遵守嚴格 Watson–Crick 配對**，第 3 位（配對反密碼子第 1 位 / 5′ 端）允許搖擺配對。[Slide 17, 19–23｜15:17]",
+            "  - ⭐ **Inosine (I) 與配對規則**：反密碼子第 1 位為 C/A 僅認 1 個密碼子；U/G 可認 2 個；**Inosine (I)** 可形成較弱氫鍵同時辨識 **A、U、C** 三種鹼基。含 **Initiator tRNA** 在內，細胞理論上最少僅需 **32 種 tRNA** 即可解讀全部 61 個密碼子。[Slide 21–25｜15:50–17:43]",
+            "  - ⭐ **生理意義**：搖擺配對避免密碼子–反密碼子結合過緊，藉此平衡轉譯的「**準確度**」與「**速率（快速進出核糖體）**」。[Slide 26｜19:17]",
+            "🔥 ⭐ **遺傳密碼的抗突變設計（Mutation-Resistant）**：",
+            "  - 第 3 位突變多為胺基酸不變的 **Silent mutations**（僅約 1/4 單鹼基突變會造成 **Missense mutations**）；**Transition mutation（嘌呤↔嘌呤或嘧啶↔嘧啶）**於第 3 位尤常保留相同胺基酸。[Slide 27–28｜20:16]",
+            "  - 第 1 位鹼基突變雖常改變胺基酸，但多屬化學性質相近（如皆為疏水性）的 **conservative substitution**，降低對蛋白摺疊的衝擊。[Slide 29｜21:30]",
+            "🔥 **Translational frameshifting（計畫性移碼）**：常見於精簡基因體的病毒（如反轉錄病毒 Gag → Pol），核糖體遇下游假結停頓並滑移閱讀框，使單一 mRNA 合成兩種不同蛋白。[Slide 30｜22:40]",
+            "🔥 ⭐ **RNA Editing（RNA 編輯）**：常見於粒線體與葉綠體（藉 **gRNAs** 插入/刪除核苷酸），以及哺乳類透過去胺基（**deamination**）修飾：[Slide 31–32｜24:00]",
+            "  - ⭐ **ADARs（A → I，核糖體讀作 G）**：具 `Zn²⁺` 催化域，主要發生於人類基因體 **Alu elements** 形成的 dsRNA 上，異常與**漸凍人症（ALS）**及癲癇相關。[Slide 33｜26:09]",
+            "  - ⭐ **APOBEC（C → U）與 AID**：小腸 **APOBEC** 將 apoB mRNA 之 CAA（Gln）編輯為 UAA（Stop）產生 **apoB-48**（肝臟無此編輯產生全長 **apoB-100**）；**AID** 參與抗體基因體細胞超突變之胞苷去胺。[Slide 34｜27:09–27:23]"
+          ]
+        },
+        {
+          "title": "三、核糖體、tRNA 結構與 Stage 1：胺醯-tRNA 合成酶（aaRS）",
+          "bullets": [
+            "🔥 ⭐ **核糖體組成與 Ribozyme 本質（Table 27-6）**：蛋白質合成五階段需消耗 ATP/GTP 與 `Mg²⁺`（Table 27-5）。核糖體質量佔 **65% rRNA、35% 蛋白質**；細菌 **70S** = 30S（16S rRNA）+ 50S（5S + **23S rRNA**），真核 80S = 40S + 60S（28S rRNA）。[Slide 37–39｜29:10–29:45]",
+            "  - ⭐ **催化中心證據**：高解析度晶體結構顯示，肽鍵形成中心（peptidyl transferase center）半徑 **18 Å 內無任何蛋白質**，證實 **23S rRNA** 是真正的 **ribozyme**（蛋白質僅為外圍結構穩定）。粒線體/葉綠體核糖體類似細菌 70S；真核核糖體於核仁經 **snoRNA** 修飾並採階層式組裝。[Slide 40–45｜30:30–33:02]",
+            "🔥 **tRNA 結構（73–93 nt）**：2D 呈三葉草形，3D 呈扭轉 L 形。具 **amino acid arm（acceptor stem）**（5′ 為 pG，3′ 端必為 **CCA** 接胺基酸）、**anticodon arm**、以及含特殊修飾鹼基（D, ψ, T）維持 3D 摺疊的 **D arm** 與 **TψC arm**。[Slide 46–49｜34:51–35:57]",
+            "🔥 ⭐ **Stage 1：Two Classes of Aminoacyl-tRNA Synthetases (aaRS, Table 27-7)**：消耗 ATP 形成 aminoacyl-AMP 中間物再接上 tRNA 形成 **ester linkage**：",
+            "  - **Class I aaRS**：先接於 3′ 端腺苷核糖的 **2′-OH**，再經分子內轉酯轉移至 3′-OH。[Slide 54–55｜38:30]",
+            "  - **Class II aaRS**：直接接於 3′ 端腺苷核糖的 **3′-OH**。[Slide 54–55｜38:30]",
+            "🔥 ⭐ **轉譯忠實度與 aaRS 校對（Proofreading）**：**核糖體不檢查 tRNA 上接的胺基酸**，僅檢查密碼子–反密碼子配對！因此轉譯忠實度完全仰賴 **aaRS** 的雙道校對（如區分僅差一個 `-CH₃` 的 **Val vs. Ile**，若誤接則於第二活性位點**水解**移除；Cys 等結構獨特者不需校對）。[Slide 57–59｜39:48–41:40]",
+            "  - **為何蛋白質合成容許較高錯誤率（~10⁻⁴）**：(1) 蛋白質與 mRNA 為**暫時性（transient）**終將降解；(2) 錯誤**不遺傳（not inherited）**；(3) 同種蛋白會合成多份拷貝不致影響整體細胞功能。[Slide 60｜42:00]",
+            "🔥 ⭐ **Second Genetic Code（第二遺傳密碼）與特殊胺基酸**：aaRS 辨識 tRNA 上的身份元件（主要位於 **acceptor stem / amino acid arm** 與 **anticodon arm**）；例如 **Ala-tRNA synthetase** 僅需識別 acceptor stem 上單一 **G3–U70 base pair** 即可接對 Ala（演化遺跡）。第 21 種 **Selenocysteine**（需 SECIS）與第 22 種 **Pyrrolysine（常見於 archaea）**皆由重編碼 Stop codon 納入。[Slide 61–63｜42:50–44:20]"
+          ]
+        },
+        {
+          "title": "四、Stage 2–4：轉譯起始、延長、終止與能量代價",
+          "bullets": [
+            "🔥 ⭐ **Stage 2：起始 tRNA 與原核/真核起始對比（Table 27-8）**：",
+            "  - **細菌起始用 fMet-tRNA^fMet**：細胞內**無專門接 fMet 的 aaRS**，而是先由 Met-tRNA synthetase 合成 **Met-tRNA^fMet**，再由 **Transformylase** 利用 `N¹⁰-formyl-THF` 加上甲醯基（粒線體/葉綠體亦用 fMet；真核細胞質僅用 **Met-tRNA_i^Met**，另有延長用 `Met-tRNA^Met`）。[Slide 66–68｜45:52–46:14]",
+            "  - **細菌定位與起始複合體（30S）**：靠 mRNA 上游 **Shine-Dalgarno (SD) sequence** 與 **16S rRNA 3′ 端**配對精準定位起始 AUG（在多順反子 mRNA 中區分真正起點）。**IF1** 封鎖 **A site**、**IF3** 結合 30S 防止過早與 50S 結合、**IF2–GTP** 將 fMet-tRNA^fMet 直接送入 **P site**（空 tRNA 由 **E site** 離開）。[Slide 69–74｜47:22–48:52]",
+            "  - ⭐ **真核起始：環狀化（Circularization）與掃描（Scanning）**：**eIF4F** 複合體含 **eIF4E**（認 5′ cap）、**eIF4A**（ATP 解旋酶）、**eIF4G**（橋接 **eIF4E** 與結合 3′ poly(A) 的 **PABP**，促成 mRNA 環狀化以確保雙端完整並提升效率）。48S 複合體（含類似 IF1 的 eIF1A、類似 IF3 的 eIF3）從 5′ cap 往 3′ **scanning** 尋找第一個 AUG。[Slide 76–82｜49:43–51:34]",
+            "🔥 ⭐ **Stage 3：延長（Elongation）三步驟與動力學校對**：",
+            "  - **Step 1（進位）**：**EF-Tu–GTP**（真核 **eEF1**）攜帶 AA-tRNA 進入 **A site**，配對確認後水解 **1 GTP** 離開，由 **EF-Ts**（真核 **eEF1βγ**）協助 EF-Tu–GDP 再充電為 EF-Tu–GTP。[Slide 84–85, 91]",
+            "  - **Step 2（肽鍵形成）**：A 位點胺基酸的 **`α-NH₂` 作為親核基（nucleophile）**攻擊 P 位點酯鍵，由 **23S rRNA（peptidyl transferase，含保守 A2451 殘基）**催化（**不耗 GTP**），肽鏈由 N→C 延長。[Slide 86–87｜53:33]",
+            "  - **Step 3（移位 Translocation）**：**EF-G–GTP**（真核 **eEF2**）因三維結構高度模擬 `EF-Tu–GTP–tRNA`（**分子擬態**），卡入 A 位點並水解 **1 GTP**，將肽醯-tRNA 推回 P 位點、空 tRNA 推至 E 位點。[Slide 88–91｜54:30]",
+            "  - ⭐ **EF-Tu GTPase 速率與忠實度**：核糖體校對發生於 GTP 水解前數毫秒；使用不可水解的 **GTP analog（GTPγS）** 可延長校對時間使忠實度上升，但合成速率大幅下降。[Slide 92–93｜56:12]",
+            "🔥 ⭐ **Stage 4：終止（Termination）、核糖體救援與能量總計**：",
+            "  - **釋放因子（Release factors）**：細菌 **RF1** 認 UAA/UAG、**RF2** 認 UAA/UGA（真核單一 **eRF** 認三者），模擬 tRNA 卡入 A 位點水解肽鏈；接著 **RF3** 趕走 RF1/RF2，**RRF + EF-G** 拆解 30S/50S 回收。[Slide 95–96｜57:20–58:11]",
+            "  - **tmRNA（transfer-messenger RNA）**：當細菌核糖體卡在無終止密碼子的受損 mRNA 上，**tmRNA** 先以 tRNA 角色接上肽鏈，再以 mRNA 角色加上含 Ala 的降解標記與 stop codon，引導異常蛋白水解。[Slide 97｜59:00]",
+            "  - **能量代價與共轉錄轉譯**：每形成 1 個肽鍵至少消耗 **4 個高能磷酸鍵**（Stage 1 耗 ATP→AMP 佔 2 個 + EF-Tu 佔 1 GTP + EF-G 佔 1 GTP），換取高忠實度。細菌無核膜，可邊轉錄邊轉譯形成 **Polysome**（多核糖體）與 **Expressome**（RNAP–核糖體偶聯複合體）。[Slide 98–99｜60:13–65:17]"
+          ]
+        },
+        {
+          "title": "五、Stage 5：蛋白質摺疊、轉譯後修飾與抗生素／毒素抑制",
+          "bullets": [
+            "🔥 **蛋白質摺疊**：剛合成多肽藉 **Chaperone** 與雙桶交替運作的 **Chaperonin（GroEL/GroES，每個腔室循環耗 7 ATP）**隔離摺疊，防止形成無用的 **protein aggregation**。[Slide 101–102｜66:10–66:53]",
+            "🔥 ⭐ **轉譯後修飾（Posttranslational modifications, PTMs）**：",
+            "  - **N/C 端修飾與切割**：移除 **N-formyl group**（細菌）、**N-terminal Met**，或進行 **N-terminal acetylation**；蛋白質水解切割活化前驅物（如 **Proinsulin → Insulin**、病毒多聚蛋白）。[Slide 104, 111｜70:51]",
+            "  - **磷酸化（Phosphorylation）**：於 Ser, Thr, Tyr 加上磷酸基作為細胞訊號 **ON/OFF switch**；乳汁 **Casein** 高度磷酸化以結合 `Ca²⁺` 提供養分。[Slide 105｜68:30]",
+            "  - **γ-羧化（γ-Carboxyglutamate）**：凝血酶原（**Prothrombin**）之 Glu 需經 **Vitamin K** 依賴性羧化才能結合 `Ca²⁺` 啟動凝血。[Slide 106｜68:57]",
+            "  - **異戊二烯化（Isoprenylation）**：接上脂質基團將蛋白錨定於細胞膜，如訊息蛋白 **Ras**。[Slide 109｜70:01]",
+            "  - **雙硫鍵（Disulfide bonds）**：**Cys** 之間形成 **intrachain / interchain** 交聯穩定構形（實驗室 SDS-PAGE 加 2-ME 破壞之）。[Slide 112｜71:22]",
+            "🔥 ⭐ **轉譯抑制抗生素與毒素（必考）**：",
+            "  - **Puromycin**：結構模擬 **aminoacyl-tRNA 3′ 端**，進入 A 位點接上肽鏈後直接**終止合成**（原核、真核皆受抑制）。[Slide 113｜71:38]",
+            "  - **Tetracyclines**：阻斷細菌核糖體 **A site**（抑制 AA-tRNA 結合）。[Slide 114｜72:16]",
+            "  - **Chloramphenicol**：抑制細菌（與粒線體）50S **peptidyl transfer**。[Slide 114｜72:16]",
+            "  - **Cycloheximide**：專一抑制真核 **80S 核糖體**之 peptidyl transferase。[Slide 115｜72:50]",
+            "  - **Streptomycin**：低濃度致細菌轉譯 **misreading**，高濃度 **inhibit initiation**。[Slide 115｜72:50]",
+            "  - **Diphtheria toxin（白喉毒素）**：ADP-ribosylation 專一失活真核 **eEF2**。[Slide 115–116｜72:50]",
+            "  - **Ricin（蓖麻毒素）**：將真核 **28S rRNA** 特定腺嘌呤去嘌呤，使 **60S 次單元**失活。[Slide 116｜73:15]"
+          ]
+        },
+        {
+          "title": "六、蛋白質靶向運輸、內吞與泛素–蛋白酶體降解",
+          "bullets": [
+            "🔥 ⭐ **ER 訊號序列（Signal sequence）與 SRP 導航路徑**：長度 **13–36 aa**，依序含 N 端 **positively charged** 區、中央 **hydrophobic** 核心、C 端 **polar cleavage site**。[Slide 119–121｜74:28–75:08]",
+            "  - 新生肽剛露出訊號序列（~70 aa）即被 **SRP（含 7S RNA 的 RNP）** 結合並**暫停轉譯** → 對接 ER 膜 **SRP receptor**（兩者皆為 **GTPase**，對接後水解 GTP）→ 移交 **peptide translocation complex（translocon）**繼續轉譯，並由 **signal peptidase** 於 ER 腔內切除訊號肽。[Slide 122–123｜75:40–77:20]",
+            "🔥 ⭐ **蛋白質醣基化與高基氏體分選（必考對比）**：",
+            "  - **N-linked glycosylation（主要在 ER）**：14 醣核心寡醣先組裝於 ER 膜脂質 **Dolichol phosphate** 上，再於 ER 腔內整體轉移至 **Asn** 側鏈。**Tunicamycin（衣黴素）**直接阻斷 Dolichol 合成糖鏈的第一步，全面抑制 N-linked 醣基化。[Slide 124–126｜77:34–78:36]",
+            "  - **O-linked glycosylation（主要在 Golgi）**：於 Ser/Thr 側鏈逐一加上單醣。[Slide 124｜77:34]",
+            "  - **溶小體分選（M6P 標籤）**：經 **transport vesicles** 送至 cis-Golgi 後，由 **GlcNAc phosphotransferase** 於甘露糖加上磷酸形成 **Mannose 6-phosphate (M6P)**，藉 M6P receptor 送往溶小體。[Slide 127–128｜79:30]",
+            "🔥 ⭐ **Nuclear localization sequence (NLS) 與細菌輸出**：",
+            "  - **NLS**：長度 **4–8 aa**、富含鹼性胺基酸（**Lys, Arg**），可位於蛋白**任何位置（anywhere）**，且進入細胞核後**不會被切除**（因有絲分裂核膜瓦解後須重複使用），依賴核內高濃度 **Ran-GTP** 梯度驅動單向輸入。[Slide 129–130｜80:20]",
+            "  - **細菌 Sec 輸出路徑**：**SecB**（伴護維持未摺疊）→ **SecA**（受體兼 ATPase 耗 ATP 推擠）→ SecYEG 通道輸出至周質/外膜。[Slide 131–132｜81:38]",
+            "🔥 **內吞作用（Endocytosis）與蛋白半衰期**：細胞外蛋白經 **Clathrin**（或 Caveolin）媒介形成 **coated pits**，最後由 **Dynamin**（GTPase）掐斷囊泡頸部釋入細胞內。不同蛋白半衰期差異大（調節蛋白多 **short-lived**，**Hemoglobin** 為 **long-lived**）。[Slide 133–134｜82:32–83:18]",
+            "🔥 ⭐ **泛素–蛋白酶體降解（Ubiquitin–26S Proteasome）**：真核標靶蛋白降解先由 **E1（活化泛素，耗 ATP）→ E2（轉接）→ E3（連接酶，接上目標蛋白 Lys）**接上多聚 **Ubiquitin** 鏈，再送入 **26S proteasome** 分解為短肽，並由 **Deubiquitinases (DUBs)** 回收泛素（N 端胺基酸亦依 **N-end rule** 影響半衰期）。[Slide 136–138｜84:11–85:22]"
+          ]
+        }
+      ],
+      "quickTable": {
+        "title": "Ch.6 考前速查表",
+        "headers": [
+          "主題 / 階段",
+          "細菌（70S = 30S + 50S）",
+          "真核（80S = 40S + 60S）",
+          "關鍵考點 / 抑制劑"
+        ],
+        "rows": [
+          [
+            "密碼子與編輯",
+            "Polycistronic mRNA；偶見計畫性移碼",
+            "Monocistronic；**ADAR** (A→I, Alu/ALS)；**APOBEC** (C→U, ApoB-48)",
+            "Wobble 平衡速率與準確度；**I** 認 A/U/C；最少需 **32 種 tRNA**"
+          ],
+          [
+            "Stage 1：aaRS 活化",
+            "Class I 先接 `2′-OH`；Class II 直連 `3′-OH`",
+            "同左；皆消耗 2 高能磷酸鍵 (ATP→AMP)",
+            "**核糖體不驗胺基酸**，全靠 **aaRS** 校對（如 Val/Ile）；Ala 靠 **G3–U70**"
+          ],
+          [
+            "Stage 2：轉譯起始",
+            "起始用 **fMet** (Transformylase)；**SD 序列**配對 **16S rRNA**；IF1/IF2/IF3",
+            "起始用 **Met**；**eIF4F (4E/4A/4G)–PABP** 環狀化；48S **Scanning** 找 AUG",
+            "IF2/eIF2 送起始 tRNA 入 **P site**；IF3/eIF3 防大小次單元過早結合"
+          ],
+          [
+            "Stage 3：肽鏈延長",
+            "EF-Tu (1 GTP)、EF-Ts、**EF-G** (1 GTP, 分子擬態)",
+            "eEF1 (1 GTP)、eEF1βγ、**eEF2** (1 GTP)",
+            "肽鍵由 **23S / 28S rRNA (Ribozyme)** 催化，18 Å 內無蛋白；**GTPγS** 增準確但降速"
+          ],
+          [
+            "Stage 4：終止救援",
+            "**RF1** (UAA/UAG)、**RF2** (UAA/UGA)、RF3、RRF+EF-G；**tmRNA** 救援",
+            "單一 **eRF** 認全部 3 個終止密碼子",
+            "每肽鍵至少耗 **4 個高能磷酸鍵**；細菌可共轉錄轉譯形成 **Polysome / Expressome**"
+          ],
+          [
+            "抗生素與毒素",
+            "**Tetracycline** (A site)、**Chloramphenicol** (50S)、**Streptomycin** (誤讀/起始)",
+            "**Cycloheximide** (80S)、**Diphtheria toxin** (eEF2)、**Ricin** (28S/60S)",
+            "**Puromycin** 模擬 3′ AA-tRNA 致提早終止，**原核與真核皆受抑制**"
+          ],
+          [
+            "靶向與降解",
+            "**SecB → SecA (ATP) → SecYEG**；無內膜胞器",
+            "**SRP (GTP)** 帶至 ER；**N-linked (ER)** vs **O-linked (Golgi)**；**M6P** 送溶小體",
+            "**Tunicamycin** 阻斷 Dolichol 抑 N-醣基化；**NLS** 不切除；**E1→E2→E3 → 26S Proteasome**"
+          ]
+        ]
+      },
+      "tier1MustKnow": [
+        {
+          "ref": "Slide 17｜13:11",
+          "title": "**遺傳密碼的簡併性（Degeneracy）**：老師說明除了 **Met 與 Trp** 外，其餘胺基酸至少有兩個以上的 codon 對應，但**一個 codon 只能對應一個胺基酸**（不具模糊性）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q31"
+        },
+        {
+          "ref": "Slide 33｜26:00",
+          "title": "**RNA Editing：ADAR（A→I）與 APOBEC（C→U）**：老師點出這兩個酵素都很重要且與疾病相關——**ADAR** 將 **A 轉變成 I（inosine）**，與漸凍人症（ALS）等疾病相關；下頁 **APOBEC** 則催化 **C→U** 去胺 [Slide 34｜27:21]。",
+          "detail": "",
+          "tag": "🎯 BM114 Q32"
+        },
+        {
+          "ref": "Slide 4｜01:11",
+          "title": "**遺傳密碼無重疊（Nonoverlapping）與 Reading Frame**：老師舉例說明 `AUACGA` 是**三個三個一讀、不會 overlap**（不是 AUA、UAC、ACG）；第 1/2/3 個 reading frame 由起始核苷酸決定 [Slide 5｜01:30]。",
+          "detail": "",
+          "tag": "🎯 BM114 Q33"
+        },
+        {
+          "ref": "Slide 113｜71:52",
+          "title": "**Puromycin 模擬 3′ 端 aminoacyl-tRNA 造成提早終止**：老師在 Slide 112–113 連續三次強調「**Puromycin 是一個很重要的抗生素**」，因結構像 3′ 端 aminoacyl-tRNA 而搶進核糖體並終止肽鏈合成。",
+          "detail": "",
+          "tag": "🎯 BM114 Q34"
+        },
+        {
+          "ref": "Slide 70｜47:50",
+          "title": "**細菌 Shine-Dalgarno（SD）序列與 16S rRNA 互補配對**：老師說明細菌必須靠 **16S rRNA** 與 mRNA 上的 **SD sequence** 進行鹼基互補配對，才能精準找到起始密碼子 **AUG** [Slide 71｜48:24]。",
+          "detail": "",
+          "tag": "🎯 BM114 Q35"
+        },
+        {
+          "ref": "Slide 114｜72:21",
+          "title": "**轉譯抑制抗生素靶點總整（Tetracycline / Chloramphenicol / Cycloheximide）**：老師依序點名 **Tetracycline**（阻斷 **A-site**）、**Chloramphenicol**（阻斷細菌 **peptide transfer**）、**Cycloheximide**（專一針對**真核 80S ribosome**），並於 Slide 115 補充 **Streptomycin**（區分 Rifampin 為轉錄抑制劑！）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q36"
+        },
+        {
+          "ref": "Slide 122｜76:52",
+          "title": "**ER Targeting Pathway：Signal Sequence 與 SRP**：老師講解 ER/Golgi 路徑中，**SRP（signal recognition particle）**辨識剛露出的 **N 端 signal sequence** 與 ribosome，消耗 GTP 並短暫停頓後對接 **translocon**，進入 ER lumen 後再切除 signal peptide [Slide 123｜77:26]。",
+          "detail": "",
+          "tag": "🎯 BM114 Q37"
+        },
+        {
+          "ref": "Slide 125｜78:36",
+          "title": "**Tunicamycin（衣黴素）阻斷 N-linked 醣基化第一步**：老師明言「**特別要注意的是這個**」——衣黴素會 **block 掉 Dolichol 組裝糖鏈的第一個步驟**，使蛋白無法加上 N-linked 糖鏈 [Slide 126｜78:41]。",
+          "detail": "",
+          "tag": "🎯 BM114 Q38"
+        },
+        {
+          "ref": "Slide 38｜29:21",
+          "title": "**Ribosome 成分比例（65% rRNA / 35% 蛋白）**：老師開場即喊「**我們必須非常注意的是**」，核糖體裡面最多成分其實是 **rRNA（佔 65%）**，蛋白質只佔 **35%**，並強調細菌為 **30S（16S）+ 50S（5S/23S）**。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（老師高分貝提醒）"
+        },
+        {
+          "ref": "Slide 87｜53:33",
+          "title": "**23S rRNA 才是 Peptidyl Transferase 催化核心（Ribozyme）**：老師要求建立核心觀念——「**RNA 才是真正參與 peptide bond formation 的關鍵，不是 protein**」，並結合 Slide 41 指出凹槽裡幾乎沒有蛋白。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（經典觀念必考題）"
+        },
+        {
+          "ref": "Slide 80｜51:41",
+          "title": "**原核（SD 配對）vs. 真核（eIF4F + 48S Scanning）差異**：老師叮嚀「**要記得兩個不一樣的地方**」——細菌靠 **SD sequence + 16S rRNA** 找 AUG；真核則靠 **eIF4F complex** 帶入 mRNA [Slide 78｜50:49]，再以 **scanning** 方式找 AUG。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（與 Q35 對比熱區）"
+        },
+        {
+          "ref": "Slide 23｜16:33",
+          "title": "**Wobble Hypothesis 與第三鹼基彈性配對**：密碼子前兩碼遵循 Watson–Crick 配對，但 **codon 第三碼（與 anticodon 第一碼）**不必嚴格遵循；老師於 Slide 26 強調其好處是減少所需 tRNA 種類，並讓 tRNA **快速進出**。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（與 Q31 高度連動）"
+        },
+        {
+          "ref": "Slide 115｜72:52",
+          "title": "**Streptomycin 濃度效應與 Diphtheria Toxin（白喉毒素）**：老師特別區分 **Streptomycin** 在**低濃度造成 misreading、高濃度 inhibit initiation**；**Diphtheria toxin** 則針對**真核 EF2** 進行抑制。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（抗生素未出重點）"
+        },
+        {
+          "ref": "Slide 124｜77:51",
+          "title": "**N-linked（ER）vs. O-linked（Golgi）醣基化地點**：配合 BM114 Q38，老師明確對照 **N-linked 醣基化主要發生在 ER lumen**（接在 Asn 上，Slide 125｜78:25）；**O-linked 醣基化主要發生在 Golgi**。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（地點對比高危題）"
+        },
+        {
+          "ref": "Slide 130｜81:11",
+          "title": "**核輸入機制：NLS 與 Ran-GTP / Importin**：老師指出蛋白質進入細胞核的**關鍵是靠 NLS（nuclear localization signal）**，由 importin 辨識送入後，再由 **Ran-GTP**（Whisper 誤作 GDP）促使 cargo 釋放並回收。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測（靶向運輸未出題）"
+        }
+      ]
+    },
+    {
+      "chid": "ch07",
+      "chapterNum": 7,
+      "title": "Chapter 7：Regulation of Gene Expression & DNA-Based Information Technologies（錄影約 109 分鐘｜154 張投影片）",
+      "durationMin": 109,
+      "bm114Range": "BM114 Q39–Q49（11 題）",
+      "teacherMustKnow": [
+        "📢 **整份簡報已是陳老師親手篩過的考點濃縮版**：本章原為兩堂課（約 4 小時），濃縮成 2 小時授課。老師開場明言：「把一些重點特別拿出來，其他不是重點的我們就跳過了」，故簡報留下的 154 頁命中率極高，BM114 期末考直接佔了 11/50 題（全學期最高比重）。 [Slide 1｜01:57]",
+        "📢 **原核 vs 真核差異（老師連兩度點名必考核心）**：「我們在念生化的時候，你要知道什麼時候是細菌的、什麼是真核生物的」「這張表很重要啦，要有觀念：真核生物跟原核生物就是不一樣」——完全對應考訊強調的跨系統比較。 [Slide 9｜08:14]",
+        "📢 **Ch.9 生物技術大量連結本學期生化實驗**：老師於後半堂提醒技術較抽象、有操作過會比較清楚，並在課堂中直接點名實驗課做過的 IPTG 誘導、His-tag / Ni²⁺ 管柱純化、GFP、restriction enzyme、MCS 與 transformation，皆屬高頻實驗題庫。 [Slide 96｜68:13]",
+        "📢 **收尾基因體故事區仍暗藏考點**：老師講完 CRISPR 後雖說「後面就當故事看看就好了（Genomics and the Human Story）」，並提醒 STR、SNP、haplotype / tag SNP 知道定義即可，但 **BM114 Q49 仍從 SNP / haplotype 概念延伸考出 `Linkage analysis`**，不可完全放空。 [Slide 148｜104:01]"
+      ],
+      "topics": [],
+      "quickTable": null,
+      "tier1MustKnow": [
+        {
+          "ref": "Slide 32｜21:32",
+          "title": "**CRP–cAMP 正向調控 *lac* operon（Catabolite repression）**：老師強調「**自己記一下：Low glucose → High cAMP；High glucose → Low cAMP**」。CRP–cAMP 為 activator，結合 promoter 上游並增強 RNAP 招募，轉錄提升約 **50 倍**；四種排列組合（±glucose × ±lactose）只有「低葡萄糖＋有乳糖」大量表現，「高葡萄糖＋有乳糖」僅低量表現。",
+          "detail": "",
+          "tag": "🎯 BM114 Q39"
+        },
+        {
+          "ref": "Slide 36｜26:04",
+          "title": "***trp* operon 與 Transcription attenuation**：老師花 7 分鐘講解最細，結尾叮嚀「**這個注意要知道**」。與 *lac* 的全開／全關不同，attenuation 是 **fine-tune（微調）**，轉錄正常起始但在結構基因前的 leader sequence 提早終止。關鍵在 **Sequence 1 的兩個 Trp codons（sensor）**：高 Trp → 核糖體快速滑過蓋住 2 → **3:4 配對（attenuator hairpin）終止**；低 Trp → 核糖體停在 Trp codon 不蓋住 2 → **2:3 配對繼續轉錄**。",
+          "detail": "",
+          "tag": "🎯 BM114 Q40"
+        },
+        {
+          "ref": "Slide 4｜03:34",
+          "title": "**替代 σ 因子（Specificity factors）與熱休克反應**：轉錄起始調控三大類之一為 σ factor——正常生長用 **σ⁷⁰**，**heat shock（熱休克壓力）時改用 σ³²**（depend on stress），使 RNA polymerase 辨識不同 promoter 以快速誘導熱休克基因。",
+          "detail": "",
+          "tag": "🎯 BM114 Q41"
+        },
+        {
+          "ref": "Slide 65｜46:40",
+          "title": "**真核染色質修飾（HATs vs HDACs）**：**HATs**（histone acetyltransferase）加上乙醯基 → 中和正電荷、打開 nucleosome 間距 → 活化轉錄；**HDACs**（histone deacetylase）移除特定 **Lys residues** 上的乙醯基 → 染色質變緊密 → 關閉轉錄（transcriptionally inactive）。老師藉此重申真核較少用 repressor 正是因仰賴這些染色質機制。",
+          "detail": "",
+          "tag": "🎯 BM114 Q42"
+        },
+        {
+          "ref": "Slide 43｜32:03",
+          "title": "**細菌 SOS regulon（RecA 促 LexA 自切）**：受共同調節因子 **LexA repressor** 抑制的一組基因群（regulon）。DNA 損傷產生 ssDNA 後，**RecA** 活化並協助 **LexA 進行自我切割（autocleavage）**解除抑制（含修復與 TLS 聚合酶基因）；損傷修復後需**消耗 ATP/GTP 重新合成 LexA** 才恢復抑制。",
+          "detail": "",
+          "tag": "🎯 BM114 Q43"
+        },
+        {
+          "ref": "Slide 20｜14:51",
+          "title": "**DNA-binding motifs vs Dimerization motifs**：「**講到 DNA-binding domain 一定會特別強調下面這幾個 motifs！**」**HTH**（Lac repressor）靠突出的 **recognition helix** 辨認 DNA；**Zinc finger** 需 **Zn²⁺** 穩定（常需 multiple zinc fingers）；**RRM**（β1-α1-β2-β3-α2-β4）雖叫 RNA recognition motif 但也能結合 DNA/RNA。老師特別提醒**要區分**：**Leucine zipper** 與 **bHLH** 是 **protein–protein interaction（dimerization）domain**，另有 **basic region** 才負責結合 DNA。",
+          "detail": "",
+          "tag": "🎯 BM114 Q44"
+        },
+        {
+          "ref": "Slide 100｜70:50",
+          "title": "**限制酶切割與 Sticky ends 重組**：細菌靠 **restriction–modification system**（methylase 保護自身 DNA，只切外來噬菌體 DNA）；實驗最常用 **Type II**（辨認回文序列），交錯切割產生 **sticky ends**（未配對單股端可互補 **base pair**，大幅提升重組效率），直線切割則為 blunt ends；質體上聚集多切點的區域即 **Multiple cloning site (MCS)**。",
+          "detail": "",
+          "tag": "🎯 BM114 Q45"
+        },
+        {
+          "ref": "Slide 127｜87:11",
+          "title": "**RT-PCR（反轉錄 PCR）**：「**DNA 技術裡面有幾個很重要，就是 RT-PCR 與 qPCR！**」以 **mRNA** 為起始檢體時，無法直接用 Taq DNA polymerase 擴增，必須先經 **reverse transcription（反轉錄）**轉成互補 DNA（cDNA），再進行一般 PCR 循環放大。",
+          "detail": "",
+          "tag": "🎯 BM114 Q46"
+        },
+        {
+          "ref": "Slide 114｜78:31",
+          "title": "**四大蛋白質表現宿主比較（老師明言細菌缺點最重要）**：「**比較重要應該是缺點，是我們必須注意的！**」***E. coli*** 雖可大量培養，但缺點是真核蛋白可能**折疊錯誤（inclusion bodies）**且**缺乏 PTM 與 proteolytic cleavage**；**Yeast** 為真核，折疊與修飾較好但仍非人類；**Insect / Bacmid** 可於 *E. coli* 複製並產生 **baculovirus** 感染昆蟲細胞；**Mammalian cells** 的 PTM 最正確但**最大缺點是太貴**。",
+          "detail": "",
+          "tag": "🎯 BM114 Q47"
+        },
+        {
+          "ref": "Slide 145｜102:52",
+          "title": "**CRISPR/Cas9 與 sgRNA 功能**：老師連說兩次「**CRISPR 很重要！因為它是現在最先進的技術**」。現行系統簡化為兩元件：**Cas9**（nuclease，負責切雙股 DNA）＋ **sgRNA**（融合 gRNA 與 tracrRNA，負責指引特定 genomic target 並**活化 Cas9 nuclease domains**）。兩大修復應用：**NHEJ → Knockout**（frameshift）vs **HDR → Knock-in**（精準置入）。",
+          "detail": "",
+          "tag": "🎯 BM114 Q48"
+        },
+        {
+          "ref": "Slide 152｜105:28",
+          "title": "**SNPs、Haplotype、Tag SNPs 與連鎖分析**：雖然老師說後面當故事看、定義知道即可，但 BM114 仍考出延伸概念 **Linkage analysis**（追蹤家族疾病表型與已知 **genetic polymorphisms** 如 SNP / haplotype 的共遺傳連鎖關係）。人類約每 1,000 bp 差 1 個 SNP，相鄰常一起遺傳的 SNP 群組稱為 **haplotype**，以少數代表性的 **tag SNPs** 即可快速辨識。",
+          "detail": "",
+          "tag": "🎯 BM114 Q49"
+        },
+        {
+          "ref": "Slide 6｜04:40",
+          "title": "**Negative / Positive regulation 嚴格定義**：老師反覆強調「**不要管它是 turn on 還是 turn off，只要是靠 repressor 參與調控，就叫 negative regulation**」；同理（**Slide 8｜06:45**）「**只要是 activator 參與的，我們都叫 positive regulation**」。多選題極易用「turn on = positive」偷換概念。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測"
+        },
+        {
+          "ref": "Slide 10｜08:20",
+          "title": "**原核 vs 真核調控總表與 Operon 結構**：老師連強調兩次「**這個差異要知道**」——細菌為 **Operon / Polycistronic**（one promoter → multiple genes），真核為 **Individual / Monocistronic**（one promoter → one gene）；且真核有 chromatin 包覆故較少用 repressor，enhancer / activator 常離 promoter 很遠，必須靠 **DNA looping（architectural regulation）**與 **co-activator**。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測"
+        },
+        {
+          "ref": "Slide 15｜12:20",
+          "title": "***lac* operon 真正 inducer、basal level 與 IPTG**：「**再重複一次：allolactose 才是真正的 inducer，不是 lactose！**」由 LacZ（β-galactosidase）異構化產生；實驗改用 **IPTG**（結構類似且不會被分解）。且老師用「水龍頭關不緊」強調無乳糖時仍有 **basal level** 轉錄（repression 不是絕對的），否則乳糖進來無酵素可轉化出 inducer。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測"
+        },
+        {
+          "ref": "Slide 116｜80:30",
+          "title": "**T7 promoter 雙重開關防 *lac* promoter leaky**：一般細菌 *lac* promoter 關不緊（leaky / basal level），因此在表現載體設計**兩個關卡**：第一關用 **IPTG 誘導**細菌染色體上的 **T7 RNAP（噬菌體酵素）**產生，第二關表現載體改採 **T7 promoter**（細菌 RNAP 認不得，只有 T7 RNAP 能啟動），徹底杜絕漏出表現。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測"
+        },
+        {
+          "ref": "Slide 129｜88:10",
+          "title": "**qPCR 定量原理（$C_t$ 值）與 RT-PCR 必備引子**：RT-PCR 反轉錄階段**一定要有 primer**（random hexamer / oligo-dT / sequence-specific）。qPCR 採 **SYBR Green**（結合 dsDNA 發光）或 **Probe（reporter + quencher）**（Taqman / hairpin beacon）即時偵測螢光；**$C_t$（閾值循環數）越小，代表原始 DNA/RNA 模板越多！**",
+          "detail": "",
+          "tag": "⚡ 未出高危預測"
+        },
+        {
+          "ref": "Slide 47｜33:32",
+          "title": "**Translational feedback 與 Stringent response**：rRNA 不足時，游離（free）r-protein 累積並反過來結合自己的 mRNA 充當 **translational repressor**（r-protein operon）。胺基酸飢餓時（**Slide 49｜36:10**），uncharged tRNA 進入核糖體活化 **RelA（stringent factor）**，合成警報訊號 **ppGpp（alarmone）**，抑制 rRNA 與核糖體合成（老師特別連結回第一次上課 Ch.1）。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測"
+        },
+        {
+          "ref": "Slide 139｜95:41",
+          "title": "**GFP vs Immunofluorescence 與 Yeast two-hybrid**：**GFP fusion** 觀察的是「過度表達（overexpressed）蛋白」的位置，而 **Immunofluorescence（IF）**利用一抗＋螢光二抗可直接看**內源性（endogenous）蛋白**（或加 epitope tag）。**Yeast two-hybrid（Slide 142｜98:53）**將 GAL4 拆為 **DB（DNA-binding domain）**與 **AD（Activation domain）**，分接兩目標蛋白，有交互作用才會啟動 reporter gene。此外 **RNAi（siRNA，Slide 79｜53:30）**老師亦點名是「很重要的技術」。",
+          "detail": "",
+          "tag": "⚡ 未出高危預測"
+        }
+      ]
+    }
+  ]
+}
